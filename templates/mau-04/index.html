@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Portfolio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2216%22 fill=%22%23ffd6e7%22/%3E%3Cpath d=%22M16 25s-8-4.8-8-10.4A4.4 4.4 0 0 1 16 12a4.4 4.4 0 0 1 8 2.6C24 20.2 16 25 16 25z%22 fill=%22%23ff7aa8%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap&subset=vietnamese" rel="stylesheet">
+<script>
+/*CONFIG_START*/
+const CONFIG = {
+  name: "Nguyễn Văn A",
+  mssv: "20000001",
+  major: "Ngôn ngữ Anh",
+  className: "VNU1001 QHF2",
+  school: "Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU)",
+  course: "Nhập môn Công nghệ số & Ứng dụng trí tuệ nhân tạo",
+  email: "nguyenvana@vnu.edu.vn",
+  phone: "0900 000 000",
+  photo: "avatar.svg",
+  intro: "Xin chào mọi người! Mình là Nguyễn Văn A (Mã số sinh viên 20000001). Mình đang là sinh viên năm nhất theo học ngành Ngôn ngữ Anh tại Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU).",
+  hobby: "Mình là một người yêu thích tìm hiểu công nghệ số và khám phá các công cụ AI hỗ trợ trong học tập. Ngoài giờ học, mình thường đọc sách, học ngoại ngữ, chụp ảnh và xem phim nước ngoài. Những sở thích này giúp mình phát triển khả năng tư duy sáng tạo, tự học và thích nghi với môi trường số.",
+  goalStudy: "Thành thạo công cụ học tập và AI, nâng cao năng lực số, phát triển tư duy phản biện và chuẩn bị cho khả năng làm việc tương lai.",
+  goalGrow: "Phát triển ngoại ngữ và chuyên môn, trở thành công dân số thông minh và không ngừng học hỏi, cập nhật xu hướng công nghệ.",
+  portfolioGoal: "Trang web này được xây dựng với vai trò là không gian tổng hợp và trưng bày toàn bộ sản phẩm thực hành thực tế qua từng chương học. Điều này giúp chứng minh khả năng ứng dụng các kỹ năng số đã học vào thực tế, nâng cao hiệu suất làm việc và thể hiện tư duy học thuật có trách nhiệm.",
+  // link: dán link Google Drive / PDF / Canva của từng bài
+  projects: [
+    { title: "Thao tác cơ bản với tệp tin và thư mục", desc: "Học cách quản lý tệp tin, tổ chức sơ đồ thư mục khoa học, bảo mật dữ liệu và sao lưu đồng bộ trên nền tảng đám mây.", link: "#" },
+    { title: "Tìm kiếm và đánh giá thông tin học thuật", desc: "Sử dụng các công cụ tìm kiếm dữ liệu học thuật nâng cao, đánh giá độ tin cậy của tài liệu tham khảo và trích dẫn khoa học chuẩn xác.", link: "#" },
+    { title: "Viết Prompt hiệu quả cho các tác vụ học tập", desc: "Thiết kế cấu trúc câu lệnh thông minh (prompts) để cộng tác hiệu quả với các mô hình ngôn ngữ lớn nhằm tối ưu hóa học tập.", link: "#" },
+    { title: "Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm", desc: "Ứng dụng các văn phòng trực tuyến và bảng tương tác đám mây để quản lý tiến độ, phân công công việc và kết nối nhóm hiệu quả.", link: "#" },
+    { title: "Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung", desc: "Khai thác AI sáng tạo văn bản, lập đề cương, thiết kế ảnh minh họa bám sát các ý tưởng truyền thông nghệ thuật độc đáo.", link: "#" },
+    { title: "Sử dụng AI có trách nhiệm trong học tập và nghiên cứu", desc: "Nhận thức sâu sắc về bản quyền, liêm chính học thuật, phòng tránh thiên kiến và ứng dụng các mô hình AI một cách có đạo đức.", link: "#" }
+  ],
+  experience: "Ban đầu, mình nghĩ công nghệ số và AI là những lĩnh vực khá xa lạ. Tuy nhiên, qua từng buổi học và các bài thực hành, mình dần có cơ hội khám phá nhiều công cụ mới, thử nghiệm những ý tưởng sáng tạo và áp dụng chúng vào thực tế. Đây không chỉ là một học phần cung cấp kiến thức mà còn giúp mình thay đổi cách tiếp cận việc học và nhìn nhận vai trò của công nghệ trong cuộc sống.",
+  learnedIntro: "Sau học phần, mình đã tích lũy thêm nhiều kiến thức và kỹ năng hữu ích:",
+  learned: [
+    { title: "Kỹ năng số", desc: "Làm quen và sử dụng các công cụ công nghệ phục vụ học tập, sáng tạo." },
+    { title: "Ứng dụng AI", desc: "Biết cách khai thác AI như một công cụ hỗ trợ tìm kiếm ý tưởng và giải quyết vấn đề." },
+    { title: "Tư duy sáng tạo", desc: "Học cách phát triển ý tưởng, thử nghiệm và biến ý tưởng thành sản phẩm thực tế." },
+    { title: "Kỹ năng tự học", desc: "Chủ động tìm tòi, thích nghi với công nghệ mới và không ngại thử những điều chưa biết." }
+  ],
+  future: "Trong quá trình học, mình đôi khi gặp khó khăn khi làm quen với những công cụ mới, xử lý lỗi kỹ thuật và biến ý tưởng thành sản phẩm hoàn chỉnh. Tuy nhiên, những thử thách đó cũng giúp mình kiên nhẫn và chủ động hơn. Trong tương lai, mình muốn tiếp tục trau dồi kỹ năng số, khám phá thêm các ứng dụng AI và vận dụng những kiến thức đã học vào việc học tập cũng như công việc.",
+  quote: "Every ending is a new beginning."
+};
+/*CONFIG_END*/
+</script>
+<style>
+:root{
+  --pink:#ffd6e7; --pink-2:#ff9ec4; --pink-3:#ff7aa8;
+  --lav:#e6dcff; --lav-2:#b9a5f5; --lav-3:#8b6fe0;
+  --mint:#d2f5e6; --mint-2:#8fdcbc;
+  --butter:#fff1b8; --butter-2:#ffd86b;
+  --sky:#d8ecff;
+  --ink:#4a3b5c; --muted:#7c6d8c; --bg:#fff8fb;
+  --round:"Baloo 2","Quicksand",system-ui,sans-serif; --sans:"Quicksand",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1); --spring:cubic-bezier(.34,1.45,.64,1);
+  --shadow:0 12px 30px rgba(139,111,224,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);line-height:1.7;background:var(--bg);font-weight:500;overflow-wrap:anywhere}
+a{color:inherit}
+img{max-width:100%}
+main{overflow-x:clip;position:relative}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:32px}
+
+/* ---------- background blobs + floating decor ---------- */
+.sky{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.blob{position:absolute;border-radius:50%;filter:blur(40px);opacity:.7}
+.b1{width:520px;height:520px;background:var(--pink);top:-140px;left:-120px}
+.b2{width:460px;height:460px;background:var(--lav);top:30%;right:-160px}
+.b3{width:420px;height:420px;background:var(--mint);bottom:-160px;left:20%}
+.b4{width:300px;height:300px;background:var(--butter);top:12%;left:46%;opacity:.55}
+.fl{position:absolute;animation:floaty 9s ease-in-out infinite;will-change:transform}
+.fl svg{display:block}
+@keyframes floaty{0%,100%{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(0,-22px,0) rotate(6deg)}}
+@keyframes drift{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(36px,-10px,0)}}
+.fl.cloud{animation-name:drift;animation-duration:16s}
+
+/* ---------- header ---------- */
+header{position:sticky;top:14px;z-index:50;padding-inline:16px}
+.bar{max-width:1180px;margin:14px auto 0;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  background:rgba(255,255,255,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border:2px solid #fff;border-radius:999px;padding:10px 12px 10px 22px;box-shadow:var(--shadow)}
+.logo{display:flex;align-items:center;gap:8px;font-family:var(--round);font-weight:800;font-size:22px;text-decoration:none;color:var(--lav-3);white-space:nowrap}
+.logo svg{width:30px;height:30px;transition:transform .6s var(--spring)}
+.logo:hover svg{transform:rotate(-18deg) scale(1.12)}
+nav{display:flex;gap:6px}
+nav a{position:relative;text-decoration:none;font-weight:700;font-size:15px;padding:9px 18px;border-radius:999px;color:var(--muted);white-space:nowrap;isolation:isolate;transition:color .35s var(--ease)}
+nav a::before{content:"";position:absolute;inset:0;border-radius:inherit;background:var(--pink);z-index:-1;transform:scale(.6);opacity:0;transition:transform .5s var(--spring),opacity .3s var(--ease)}
+nav a:hover{color:var(--ink)}
+nav a:hover::before{transform:scale(1);opacity:.55}
+nav a.active{color:var(--ink)}
+nav a.active::before{transform:scale(1);opacity:1}
+
+/* ---------- buttons ---------- */
+.pill{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:999px;font-family:var(--round);font-weight:700;font-size:17px;text-decoration:none;line-height:1.2;
+  transition:transform .5s var(--spring),box-shadow .4s var(--ease)}
+.pill svg{width:18px;height:18px;flex:none}
+.pill:hover{transform:translateY(-4px) scale(1.04)}
+.pill:active{transform:translateY(0) scale(.97);transition-duration:.15s}
+.pill-pink{background:var(--pink-3);color:#fff;box-shadow:0 6px 0 #e85d8f,0 14px 24px rgba(255,122,168,.35)}
+.pill-pink:hover{box-shadow:0 8px 0 #e85d8f,0 20px 30px rgba(255,122,168,.4)}
+.pill-soft{background:#fff;color:var(--lav-3);border:2px solid var(--lav);box-shadow:0 6px 0 var(--lav)}
+.pill-soft:hover{box-shadow:0 8px 0 var(--lav)}
+.contact{display:inline-flex;padding:10px 22px;border-radius:999px;background:var(--lav-3);color:#fff;font-weight:700;text-decoration:none;font-size:15px;white-space:nowrap;transition:transform .5s var(--spring)}
+.contact:hover{transform:scale(1.06) rotate(-2deg)}
+
+/* ---------- shared ---------- */
+.page{display:none}
+.page.show{display:block;animation:pageIn .75s var(--ease) both}
+@keyframes pageIn{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:none}}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--pink);color:var(--pink-3);font-weight:700;font-size:14px;padding:6px 16px;border-radius:999px;box-shadow:0 4px 0 var(--pink)}
+.chip svg{width:18px;height:18px;flex:none}
+h1,h2,h3,h4{font-family:var(--round);line-height:1.15;color:var(--ink)}
+.title{font-size:clamp(40px,6.4vw,78px);font-weight:800;letter-spacing:-.01em}
+.title em{font-style:normal;color:var(--pink-3)}
+.sub{font-size:19px;color:var(--muted);margin-top:10px}
+.card{position:relative;background:#fff;border-radius:34px;padding:38px 36px;box-shadow:var(--shadow);border:3px solid #fff}
+.card p{color:var(--muted);font-size:16.5px}
+.c-pink{background:var(--pink)}.c-lav{background:var(--lav)}.c-mint{background:var(--mint)}.c-butter{background:var(--butter)}.c-sky{background:var(--sky)}
+.c-pink p,.c-lav p,.c-mint p,.c-butter p,.c-sky p{color:#5d4d6e}
+.h-sec{display:flex;align-items:center;gap:12px;font-size:28px;font-weight:800;flex-wrap:wrap}
+.dot{display:inline-grid;place-items:center;min-width:46px;height:46px;padding-inline:10px;border-radius:999px;background:#fff;color:var(--pink-3);font-size:20px;box-shadow:0 4px 0 rgba(255,122,168,.25)}
+.label{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--lav-3);background:rgba(255,255,255,.7);padding:3px 12px;border-radius:999px;margin-bottom:10px}
+.sticker{position:absolute;width:64px;height:64px;filter:drop-shadow(0 4px 0 rgba(74,59,92,.12));transition:transform .6s var(--spring);pointer-events:none}
+.card:hover .sticker{transform:rotate(-14deg) scale(1.14)}
+.row{display:flex;justify-content:space-between;gap:14px;font-size:15px;padding:10px 0;border-bottom:2px dashed rgba(139,111,224,.18)}
+.row:last-child{border:0}.row span{color:var(--muted);flex:none}.row b{text-align:right;font-weight:700;min-width:0}
+.row.stack{display:block}.row.stack b{display:block;text-align:left;margin-top:2px}
+section.block{padding-block:70px}
+
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center;padding-block:90px 70px}
+.hero h1{margin:22px 0 18px}
+.hero h1 .nm{display:block;background:linear-gradient(100deg,var(--pink-3),var(--lav-3));-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:4px}
+.hero .lead{font-size:19px;color:var(--muted);max-width:560px}
+.hero .lead b{color:var(--ink)}
+.btns{display:flex;gap:18px;margin-top:36px;flex-wrap:wrap}
+.photo-box{position:relative;padding:20px 20px 150px}
+.photo{position:relative;border-radius:46% 54% 42% 58%/52% 44% 56% 48%;overflow:hidden;background:var(--lav);border:10px solid #fff;box-shadow:0 24px 50px rgba(255,122,168,.25);aspect-ratio:1/1.05;transition:transform .8s var(--spring),border-radius 1.2s var(--ease)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo-box:hover .photo{transform:rotate(-2deg) scale(1.02);border-radius:54% 46% 56% 44%/46% 56% 44% 54%}
+.st-hi{position:absolute;top:0;right:-4px;width:112px;height:112px;z-index:3;animation:wobble 5s ease-in-out infinite}
+.st-heart{position:absolute;top:44%;left:-14px;width:70px;height:70px;z-index:3;animation:wobble 6s ease-in-out infinite reverse}
+@keyframes wobble{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg) translateY(-6px)}}
+.quick{position:absolute;left:0;right:12%;bottom:0;z-index:2;background:var(--mint);border-radius:30px;border:3px solid #fff;padding:22px 26px 12px;box-shadow:var(--shadow);transform:rotate(-2deg);transition:transform .6s var(--spring)}
+.quick:hover{transform:rotate(0) translateY(-4px)}
+.quick .row{font-size:14px;padding:6px 0;border-color:rgba(74,59,92,.12)}
+.quick .tag{position:absolute;top:-16px;right:24px;background:var(--butter-2);color:var(--ink);font-family:var(--round);font-weight:700;font-size:14px;padding:4px 14px;border-radius:999px;transform:rotate(4deg)}
+
+.ribbon{overflow:hidden;padding-block:16px;background:var(--lav-3);color:#fff;transform:rotate(-1.2deg);margin-inline:-20px;box-shadow:0 10px 24px rgba(139,111,224,.25)}
+.ribbon div{display:inline-flex;white-space:nowrap;animation:mq 34s linear infinite;will-change:transform;font-family:var(--round);font-weight:700;font-size:24px}
+.ribbon span{padding-inline:22px;display:inline-flex;align-items:center;gap:22px}
+.ribbon svg{width:22px;height:22px}
+@keyframes mq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+
+.about-grid{display:grid;grid-template-columns:5fr 7fr;gap:34px;margin-top:44px}
+.about-grid .card p{margin-top:16px}
+.about-grid .card p b{color:var(--ink)}
+.two{display:grid;grid-template-columns:3fr 2fr;gap:34px;margin-top:34px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+.cols>div{background:rgba(255,255,255,.65);border-radius:24px;padding:22px}
+
+/* ---------- projects ---------- */
+.proj-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+.proj-note{max-width:420px;transform:rotate(2deg)}
+.proj-note h3{font-size:22px;margin:4px 0 6px}
+.proj-note small{color:var(--muted);font-weight:600}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:64px}
+.pcard{display:flex;flex-direction:column;padding:34px 30px 30px}
+.pcard .top{display:flex;align-items:center;gap:12px}
+.pcard .no{font-family:var(--round);font-weight:800;font-size:15px;background:#fff;color:var(--lav-3);padding:6px 16px;border-radius:999px;box-shadow:0 4px 0 rgba(139,111,224,.2)}
+.pcard h3{font-size:23px;margin:22px 0 10px;font-weight:700}
+.pcard p{flex:1}
+.pcard .foot{margin-top:24px}
+.pcard .pill{font-size:15px;padding:12px 22px}
+.pcard .sticker{top:-24px;right:-14px}
+
+/* ---------- reflection ---------- */
+.center{text-align:center}
+.narrow{max-width:1020px;margin-inline:auto}
+.refl .card p{margin-top:16px;font-size:17px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px}
+.note{padding:32px 30px}
+.note h4{font-size:24px;margin-bottom:6px}
+.note .sticker{top:-20px;right:-10px;width:56px;height:56px}
+.note:nth-child(odd){transform:rotate(-1deg)}.note:nth-child(even){transform:rotate(1deg)}
+.quote{position:relative;margin-top:90px;padding:70px 40px;border-radius:60px;background:linear-gradient(135deg,var(--pink),var(--lav));overflow:hidden}
+.quote blockquote{font-family:var(--round);font-weight:800;font-size:clamp(28px,4vw,48px);line-height:1.25;position:relative}
+.quote .mark{font-size:90px;line-height:.5;color:#fff;display:block;font-family:var(--round)}
+.quote .icons{display:flex;justify-content:center;gap:16px;margin-top:22px}
+.quote .icons svg{width:30px;height:30px;animation:bop 2.4s var(--ease) infinite}
+.quote .icons svg:nth-child(2){animation-delay:.25s}.quote .icons svg:nth-child(3){animation-delay:.5s}
+@keyframes bop{0%,100%{transform:none}50%{transform:translateY(-8px) scale(1.12)}}
+
+/* ---------- footer ---------- */
+footer{position:relative;margin-top:60px;background:var(--lav);padding:70px 0 36px}
+footer .wave{position:absolute;left:0;right:0;top:-38px;width:100%;height:40px;display:block}
+.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:48px;padding-bottom:40px;border-bottom:2px dashed rgba(139,111,224,.3)}
+footer h3{font-size:30px;font-weight:800;color:var(--lav-3);margin-bottom:10px}
+footer h5{font-family:var(--round);font-size:17px;margin-bottom:14px}
+footer p,footer li{font-size:15.5px;color:#5d4d6e}
+footer ul{list-style:none;display:grid;gap:10px}
+footer a{text-decoration:none}
+footer ul a{display:inline-block;transition:transform .4s var(--spring),color .3s var(--ease)}
+footer ul a:hover{transform:translateX(6px);color:var(--pink-3)}
+.ci{display:flex;gap:10px;align-items:center;margin-top:10px;font-size:15.5px;min-width:0}
+.ci i{display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:50%;background:#fff;color:var(--pink-3);transition:transform .5s var(--spring)}
+.ci:hover i{transform:rotate(-12deg) scale(1.12)}
+.ci svg{width:17px;height:17px}
+.ci a{font-weight:700;min-width:0}
+.fbot{display:flex;justify-content:space-between;gap:16px;padding-top:28px;font-size:14px;flex-wrap:wrap;color:var(--muted)}
+.fbot b{font-family:var(--round);color:var(--lav-3);font-size:17px}
+
+/* ---------- motion ---------- */
+.reveal{opacity:0;translate:0 34px;scale:.97;transition:opacity .9s var(--ease),translate .9s var(--spring),scale .9s var(--spring);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;translate:0 0;scale:1}
+.card{transition:transform .6s var(--spring),box-shadow .5s var(--ease),opacity .9s var(--ease),translate .9s var(--spring),scale .9s var(--spring)}
+.card.hov:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 22px 44px rgba(139,111,224,.22)}
+.proj-note.hov:hover{transform:rotate(0) translateY(-6px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;translate:0 0;scale:1}}
+
+/* ---------- responsive ---------- */
+@media (max-width:960px){
+  .wrap{padding-inline:20px}
+  .bar{flex-wrap:wrap;justify-content:center;border-radius:28px;padding:10px 12px;gap:6px}
+  .contact{display:none}
+  nav a{font-size:14px;padding-inline:14px}
+  .hero,.about-grid,.two,.grid3,.grid2,.fgrid{grid-template-columns:1fr}
+  .hero{padding-block:50px 40px;gap:30px}
+  .photo-box{max-width:440px;width:100%;margin-inline:auto}
+  .proj-head{flex-direction:column;align-items:flex-start}
+  .grid3{gap:40px}
+}
+@media (max-width:560px){
+  header{top:8px;padding-inline:10px}
+  .logo{font-size:18px}.logo svg{width:24px;height:24px}
+  nav{gap:2px}nav a{font-size:13px;padding:7px 10px}
+  .card{padding:30px 22px;border-radius:28px}
+  .cols{grid-template-columns:1fr}
+  .photo-box{padding:10px 6px 170px}
+  .quick{right:0;padding-inline:18px}
+  .st-hi{width:86px;height:86px}
+  .h-sec{font-size:23px}
+  .quote{padding:56px 22px;border-radius:40px}
+  .sub,.hero .lead{font-size:17px}
+  .pill{font-size:16px;padding:13px 22px}
+  .row{font-size:14px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21s-8.5-5.2-8.5-11.2A4.8 4.8 0 0 1 12 7a4.8 4.8 0 0 1 8.5 2.8C20.5 15.8 12 21 12 21z" fill="currentColor"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5c.6 0 1 .4 1.3.9l2.2 4.6 5 .7c1.1.2 1.5 1.5.7 2.3l-3.6 3.5.9 5c.2 1.1-1 2-2 1.4L12 18.5l-4.5 2.4c-1 .5-2.2-.3-2-1.4l.9-5-3.6-3.5c-.8-.8-.4-2.1.7-2.3l5-.7 2.2-4.6c.3-.5.7-.9 1.3-.9z" fill="currentColor"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 1c.8 5.6 4.4 9.2 10 10-5.6.8-9.2 4.4-10 10-.8-5.6-4.4-9.2-10-10 5.6-.8 9.2-4.4 10-10z" fill="currentColor"/></symbol>
+  <symbol id="cloud" viewBox="0 0 64 40"><path d="M16 38a14 14 0 0 1-1.6-27.9A16 16 0 0 1 45 8.6 12 12 0 1 1 50 38z" fill="currentColor"/></symbol>
+  <symbol id="flower" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="12" cy="6" r="4"/><circle cx="18" cy="10.5" r="4"/><circle cx="15.7" cy="17.5" r="4"/><circle cx="8.3" cy="17.5" r="4"/><circle cx="6" cy="10.5" r="4"/></g><circle cx="12" cy="12.4" r="3" fill="#ffd86b"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="M4 7l8 6 8-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></symbol>
+  <!-- stickers -->
+  <symbol id="s-hi" viewBox="0 0 100 100"><path d="M50 4l11 15 18-4 2 18 16 9-9 16 9 16-16 9-2 18-18-4-11 15-11-15-18 4-2-18-16-9 9-16-9-16 16-9 2-18 18 4z" fill="#ffd86b" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><text x="50" y="58" text-anchor="middle" font-family="Baloo 2,Quicksand,sans-serif" font-weight="800" font-size="24" fill="#4a3b5c">hi!</text><circle cx="36" cy="66" r="3" fill="#ff9ec4"/><circle cx="64" cy="66" r="3" fill="#ff9ec4"/></symbol>
+  <symbol id="s-heart" viewBox="0 0 64 64"><path d="M32 56S6 41 6 23A13 13 0 0 1 32 16a13 13 0 0 1 26 7c0 18-26 33-26 33z" fill="#ff7aa8" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><circle cx="22" cy="26" r="4" fill="#fff" opacity=".7"/></symbol>
+  <symbol id="s-star" viewBox="0 0 64 64"><path d="M32 5l7.6 16.4 18 2.2-13.3 12.3 3.5 17.8L32 44.8l-15.8 8.9 3.5-17.8L6.4 23.6l18-2.2z" fill="#ffd86b" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><circle cx="26" cy="32" r="2.4" fill="#4a3b5c"/><circle cx="38" cy="32" r="2.4" fill="#4a3b5c"/><path d="M28 38q4 3.5 8 0" stroke="#4a3b5c" stroke-width="2.2" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="s-cloud" viewBox="0 0 64 64"><path d="M18 48a11 11 0 0 1-1.2-21.9A13 13 0 0 1 41.6 21 10 10 0 1 1 46 48z" fill="#fff" stroke="#b9a5f5" stroke-width="3.5" stroke-linejoin="round"/><circle cx="27" cy="36" r="2.2" fill="#4a3b5c"/><circle cx="39" cy="36" r="2.2" fill="#4a3b5c"/><circle cx="23" cy="41" r="2.6" fill="#ff9ec4"/><circle cx="43" cy="41" r="2.6" fill="#ff9ec4"/></symbol>
+  <symbol id="s-flower" viewBox="0 0 64 64"><g fill="#8fdcbc" stroke="#fff" stroke-width="3.5"><circle cx="32" cy="16" r="11"/><circle cx="48" cy="28" r="11"/><circle cx="42" cy="46" r="11"/><circle cx="22" cy="46" r="11"/><circle cx="16" cy="28" r="11"/></g><circle cx="32" cy="33" r="9" fill="#ffd86b" stroke="#fff" stroke-width="3"/></symbol>
+  <symbol id="s-bow" viewBox="0 0 64 64"><path d="M32 30C22 14 6 14 6 26s16 14 26 4zm0 0c10-16 26-16 26-4s-16 14-26 4z" fill="#b9a5f5" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/><path d="M30 32l-8 20 6-2 4 5 2-23z" fill="#b9a5f5" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><circle cx="32" cy="30" r="6" fill="#ff9ec4" stroke="#fff" stroke-width="3"/></symbol>
+  <symbol id="s-rainbow" viewBox="0 0 64 64"><g fill="none" stroke-width="7" stroke-linecap="round"><path d="M8 46a24 24 0 0 1 48 0" stroke="#ff9ec4"/><path d="M16 46a16 16 0 0 1 32 0" stroke="#ffd86b"/><path d="M24 46a8 8 0 0 1 16 0" stroke="#8fdcbc"/></g></symbol>
+</svg>
+
+<div class="sky" aria-hidden="true">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div>
+  <div class="fl cloud" style="top:14%;left:6%;color:#fff"><svg width="110" height="70"><use href="#cloud"/></svg></div>
+  <div class="fl cloud" style="top:62%;right:5%;color:#fff;animation-delay:-6s"><svg width="140" height="88"><use href="#cloud"/></svg></div>
+  <div class="fl" style="top:26%;right:12%;color:#ffd86b;animation-delay:-2s"><svg width="28" height="28"><use href="#star"/></svg></div>
+  <div class="fl" style="top:78%;left:10%;color:#ff9ec4;animation-delay:-4s"><svg width="26" height="26"><use href="#heart"/></svg></div>
+  <div class="fl" style="top:44%;left:3%;color:#b9a5f5;animation-delay:-1s"><svg width="22" height="22"><use href="#spark"/></svg></div>
+  <div class="fl" style="top:8%;right:34%;color:#8fdcbc;animation-delay:-7s"><svg width="20" height="20"><use href="#spark"/></svg></div>
+  <div class="fl" style="top:88%;right:30%;color:#ffd86b;animation-delay:-3s"><svg width="22" height="22"><use href="#star"/></svg></div>
+</div>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="#gioi-thieu"><svg><use href="#s-cloud"/></svg>Portfolio</a>
+    <nav>
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#du-an">Dự án</a>
+      <a href="#tong-ket">Tổng kết</a>
+    </nav>
+    <a class="contact" href="#lien-he">Liên hệ ♡</a>
+  </div>
+</header>
+
+<main>
+<!-- ============ GIỚI THIỆU ============ -->
+<div class="page" id="p-gioi-thieu">
+  <div class="wrap hero">
+    <div>
+      <span class="chip"><svg><use href="#heart"/></svg><span data-f="course"></span></span>
+      <h1 class="title">Xin chào, mình là<span class="nm" data-f="name"></span></h1>
+      <p class="lead">Chào mừng bạn ghé thăm góc học tập nho nhỏ của mình! Đây là nơi lưu lại hành trình, kiến thức và những sản phẩm mình đã làm trong học phần <b data-f="course"></b>.</p>
+      <div class="btns">
+        <a class="pill pill-pink" href="#about">Làm quen với mình <svg><use href="#heart"/></svg></a>
+        <a class="pill pill-soft" href="#du-an">Xem bài thực hành <svg><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="photo-box">
+      <svg class="st-hi"><use href="#s-hi"/></svg>
+      <svg class="st-heart"><use href="#s-heart"/></svg>
+      <div class="photo"><img data-src="photo" alt="Ảnh đại diện"></div>
+      <div class="quick">
+        <span class="tag">Thẻ sinh viên ✿</span>
+        <div class="row"><span>Họ tên</span><b data-f="name"></b></div>
+        <div class="row"><span>MSSV</span><b data-f="mssv"></b></div>
+        <div class="row"><span>Ngành</span><b data-f="major"></b></div>
+        <div class="row"><span>Lớp</span><b data-f="className"></b></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ribbon" aria-hidden="true"><div id="mq"></div></div>
+
+  <section class="block wrap" id="about">
+    <span class="chip"><svg><use href="#star"/></svg>Góc nhỏ của mình</span>
+    <h2 class="title" style="margin-top:14px">Một chút <em>về mình</em></h2>
+    <div class="about-grid">
+      <div class="card c-butter hov">
+        <svg class="sticker" style="top:-26px;right:-16px"><use href="#s-star"/></svg>
+        <span class="label">Thông tin sinh viên</span>
+        <div class="row"><span>Họ và tên</span><b data-f="name"></b></div>
+        <div class="row"><span>Mã sinh viên</span><b data-f="mssv"></b></div>
+        <div class="row"><span>Ngành học</span><b data-f="major"></b></div>
+        <div class="row"><span>Lớp</span><b data-f="className"></b></div>
+        <div class="row stack"><span>Trường</span><b data-f="school"></b></div>
+        <div class="row stack"><span>Học phần</span><b data-f="course"></b></div>
+      </div>
+      <div class="card c-pink hov">
+        <svg class="sticker" style="top:-26px;right:24px"><use href="#s-bow"/></svg>
+        <h3 class="h-sec"><span class="dot">01</span>Giới thiệu ngắn</h3>
+        <p><b>Họ tên, ngành học:</b> <span data-f="intro"></span></p>
+        <p><b>Sở thích:</b> <span data-f="hobby"></span></p>
+      </div>
+    </div>
+    <div class="two">
+      <div class="card c-lav hov">
+        <svg class="sticker" style="top:-26px;right:-14px"><use href="#s-rainbow"/></svg>
+        <h3 class="h-sec"><span class="dot">02</span>Mục tiêu học tập và định hướng phát triển</h3>
+        <div class="cols">
+          <div><span class="label">Mục tiêu học tập</span><p data-f="goalStudy"></p></div>
+          <div><span class="label">Định hướng phát triển</span><p data-f="goalGrow"></p></div>
+        </div>
+      </div>
+      <div class="card c-mint hov">
+        <svg class="sticker" style="bottom:-22px;right:-12px"><use href="#s-flower"/></svg>
+        <h3 class="h-sec"><span class="dot">03</span>Mục tiêu thiết lập portfolio</h3>
+        <p style="margin-top:18px" data-f="portfolioGoal"></p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ DỰ ÁN ============ -->
+<div class="page" id="p-du-an">
+  <section class="block wrap">
+    <div class="proj-head">
+      <div>
+        <span class="chip"><svg><use href="#star"/></svg>Bộ sưu tập bài thực hành</span>
+        <h1 class="title" style="margin-top:14px">Dự án <em>của mình</em></h1>
+        <p class="sub">Những ý tưởng, thử nghiệm và điều mình học được qua từng chương.</p>
+      </div>
+      <div class="card c-butter proj-note hov">
+        <svg class="sticker" style="top:-28px;right:-14px"><use href="#s-cloud"/></svg>
+        <span class="label">Học phần</span>
+        <h3 data-f="course"></h3>
+        <small>Tổng cộng: <span id="count"></span> bài thực hành</small>
+      </div>
+    </div>
+    <div class="grid3" id="projects"></div>
+  </section>
+</div>
+
+<!-- ============ TỔNG KẾT ============ -->
+<div class="page" id="p-tong-ket">
+  <section class="block wrap refl">
+    <div class="center">
+      <span class="chip"><svg><use href="#spark"/></svg>Trang cuối cuốn nhật ký</span>
+      <h1 class="title" style="margin-top:14px">Nhìn lại <em>hành trình</em></h1>
+      <p class="sub">Mỗi bước nhỏ đều là một phần của chặng đường dài.</p>
+    </div>
+    <div class="narrow">
+      <div class="card c-pink hov" style="margin-top:64px">
+        <svg class="sticker" style="top:-26px;right:30px"><use href="#s-heart"/></svg>
+        <h2 class="h-sec"><span class="dot">01</span>Trải nghiệm cá nhân</h2>
+        <p data-f="experience"></p>
+      </div>
+      <h2 class="h-sec" style="margin-top:80px"><span class="dot">02</span>Những điều mình học được</h2>
+      <p class="sub" style="margin-top:6px" data-f="learnedIntro"></p>
+      <div class="grid2" id="learned"></div>
+      <div class="card c-sky hov" style="margin-top:64px">
+        <svg class="sticker" style="top:-26px;right:-12px"><use href="#s-rainbow"/></svg>
+        <h2 class="h-sec"><span class="dot">03</span>Thách thức &amp; định hướng tương lai</h2>
+        <p data-f="future"></p>
+      </div>
+      <div class="quote center">
+        <span class="mark">“</span>
+        <blockquote data-f="quote"></blockquote>
+        <div class="icons"><svg style="color:#ff7aa8"><use href="#heart"/></svg><svg style="color:#ffd86b"><use href="#star"/></svg><svg style="color:#8b6fe0"><use href="#spark"/></svg></div>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer id="lien-he">
+  <svg class="wave" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40V22C120 2 240 2 360 18s240 18 360 0 240-18 360 0 240 18 360-2V40z" fill="#e6dcff"/></svg>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>Portfolio ♡</h3>
+        <p>Góc nhỏ lưu giữ hành trình học tập, những thử nghiệm và kỷ niệm đáng yêu trong học phần <b data-f="course"></b>.</p>
+      </div>
+      <div>
+        <h5>Mục lục</h5>
+        <ul><li><a href="#gioi-thieu">✿ Giới thiệu</a></li><li><a href="#du-an">✿ Dự án</a></li><li><a href="#tong-ket">✿ Tổng kết</a></li></ul>
+      </div>
+      <div>
+        <h5>Liên hệ</h5>
+        <b data-f="name"></b>
+        <div class="ci"><i><svg><use href="#i-mail"/></svg></i><a id="mail" data-f="email"></a></div>
+        <div class="ci"><i><svg><use href="#i-phone"/></svg></i><a id="tel" data-f="phone"></a></div>
+      </div>
+    </div>
+    <div class="fbot"><b>Made with love ♡</b><span><span data-f="name"></span> · <span data-f="school"></span></span></div>
+  </div>
+</footer>
+
+<script>
+const C = CONFIG, esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.title = `${C.name} – Digital Portfolio`;
+document.querySelectorAll('[data-f]').forEach(el => el.textContent = C[el.dataset.f] ?? '');
+document.querySelectorAll('[data-src]').forEach(el => el.src = C[el.dataset.src]);
+mail.href = 'mailto:' + C.email; tel.href = 'tel:' + String(C.phone).replace(/\s+/g, '');
+count.textContent = String(C.projects.length).padStart(2, '0');
+mq.innerHTML = Array(2).fill(Array(6).fill(`<span>${esc(C.name)}<svg><use href="#heart"/></svg>Digital Portfolio<svg><use href="#spark"/></svg></span>`).join('')).join('');
+
+const pc = ['c-pink', 'c-lav', 'c-mint', 'c-butter', 'c-sky', 'c-pink'];
+const ps = ['s-heart', 's-star', 's-flower', 's-cloud', 's-bow', 's-rainbow'];
+projects.innerHTML = C.projects.map((p, i) => {
+  const n = String(i + 1).padStart(2, '0');
+  return `<article class="card pcard hov ${pc[i % pc.length]}"><svg class="sticker"><use href="#${ps[i % ps.length]}"/></svg>
+    <div class="top"><span class="no">Bài ${n}</span></div>
+    <h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p>
+    <div class="foot"><a class="pill pill-pink" href="${esc(p.link)}" target="_blank" rel="noopener"><svg><use href="#doc"/></svg>Xem bài làm<svg><use href="#arrow"/></svg></a></div>
+  </article>`;
+}).join('');
+
+const nc = ['c-butter', 'c-mint', 'c-lav', 'c-pink'], ns = ['s-star', 's-flower', 's-cloud', 's-heart'];
+learned.innerHTML = C.learned.map((l, i) => `<div class="card note hov ${nc[i % 4]}"><svg class="sticker"><use href="#${ns[i % 4]}"/></svg>
+  <span class="label">Ghi chú ${String(i + 1).padStart(2, '0')}</span><h4>${esc(l.title)}</h4><p>${esc(l.desc)}</p></div>`).join('');
+
+// router: #gioi-thieu | #du-an | #tong-ket ; anchor khác (#about, #lien-he) chỉ cuộn
+const pages = ['gioi-thieu', 'du-an', 'tong-ket'];
+function route() {
+  const h = location.hash.slice(1);
+  if (h && !pages.includes(h) && document.querySelector('.page.show')) return;
+  const cur = pages.includes(h) ? h : 'gioi-thieu';
+  pages.forEach(p => document.getElementById('p-' + p).classList.toggle('show', p === cur));
+  document.querySelectorAll('nav a').forEach(a => a.classList.toggle('active', a.hash === '#' + cur));
+  if (pages.includes(h) || !h) scrollTo({ top: 0, behavior: 'instant' });
+  else document.getElementById(h)?.scrollIntoView();
+}
+addEventListener('hashchange', route); route();
+
+// reveal on scroll
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.hero>div, .chip, .title, .sub, .about-grid>*, .two>*, .pcard, .note, .refl .card, .h-sec, .proj-note, .quote, .fgrid>*').forEach(el => {
+  if (el.closest('.reveal')) return;
+  el.classList.add('reveal');
+  const sib = [...el.parentElement.children].filter(c => c.classList.contains('reveal'));
+  el.style.setProperty('--d', (sib.indexOf(el) % 3) * 0.12 + 's');
+  io.observe(el);
+});
+</script>
+</body>
+</html>

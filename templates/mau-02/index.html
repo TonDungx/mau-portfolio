@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Portfolio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 fill=%22%23e10600%22/%3E%3Crect x=%224%22 y=%224%22 width=%228%22 height=%228%22 fill=%22%23fff%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap&subset=vietnamese" rel="stylesheet">
+<script>
+/*CONFIG_START*/
+const CONFIG = {
+  name: "Nguyễn Văn A",
+  mssv: "20000001",
+  major: "Ngôn ngữ Anh",
+  className: "VNU1001 QHF2",
+  school: "Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU)",
+  course: "Nhập môn Công nghệ số & Ứng dụng trí tuệ nhân tạo",
+  email: "nguyenvana@vnu.edu.vn",
+  phone: "0900 000 000",
+  photo: "avatar.svg",
+  intro: "Xin chào mọi người! Mình là Nguyễn Văn A (Mã số sinh viên 20000001). Mình đang là sinh viên năm nhất theo học ngành Ngôn ngữ Anh tại Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU).",
+  hobby: "Mình là một người yêu thích tìm hiểu công nghệ số và khám phá các công cụ AI hỗ trợ trong học tập. Ngoài giờ học, mình thường đọc sách, học ngoại ngữ, chụp ảnh và xem phim nước ngoài. Những sở thích này giúp mình phát triển khả năng tư duy sáng tạo, tự học và thích nghi với môi trường số.",
+  goalStudy: "Thành thạo công cụ học tập và AI, nâng cao năng lực số, phát triển tư duy phản biện và chuẩn bị cho khả năng làm việc tương lai.",
+  goalGrow: "Phát triển ngoại ngữ và chuyên môn, trở thành công dân số thông minh và không ngừng học hỏi, cập nhật xu hướng công nghệ.",
+  portfolioGoal: "Trang web này được xây dựng với vai trò là không gian tổng hợp và trưng bày toàn bộ sản phẩm thực hành thực tế qua từng chương học. Điều này giúp chứng minh khả năng ứng dụng các kỹ năng số đã học vào thực tế, nâng cao hiệu suất làm việc và thể hiện tư duy học thuật có trách nhiệm.",
+  // link: dán link Google Drive / PDF / Canva của từng bài
+  projects: [
+    { title: "Thao tác cơ bản với tệp tin và thư mục", desc: "Học cách quản lý tệp tin, tổ chức sơ đồ thư mục khoa học, bảo mật dữ liệu và sao lưu đồng bộ trên nền tảng đám mây.", link: "#" },
+    { title: "Tìm kiếm và đánh giá thông tin học thuật", desc: "Sử dụng các công cụ tìm kiếm dữ liệu học thuật nâng cao, đánh giá độ tin cậy của tài liệu tham khảo và trích dẫn khoa học chuẩn xác.", link: "#" },
+    { title: "Viết Prompt hiệu quả cho các tác vụ học tập", desc: "Thiết kế cấu trúc câu lệnh thông minh (prompts) để cộng tác hiệu quả với các mô hình ngôn ngữ lớn nhằm tối ưu hóa học tập.", link: "#" },
+    { title: "Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm", desc: "Ứng dụng các văn phòng trực tuyến và bảng tương tác đám mây để quản lý tiến độ, phân công công việc và kết nối nhóm hiệu quả.", link: "#" },
+    { title: "Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung", desc: "Khai thác AI sáng tạo văn bản, lập đề cương, thiết kế ảnh minh họa bám sát các ý tưởng truyền thông nghệ thuật độc đáo.", link: "#" },
+    { title: "Sử dụng AI có trách nhiệm trong học tập và nghiên cứu", desc: "Nhận thức sâu sắc về bản quyền, liêm chính học thuật, phòng tránh thiên kiến và ứng dụng các mô hình AI một cách có đạo đức.", link: "#" }
+  ],
+  experience: "Ban đầu, mình nghĩ công nghệ số và AI là những lĩnh vực khá xa lạ. Tuy nhiên, qua từng buổi học và các bài thực hành, mình dần có cơ hội khám phá nhiều công cụ mới, thử nghiệm những ý tưởng sáng tạo và áp dụng chúng vào thực tế. Đây không chỉ là một học phần cung cấp kiến thức mà còn giúp mình thay đổi cách tiếp cận việc học và nhìn nhận vai trò của công nghệ trong cuộc sống.",
+  learnedIntro: "Sau học phần, mình đã tích lũy thêm nhiều kiến thức và kỹ năng hữu ích:",
+  learned: [
+    { title: "Kỹ năng số", desc: "Làm quen và sử dụng các công cụ công nghệ phục vụ học tập, sáng tạo." },
+    { title: "Ứng dụng AI", desc: "Biết cách khai thác AI như một công cụ hỗ trợ tìm kiếm ý tưởng và giải quyết vấn đề." },
+    { title: "Tư duy sáng tạo", desc: "Học cách phát triển ý tưởng, thử nghiệm và biến ý tưởng thành sản phẩm thực tế." },
+    { title: "Kỹ năng tự học", desc: "Chủ động tìm tòi, thích nghi với công nghệ mới và không ngại thử những điều chưa biết." }
+  ],
+  future: "Trong quá trình học, mình đôi khi gặp khó khăn khi làm quen với những công cụ mới, xử lý lỗi kỹ thuật và biến ý tưởng thành sản phẩm hoàn chỉnh. Tuy nhiên, những thử thách đó cũng giúp mình kiên nhẫn và chủ động hơn. Trong tương lai, mình muốn tiếp tục trau dồi kỹ năng số, khám phá thêm các ứng dụng AI và vận dụng những kiến thức đã học vào việc học tập cũng như công việc.",
+  quote: "Every ending is a new beginning."
+};
+/*CONFIG_END*/
+</script>
+<style>
+:root{
+  --ink:#0d0d0d; --mute:#6f6f6f; --line:#d9d9d9; --paper:#fff; --red:#e10600;
+  --f:"Be Vietnam Pro",system-ui,"Segoe UI",Arial,sans-serif;
+  --ease:cubic-bezier(.2,.7,.1,1); --gap:24px; --pad:48px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);color:var(--ink);background:var(--paper);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+main{overflow-x:clip}
+.wrap{max-width:1320px;margin:0 auto;padding-inline:var(--pad)}
+.g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
+.lbl{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.red{color:var(--red)}
+[id]{scroll-margin-top:90px}
+
+/* progress + header */
+.prog{position:fixed;top:0;left:0;right:0;height:3px;background:var(--red);transform-origin:0 50%;transform:scaleX(0);z-index:60}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--ink)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:15px;letter-spacing:-.01em;min-width:0}
+.logo i{width:18px;height:18px;background:var(--red);flex:none;transition:transform .5s var(--ease)}
+.logo:hover i{transform:rotate(90deg)}
+.logo span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav{display:flex;gap:36px}
+nav a{position:relative;font-size:14px;font-weight:500;padding-block:6px;white-space:nowrap}
+nav a b{font-weight:500;color:var(--mute);margin-right:8px;font-variant-numeric:tabular-nums}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+nav a:hover::after,nav a.active::after{transform:scaleX(1);transform-origin:left}
+nav a.active b{color:var(--red)}
+.hc{font-size:14px;font-weight:600;display:flex;gap:8px;align-items:center}
+.hc::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
+
+/* pages */
+.page{display:none}
+.page.show{display:block;animation:pageIn .65s var(--ease) both}
+@keyframes pageIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
+/* masked word reveal */
+.mask .w{display:inline-block;overflow:hidden;vertical-align:top;padding-block:.16em .08em;margin-block:-.16em -.08em}
+.mask .w>span{display:inline-block;transform:translateY(110%);transition:transform .9s var(--ease);transition-delay:calc(var(--i,0) * 60ms + var(--d,0s))}
+.mask.in .w>span{transform:none}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.rule{position:relative;height:1px}
+.rule::before{content:"";position:absolute;inset:0;background:var(--ink);transform:scaleX(0);transform-origin:0 50%;transition:transform 1.1s var(--ease)}
+.rule.in::before{transform:scaleX(1)}
+
+/* hero */
+.hero{padding-block:56px 96px}
+.hero-meta{align-items:end;padding-bottom:20px}
+.hero h1{grid-column:1/-1;font-size:clamp(44px,12.5vw,164px);font-weight:800;line-height:.95;letter-spacing:-.055em;margin-block:28px 8px;overflow-wrap:anywhere}
+.hero h1 .dot{color:var(--red)}
+.hero-lead{font-size:20px;line-height:1.5;max-width:30em}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:12px;padding:15px 24px;font-size:14px;font-weight:600;border:1px solid var(--ink);background:var(--paper);color:var(--ink);isolation:isolate}
+.btn::before{content:"";position:absolute;inset:0;background:var(--ink);transform:translateX(-101%);transition:transform .5s var(--ease);z-index:-1}
+.btn:hover{color:#fff}
+.btn:hover::before{transform:none}
+.btn .ar{display:inline-block;transition:transform .5s var(--ease)}
+.btn:hover .ar{transform:translateX(4px)}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.dark::before{background:var(--red)}
+.btn{transition:color .35s var(--ease)}
+.photo{position:relative;align-self:start}
+.photo .fr{position:relative;overflow:hidden;aspect-ratio:4/5;background:#eee}
+.photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:transform 1s var(--ease)}
+.photo:hover img{transform:scale(1.05)}
+.photo .sq{position:absolute;right:-14px;top:-14px;width:56px;height:56px;background:var(--red);z-index:-1;transition:transform .6s var(--ease)}
+.photo:hover .sq{transform:translate(6px,-6px)}
+.photo .cap{margin-top:12px;font-size:12px;color:var(--mute);display:flex;justify-content:space-between;gap:8px}
+.qi{align-self:start}
+.qi .row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:14px;padding-block:14px;border-top:1px solid var(--line);font-size:14px}
+.qi .row:last-child{border-bottom:1px solid var(--line)}
+.qi .row span{color:var(--mute)}
+.qi .row b{font-weight:600;overflow-wrap:anywhere}
+
+/* sections */
+.sec{padding-block:88px}
+.sec + .sec{padding-top:0}
+.sh{align-items:start;margin-bottom:8px}
+.sh .no{font-size:64px;font-weight:800;line-height:1;letter-spacing:-.05em;color:var(--red);font-variant-numeric:tabular-nums}
+.sh h2{font-size:clamp(28px,3vw,40px);font-weight:700;line-height:1.15;letter-spacing:-.03em;margin-top:14px}
+.body{padding-top:32px}
+.lead{font-size:clamp(20px,2vw,28px);line-height:1.45;font-weight:500;letter-spacing:-.015em}
+.txt{color:#3a3a3a;font-size:17px;line-height:1.7}
+.txt+.lbl,.lead+.lbl{margin-top:36px}
+.lbl+.txt,.lbl+.lead{margin-top:10px}
+.tbl .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:var(--gap);padding-block:18px;border-bottom:1px solid var(--line);font-size:16px}
+.tbl .row:first-child{border-top:1px solid var(--ink)}
+.tbl .row span{color:var(--mute)}
+.tbl .row b{font-weight:600;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+.two>div{border-top:1px solid var(--ink);padding-top:18px}
+.stmt{border-left:4px solid var(--red);padding-left:28px}
+
+/* page title */
+.ph{padding-block:64px 40px}
+.ph h1{grid-column:1/-1;font-size:clamp(56px,11vw,176px);font-weight:800;line-height:.92;letter-spacing:-.06em;margin-top:20px}
+.ph h1 .dot{color:var(--red)}
+.ph .aside{align-self:end;font-size:15px;color:#3a3a3a}
+.ph .aside b{display:block;color:var(--ink);font-weight:600;margin-top:6px}
+
+/* projects */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px var(--gap);padding-block:48px 120px}
+.card{position:relative;display:flex;flex-direction:column;padding-top:22px}
+.card::before,.card::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--ink)}
+.card::after{background:var(--red);transform:scaleX(0);transform-origin:0 50%;transition:transform .6s var(--ease)}
+.card:hover::after{transform:scaleX(1)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.card .n{font-size:88px;font-weight:800;line-height:.9;letter-spacing:-.06em;font-variant-numeric:tabular-nums;display:inline-block;transition:transform .6s var(--ease)}
+.card:hover .n{transform:translateX(8px)}
+.card .n i{font-style:normal;color:var(--red)}
+.card h3{font-size:22px;font-weight:700;line-height:1.3;letter-spacing:-.02em;margin-top:28px}
+.card p{color:#4a4a4a;font-size:15px;margin-top:12px;flex:1}
+.card .btn{margin-top:28px;align-self:flex-start}
+
+/* reflection */
+.notes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap);margin-top:40px}
+.nt{position:relative;padding-top:18px}
+.nt::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--ink)}
+.nt::after{content:"";position:absolute;left:0;top:0;width:32px;height:3px;background:var(--red);transform-origin:0 50%;transition:transform .6s var(--ease)}
+.nt:hover::after{transform:scaleX(3)}
+.nt .k{font-size:13px;font-weight:600;color:var(--red);font-variant-numeric:tabular-nums}
+.nt h4{font-size:20px;font-weight:700;letter-spacing:-.02em;margin-top:22px;line-height:1.3}
+.nt p{color:#4a4a4a;font-size:15px;margin-top:10px}
+.qt{background:var(--red);color:#fff;padding-block:120px;margin-top:40px}
+.qt .lbl{color:rgba(255,255,255,.8)}
+.qt blockquote{grid-column:1/-1;font-size:clamp(40px,7vw,112px);font-weight:800;line-height:1;letter-spacing:-.05em;margin-top:28px;overflow-wrap:anywhere}
+
+/* footer */
+footer{background:var(--ink);color:#bdbdbd;padding-block:96px 36px}
+footer .fn{grid-column:1/-1;font-size:clamp(40px,7vw,104px);font-weight:800;line-height:.95;letter-spacing:-.05em;color:#fff;overflow-wrap:anywhere}
+footer .fn .dot{color:var(--red)}
+.fcols{margin-top:72px;row-gap:40px}
+footer .lbl{color:#8a8a8a;margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:10px}
+footer .ln{position:relative;color:#fff;display:inline-block;overflow-wrap:anywhere}
+footer .ln::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:var(--red);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+footer .ln:hover::after{transform:scaleX(1);transform-origin:left}
+footer p{font-size:15px}
+.fbot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:80px;padding-top:24px;border-top:1px solid #333;font-size:13px}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv,.mask .w>span{opacity:1;transform:none}.rule::before{transform:none}
+}
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .notes{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}
+}
+@media (max-width:860px){
+  :root{--pad:20px;--gap:16px}
+  .g>*{grid-column:1/-1!important}
+  .hc,nav a b{display:none}
+  nav{gap:18px}
+  nav a{font-size:13px}
+  header .wrap{height:58px}
+  .hero{padding-block:32px 64px}
+  .hero-meta .lbl+.lbl{margin-top:6px}
+  .hero-meta .lbl{text-align:left!important}
+  .photo{margin-top:48px;max-width:420px;margin-right:14px}
+  .qi{margin-top:40px}
+  .sec{padding-block:64px}
+  .sh{margin-bottom:0}
+  .sh .no{font-size:48px}
+  .tbl .row{grid-template-columns:1fr;gap:2px}
+  .two,.cards,.notes{grid-template-columns:1fr}
+  .cards{row-gap:48px;padding-block:32px 80px}
+  .card .n{font-size:68px}
+  .ph{padding-block:40px 24px}
+  .ph .aside{margin-top:24px}
+  .stmt{padding-left:18px}
+  .qt{padding-block:80px}
+  footer{padding-block:64px 28px}
+  .fcols{margin-top:48px}
+}
+@media (max-width:420px){
+  .logo span{max-width:118px}
+  nav{gap:14px}
+  nav a{font-size:12.5px}
+}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#gioi-thieu"><i></i><span>Portfolio · <span data-f="name"></span></span></a>
+    <nav>
+      <a href="#gioi-thieu"><b>01</b>Giới thiệu</a>
+      <a href="#du-an"><b>02</b>Dự án</a>
+      <a href="#tong-ket"><b>03</b>Tổng kết</a>
+    </nav>
+    <a class="hc" href="#lien-he">Liên hệ</a>
+  </div>
+</header>
+
+<main>
+<!-- ============ GIỚI THIỆU ============ -->
+<div class="page" id="p-gioi-thieu">
+  <section class="wrap hero">
+    <div class="g hero-meta">
+      <div class="lbl rv" style="grid-column:1/4">Digital Portfolio — 2026</div>
+      <div class="lbl rv" style="grid-column:4/10" data-f="course"></div>
+      <div class="lbl rv" style="grid-column:10/13;text-align:right">Trang 01 / 03</div>
+    </div>
+    <div class="rule"></div>
+    <div class="g">
+      <h1 class="mask" id="heroName" data-dot data-f="name"></h1>
+    </div>
+    <div class="rule" style="margin-top:20px"></div>
+    <div class="g" style="margin-top:40px">
+      <div style="grid-column:1/6" class="rv">
+        <p class="hero-lead">Chào mừng bạn đến với hồ sơ học tập số của mình — nơi lưu lại hành trình, kiến thức và các sản phẩm thực hành trong học phần <b data-f="course"></b>.</p>
+        <div class="btns">
+          <a class="btn dark" href="#thong-tin">Tham quan portfolio <span class="ar">↓</span></a>
+          <a class="btn" href="#du-an">Xem các bài thực hành <span class="ar">→</span></a>
+        </div>
+      </div>
+      <figure class="photo rv" style="grid-column:7/10;--d:.12s">
+        <div class="fr"><img data-src="photo" alt="Ảnh đại diện"></div>
+        <span class="sq"></span>
+        <figcaption class="cap"><span>Fig. 01</span><span>MSSV <span data-f="mssv"></span></span></figcaption>
+      </figure>
+      <div class="qi rv" style="grid-column:10/13;--d:.24s">
+        <div class="row"><span>Họ tên</span><b data-f="name"></b></div>
+        <div class="row"><span>MSSV</span><b data-f="mssv"></b></div>
+        <div class="row"><span>Ngành</span><b data-f="major"></b></div>
+        <div class="row"><span>Lớp</span><b data-f="className"></b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="thong-tin">
+    <div class="g">
+      <div class="sh" style="grid-column:1/5"><div class="no rv">01</div><h2 class="mask">Thông tin sinh viên</h2></div>
+      <div class="tbl body rv" style="grid-column:5/13">
+        <div class="row"><span>Họ và tên</span><b data-f="name"></b></div>
+        <div class="row"><span>Mã sinh viên</span><b data-f="mssv"></b></div>
+        <div class="row"><span>Ngành học</span><b data-f="major"></b></div>
+        <div class="row"><span>Lớp</span><b data-f="className"></b></div>
+        <div class="row"><span>Trường</span><b data-f="school"></b></div>
+        <div class="row"><span>Học phần</span><b data-f="course"></b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec">
+    <div class="g">
+      <div class="sh" style="grid-column:1/5"><div class="no rv">02</div><h2 class="mask">Giới thiệu ngắn</h2></div>
+      <div class="body" style="grid-column:5/13">
+        <div class="lbl rv">Họ tên, ngành học</div>
+        <p class="lead rv" data-f="intro"></p>
+        <div class="lbl rv">Sở thích</div>
+        <p class="txt rv" data-f="hobby"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec">
+    <div class="g">
+      <div class="sh" style="grid-column:1/5"><div class="no rv">03</div><h2 class="mask">Mục tiêu học tập &amp; định hướng phát triển</h2></div>
+      <div class="body two" style="grid-column:5/13">
+        <div class="rv"><div class="lbl">Mục tiêu học tập</div><p class="txt" style="margin-top:10px" data-f="goalStudy"></p></div>
+        <div class="rv" style="--d:.12s"><div class="lbl">Định hướng phát triển</div><p class="txt" style="margin-top:10px" data-f="goalGrow"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec">
+    <div class="g">
+      <div class="sh" style="grid-column:1/5"><div class="no rv">04</div><h2 class="mask">Mục tiêu thiết lập portfolio</h2></div>
+      <div class="body" style="grid-column:5/13">
+        <p class="lead stmt rv" data-f="portfolioGoal"></p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ DỰ ÁN ============ -->
+<div class="page" id="p-du-an">
+  <section class="wrap ph">
+    <div class="g">
+      <div class="lbl rv" style="grid-column:1/4">Trang 02 / 03</div>
+      <div class="lbl rv" style="grid-column:4/13">Bộ sưu tập bài thực hành</div>
+    </div>
+    <div class="g">
+      <h1 class="mask" data-dot>Dự án</h1>
+    </div>
+    <div class="g" style="margin-top:32px">
+      <p class="lead rv" style="grid-column:1/8">Sáu bài thực hành — mỗi bài là một bước trong hành trình làm quen với công nghệ số và trí tuệ nhân tạo.</p>
+      <div class="aside rv" style="grid-column:9/13;--d:.12s">Học phần<b data-f="course"></b><span class="red" style="display:block;margin-top:10px;font-weight:600">Tổng cộng: 06 bài</span></div>
+    </div>
+  </section>
+  <section class="wrap">
+    <div class="cards" id="projects"></div>
+  </section>
+</div>
+
+<!-- ============ TỔNG KẾT ============ -->
+<div class="page" id="p-tong-ket">
+  <section class="wrap ph">
+    <div class="g">
+      <div class="lbl rv" style="grid-column:1/4">Trang 03 / 03</div>
+      <div class="lbl rv" style="grid-column:4/13">Nhìn lại hành trình</div>
+    </div>
+    <div class="g">
+      <h1 class="mask" data-dot>Tổng kết</h1>
+    </div>
+  </section>
+
+  <section class="wrap sec" style="padding-top:40px">
+    <div class="g">
+      <div class="sh" style="grid-column:1/5"><div class="no rv">01</div><h2 class="mask">Trải nghiệm cá nhân</h2></div>
+      <div class="body" style="grid-column:5/13"><p class="lead rv" data-f="experience"></p></div>
+    </div>
+  </section>
+
+  <section class="wrap sec">
+    <div class="g">
+      <div class="sh" style="grid-column:1/5"><div class="no rv">02</div><h2 class="mask">Những điều mình học được</h2></div>
+      <div class="body" style="grid-column:5/13"><p class="txt rv" data-f="learnedIntro"></p></div>
+    </div>
+    <div class="notes" id="learned"></div>
+  </section>
+
+  <section class="wrap sec">
+    <div class="g">
+      <div class="sh" style="grid-column:1/5"><div class="no rv">03</div><h2 class="mask">Thách thức &amp; định hướng tương lai</h2></div>
+      <div class="body" style="grid-column:5/13"><p class="txt rv stmt" data-f="future"></p></div>
+    </div>
+  </section>
+
+  <section class="qt">
+    <div class="wrap">
+      <div class="lbl rv">04 — Lời kết</div>
+      <div class="g"><blockquote class="mask" id="quote"></blockquote></div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer id="lien-he">
+  <div class="wrap">
+    <div class="lbl">Liên hệ</div>
+    <div class="g"><div class="fn mask" id="footName" data-dot></div></div>
+    <div class="g fcols">
+      <div style="grid-column:1/5">
+        <div class="lbl">Thông tin liên hệ</div>
+        <ul>
+          <li><a class="ln" id="mail" data-f="email"></a></li>
+          <li><a class="ln" id="tel" data-f="phone"></a></li>
+        </ul>
+      </div>
+      <div style="grid-column:5/9">
+        <div class="lbl">Học phần</div>
+        <p data-f="course"></p>
+      </div>
+      <div style="grid-column:9/13">
+        <div class="lbl">Mục lục</div>
+        <ul>
+          <li><a class="ln" href="#gioi-thieu">01 — Giới thiệu</a></li>
+          <li><a class="ln" href="#du-an">02 — Dự án</a></li>
+          <li><a class="ln" href="#tong-ket">03 — Tổng kết</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot"><span><span data-f="name"></span> · <span data-f="school"></span></span><span>Digital Portfolio</span></div>
+  </div>
+</footer>
+
+<script>
+const C = CONFIG, esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+document.title = `${C.name} – Digital Portfolio`;
+$$('[data-f]').forEach(el => el.textContent = C[el.dataset.f]);
+$$('[data-src]').forEach(el => el.src = C[el.dataset.src]);
+mail.href = 'mailto:' + C.email; tel.href = 'tel:' + String(C.phone).replace(/\s+/g, '');
+quote.textContent = '“' + C.quote + '”';
+footName.textContent = C.name;
+
+const pad = i => String(i + 1).padStart(2, '0');
+projects.innerHTML = C.projects.map((p, i) => `<article class="card rv" style="--d:${(i % 3) * 0.1}s">
+  <div class="top"><span class="n">${pad(i)}<i>.</i></span><span class="lbl">Bài ${pad(i)}</span></div>
+  <h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p>
+  <a class="btn dark" href="${esc(p.link)}" target="_blank" rel="noopener">Xem bài làm <span class="ar">↗</span></a>
+</article>`).join('');
+learned.innerHTML = C.learned.map((l, i) => `<div class="nt rv" style="--d:${(i % 4) * 0.1}s">
+  <span class="k">${pad(i)} / ${String(C.learned.length).padStart(2, '0')}</span><h4>${esc(l.title)}</h4><p>${esc(l.desc)}</p></div>`).join('');
+
+// split .mask headings into words for the slide-up text reveal
+$$('.mask').forEach(el => {
+  const words = el.textContent.split(/\s+/).filter(Boolean);
+  el.innerHTML = words.map((w, i) => `<span class="w"><span style="--i:${i}">${esc(w)}${el.hasAttribute('data-dot') && i === words.length - 1 ? '<span class="dot">.</span>' : ''}</span></span>`).join(' ');
+});
+
+// router: #gioi-thieu | #du-an | #tong-ket ; anchor khác chỉ cuộn (và mở đúng trang chứa nó)
+const pages = ['gioi-thieu', 'du-an', 'tong-ket'];
+let cur = null;
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  let next = pages.includes(h) ? h : null, target = null;
+  if (!next) {
+    target = h && document.getElementById(h);
+    const pg = target && target.closest('.page');
+    next = pg ? pg.id.slice(2) : (cur || 'gioi-thieu');
+  }
+  if (next !== cur) {
+    pages.forEach(p => document.getElementById('p-' + p).classList.toggle('show', p === next));
+    $$('nav a').forEach(a => a.classList.toggle('active', a.hash === '#' + next));
+    cur = next;
+    if (!target) scrollTo({ top: 0, behavior: 'instant' });
+  }
+  if (target) requestAnimationFrame(() => target.scrollIntoView({ behavior: 'smooth' }));
+}
+addEventListener('hashchange', route); route();
+
+// reveal on scroll
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+$$('.rv, .mask, .rule').forEach(el => io.observe(el));
+
+// scroll progress (transform only, rAF-throttled)
+let tick = false;
+addEventListener('scroll', () => {
+  if (tick) return; tick = true;
+  requestAnimationFrame(() => {
+    const m = document.documentElement.scrollHeight - innerHeight;
+    prog.style.transform = `scaleX(${m > 0 ? scrollY / m : 0})`;
+    tick = false;
+  });
+}, { passive: true });
+</script>
+</body>
+</html>

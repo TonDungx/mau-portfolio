@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Portfolio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect x=%225%22 y=%225%22 width=%2225%22 height=%2225%22 fill=%22%23000%22/%3E%3Crect x=%222%22 y=%222%22 width=%2225%22 height=%2225%22 fill=%22%23ffe14d%22 stroke=%22%23000%22 stroke-width=%223%22/%3E%3Cpath d=%22M9 20V9h4.5a3.5 3.5 0 0 1 0 7H9%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%223%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Lexend:wght@400;500;600;700;800&display=swap&subset=vietnamese" rel="stylesheet">
+<script>
+/*CONFIG_START*/
+const CONFIG = {
+  name: "Nguyễn Văn A",
+  mssv: "20000001",
+  major: "Ngôn ngữ Anh",
+  className: "VNU1001 QHF2",
+  school: "Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU)",
+  course: "Nhập môn Công nghệ số & Ứng dụng trí tuệ nhân tạo",
+  email: "nguyenvana@vnu.edu.vn",
+  phone: "0900 000 000",
+  photo: "avatar.svg",
+  intro: "Xin chào mọi người! Mình là Nguyễn Văn A (Mã số sinh viên 20000001). Mình đang là sinh viên năm nhất theo học ngành Ngôn ngữ Anh tại Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU).",
+  hobby: "Mình là một người yêu thích tìm hiểu công nghệ số và khám phá các công cụ AI hỗ trợ trong học tập. Ngoài giờ học, mình thường đọc sách, học ngoại ngữ, chụp ảnh và xem phim nước ngoài. Những sở thích này giúp mình phát triển khả năng tư duy sáng tạo, tự học và thích nghi với môi trường số.",
+  goalStudy: "Thành thạo công cụ học tập và AI, nâng cao năng lực số, phát triển tư duy phản biện và chuẩn bị cho khả năng làm việc tương lai.",
+  goalGrow: "Phát triển ngoại ngữ và chuyên môn, trở thành công dân số thông minh và không ngừng học hỏi, cập nhật xu hướng công nghệ.",
+  portfolioGoal: "Trang web này được xây dựng với vai trò là không gian tổng hợp và trưng bày toàn bộ sản phẩm thực hành thực tế qua từng chương học. Điều này giúp chứng minh khả năng ứng dụng các kỹ năng số đã học vào thực tế, nâng cao hiệu suất làm việc và thể hiện tư duy học thuật có trách nhiệm.",
+  // link: dán link Google Drive / PDF / Canva của từng bài
+  projects: [
+    { title: "Thao tác cơ bản với tệp tin và thư mục", desc: "Học cách quản lý tệp tin, tổ chức sơ đồ thư mục khoa học, bảo mật dữ liệu và sao lưu đồng bộ trên nền tảng đám mây.", link: "#" },
+    { title: "Tìm kiếm và đánh giá thông tin học thuật", desc: "Sử dụng các công cụ tìm kiếm dữ liệu học thuật nâng cao, đánh giá độ tin cậy của tài liệu tham khảo và trích dẫn khoa học chuẩn xác.", link: "#" },
+    { title: "Viết Prompt hiệu quả cho các tác vụ học tập", desc: "Thiết kế cấu trúc câu lệnh thông minh (prompts) để cộng tác hiệu quả với các mô hình ngôn ngữ lớn nhằm tối ưu hóa học tập.", link: "#" },
+    { title: "Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm", desc: "Ứng dụng các văn phòng trực tuyến và bảng tương tác đám mây để quản lý tiến độ, phân công công việc và kết nối nhóm hiệu quả.", link: "#" },
+    { title: "Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung", desc: "Khai thác AI sáng tạo văn bản, lập đề cương, thiết kế ảnh minh họa bám sát các ý tưởng truyền thông nghệ thuật độc đáo.", link: "#" },
+    { title: "Sử dụng AI có trách nhiệm trong học tập và nghiên cứu", desc: "Nhận thức sâu sắc về bản quyền, liêm chính học thuật, phòng tránh thiên kiến và ứng dụng các mô hình AI một cách có đạo đức.", link: "#" }
+  ],
+  experience: "Ban đầu, mình nghĩ công nghệ số và AI là những lĩnh vực khá xa lạ. Tuy nhiên, qua từng buổi học và các bài thực hành, mình dần có cơ hội khám phá nhiều công cụ mới, thử nghiệm những ý tưởng sáng tạo và áp dụng chúng vào thực tế. Đây không chỉ là một học phần cung cấp kiến thức mà còn giúp mình thay đổi cách tiếp cận việc học và nhìn nhận vai trò của công nghệ trong cuộc sống.",
+  learnedIntro: "Sau học phần, mình đã tích lũy thêm nhiều kiến thức và kỹ năng hữu ích:",
+  learned: [
+    { title: "Kỹ năng số", desc: "Làm quen và sử dụng các công cụ công nghệ phục vụ học tập, sáng tạo." },
+    { title: "Ứng dụng AI", desc: "Biết cách khai thác AI như một công cụ hỗ trợ tìm kiếm ý tưởng và giải quyết vấn đề." },
+    { title: "Tư duy sáng tạo", desc: "Học cách phát triển ý tưởng, thử nghiệm và biến ý tưởng thành sản phẩm thực tế." },
+    { title: "Kỹ năng tự học", desc: "Chủ động tìm tòi, thích nghi với công nghệ mới và không ngại thử những điều chưa biết." }
+  ],
+  future: "Trong quá trình học, mình đôi khi gặp khó khăn khi làm quen với những công cụ mới, xử lý lỗi kỹ thuật và biến ý tưởng thành sản phẩm hoàn chỉnh. Tuy nhiên, những thử thách đó cũng giúp mình kiên nhẫn và chủ động hơn. Trong tương lai, mình muốn tiếp tục trau dồi kỹ năng số, khám phá thêm các ứng dụng AI và vận dụng những kiến thức đã học vào việc học tập cũng như công việc.",
+  quote: "Every ending is a new beginning."
+};
+/*CONFIG_END*/
+</script>
+<style>
+:root{
+  --bg:#fbf7ef; --ink:#000; --muted:#2e2e2e;
+  --yellow:#ffe14d; --pink:#ff6fb5; --blue:#4d7cff; --lime:#b6f24a; --orange:#ff9a3d; --lilac:#c9a7ff; --white:#fff;
+  --b:3px solid #000; --sh:6px 6px 0 #000; --sh-hi:10px 10px 0 #000; --sh-lo:2px 2px 0 #000;
+  --disp:"Space Grotesk","Lexend",system-ui,sans-serif; --sans:"Lexend",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1); --spring:cubic-bezier(.34,1.56,.64,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);line-height:1.65;background:var(--bg);
+  background-image:radial-gradient(#0000001f 1.2px,transparent 1.4px);background-size:22px 22px}
+a{color:inherit}
+img{max-width:100%}
+main{overflow-x:clip}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:32px}
+h1,h2,h3,h4{font-family:var(--disp);line-height:1.1;overflow-wrap:anywhere}
+p,b,span,small{overflow-wrap:anywhere}
+
+/* brutal box */
+.box{background:var(--white);border:var(--b);box-shadow:var(--sh);border-radius:14px;position:relative}
+.hov{transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.hov:hover{transform:translate(-4px,-4px);box-shadow:var(--sh-hi)}
+.sticker{display:inline-block;font-family:var(--disp);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;
+  background:var(--yellow);border:var(--b);box-shadow:3px 3px 0 #000;padding:6px 14px;border-radius:999px;transform:rotate(-3deg)}
+.sticker.pink{background:var(--pink)}.sticker.blue{background:var(--blue);color:#fff}.sticker.lime{background:var(--lime)}
+
+/* button */
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--disp);font-weight:700;font-size:16px;text-decoration:none;
+  padding:14px 24px;border:var(--b);border-radius:12px;background:var(--yellow);color:#000;box-shadow:var(--sh);
+  transition:transform .18s var(--ease),box-shadow .18s var(--ease)}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 #000}
+.btn:active{transform:translate(4px,4px);box-shadow:var(--sh-lo);transition-duration:.06s}
+.btn.pink{background:var(--pink)}.btn.blue{background:var(--blue);color:#fff}.btn.white{background:#fff}.btn.lime{background:var(--lime)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:var(--b)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--disp);font-weight:700;font-size:20px;text-decoration:none;white-space:nowrap}
+.logo i{display:grid;place-items:center;width:38px;height:38px;background:var(--pink);border:var(--b);border-radius:10px;box-shadow:3px 3px 0 #000;font-style:normal;transition:transform .4s var(--spring)}
+.logo:hover i{transform:rotate(-12deg) scale(1.08)}
+nav{display:flex;gap:10px}
+nav a{font-family:var(--disp);font-weight:700;font-size:15px;text-decoration:none;padding:8px 16px;border:var(--b);border-radius:999px;background:#fff;
+  box-shadow:3px 3px 0 #000;transition:transform .18s var(--ease),box-shadow .18s var(--ease),background-color .25s var(--ease);white-space:nowrap}
+nav a:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 #000}
+nav a:active{transform:translate(3px,3px);box-shadow:0 0 0 #000}
+nav a.active{background:var(--yellow)}
+.hdr-cta{padding:10px 18px;font-size:14px;box-shadow:4px 4px 0 #000}
+
+.page{display:none}
+.page.show{display:block;animation:pageIn .55s var(--ease) both}
+@keyframes pageIn{from{opacity:0;transform:translateY(24px) scale(.99)}to{opacity:1;transform:none}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center;padding-block:72px 80px}
+.hero h1{font-size:clamp(40px,5.6vw,80px);font-weight:700;margin:22px 0 20px;letter-spacing:-.02em}
+.hero h1 .hi{display:block;font-size:.5em;margin-bottom:14px}
+.hero h1 .hl{display:inline-block;max-width:100%;background:var(--lime);border:var(--b);box-shadow:var(--sh);padding:.08em .22em .14em;border-radius:14px;transform:rotate(-1.5deg)}
+.hero .lead{font-size:18px;color:var(--muted);max-width:560px}
+.hero .lead b{background:linear-gradient(transparent 60%,var(--yellow) 60%)}
+.btns{display:flex;gap:18px;margin-top:34px;flex-wrap:wrap}
+.photo-zone{position:relative;padding:24px 24px 30px}
+.photo{background:var(--blue);padding:16px;transform:rotate(2deg)}
+.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border:var(--b);border-radius:8px;background:#eee}
+.photo:hover{transform:rotate(0) translate(-4px,-4px)}
+.photo-zone .sticker{position:absolute;z-index:3}
+.st1{top:4px;left:-6px;transform:rotate(-8deg)!important}
+.st2{top:46%;right:-10px;transform:rotate(9deg)!important}
+.spin-badge{position:absolute;right:-18px;top:-26px;z-index:3;width:104px;height:104px;border-radius:50%;background:var(--yellow);border:var(--b);box-shadow:4px 4px 0 #000;display:grid;place-items:center}
+.spin-badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 14s linear infinite}
+.spin-badge b{font-family:var(--disp);font-size:30px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.quick{margin-top:-6px;background:var(--yellow);padding:18px 22px;transform:rotate(-1.2deg);z-index:2}
+.quick:hover{transform:rotate(0) translate(-4px,-4px)}
+.row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:2px dashed #000;font-size:14px}
+.row:last-child{border:0}
+.row span{font-weight:500}
+.row b{text-align:right;font-weight:700;min-width:0}
+
+/* marquee */
+.marquee{background:var(--pink);border-block:var(--b);overflow:hidden;white-space:nowrap;padding-block:16px;transform:rotate(-1.2deg);margin-block:20px;margin-inline:-20px}
+.marquee.alt{background:var(--blue);color:#fff;transform:rotate(1deg)}
+.marquee .track{display:inline-block;will-change:transform;animation:mq 32s linear infinite;font-family:var(--disp);font-weight:700;font-size:26px;text-transform:uppercase}
+.marquee.alt .track{animation-direction:reverse}
+.marquee span{margin-inline:22px}
+@keyframes mq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+
+/* sections */
+section.block{padding-block:80px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.sec-head h2{font-size:clamp(36px,5vw,64px);font-weight:700;letter-spacing:-.02em;margin-top:16px}
+.sec-head p{max-width:440px;font-size:17px;color:var(--muted)}
+.num{display:inline-grid;place-items:center;min-width:48px;height:48px;padding-inline:8px;font-family:var(--disp);font-weight:700;font-size:20px;background:#000;color:#fff;border-radius:10px;flex:none}
+.box h3{font-size:26px;font-weight:700;display:flex;align-items:center;gap:14px}
+.label{font-family:var(--disp);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.about-grid{display:grid;grid-template-columns:5fr 7fr;gap:36px}
+.info{background:var(--lime);padding:32px}
+.info .row{font-size:15px;padding:12px 0}
+.info .stack{display:block}
+.info .stack b{display:block;text-align:left;margin-top:2px}
+.intro{padding:36px 38px}
+.intro p{font-size:17px;margin-top:18px;color:var(--muted)}
+.intro p b{color:#000;background:var(--yellow);padding:0 6px;border:2px solid #000;border-radius:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:40px}
+.goal{padding:34px 36px}
+.goal p{font-size:16px;color:var(--muted)}
+.goal .cols{display:grid;gap:18px;margin-top:22px}
+.mini{border:var(--b);border-radius:12px;padding:16px 18px;background:#fff}
+.mini.y{background:var(--yellow)}.mini.l{background:#e9ffd0}
+.pgoal{background:var(--blue);color:#fff}
+.pgoal p{color:#fff;font-size:17px;margin-top:22px}
+.pgoal .num{background:#fff;color:#000}
+
+/* projects */
+.proj-hero{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:end;padding-block:72px 20px}
+.proj-hero h1{font-size:clamp(48px,7vw,100px);font-weight:700;letter-spacing:-.03em;margin-top:18px}
+.proj-hero h1 em{font-style:normal;color:var(--pink);-webkit-text-stroke:3px #000;paint-order:stroke fill}
+.proj-hero .lead{font-size:18px;color:var(--muted);margin-top:14px;max-width:560px}
+.course-card{background:var(--orange);padding:26px 28px;transform:rotate(2deg)}
+.course-card:hover{transform:rotate(0) translate(-4px,-4px)}
+.course-card h4{font-size:22px;margin:4px 0 14px}
+.count{display:flex;align-items:center;gap:12px;font-family:var(--disp);font-weight:700}
+.count b{font-size:44px;line-height:1}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:50px}
+.card{display:flex;flex-direction:column;padding:28px;min-width:0}
+.card .top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.card .big{font-family:var(--disp);font-weight:700;font-size:64px;line-height:.9;letter-spacing:-.04em}
+.card .tag{transform:rotate(4deg)}
+.card h4{font-size:22px;font-weight:700;margin:22px 0 10px;line-height:1.25}
+.card p{font-size:15px;color:var(--muted);flex:1}
+.card .foot{margin-top:24px;padding-top:20px;border-top:var(--b)}
+.card .ico{width:54px;height:54px;border:var(--b);border-radius:12px;background:#fff;display:grid;place-items:center;transition:transform .4s var(--spring)}
+.card:hover .ico{transform:rotate(-10deg) scale(1.06)}
+.card .ico svg{width:26px;height:26px}
+
+/* reflection */
+.refl-hero{text-align:center;padding-block:72px 30px}
+.refl-hero h1{font-size:clamp(48px,7vw,100px);font-weight:700;letter-spacing:-.03em;margin-top:18px}
+.refl-hero h1 span{display:inline-block;background:var(--yellow);border:var(--b);box-shadow:var(--sh);padding:0 .2em;border-radius:14px;transform:rotate(-2deg)}
+.refl-hero p{font-size:18px;color:var(--muted);margin-top:24px}
+.narrow{max-width:1060px;margin-inline:auto}
+.exp{padding:38px 40px;margin-top:50px}
+.exp p{font-size:17px;color:var(--muted);margin-top:18px}
+.learn-head{margin-top:80px}
+.learn-head h3{font-size:30px;font-weight:700;display:flex;gap:14px;align-items:center}
+.learn-head p{color:var(--muted);margin-top:12px;font-size:17px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:30px}
+.note{padding:28px 30px}
+.note h4{font-size:24px;font-weight:700;margin:12px 0 8px}
+.note p{font-size:16px;color:var(--muted)}
+.future{background:var(--lilac);padding:38px 40px;margin-top:70px}
+.future p{font-size:17px;margin-top:18px}
+.quote{margin-top:90px;margin-bottom:30px;background:#000;color:#fff;border:var(--b);border-radius:18px;padding:70px 40px;text-align:center;box-shadow:8px 8px 0 var(--pink)}
+.quote blockquote{font-family:var(--disp);font-weight:700;font-size:clamp(30px,4.4vw,56px);line-height:1.15;margin-top:22px}
+.quote blockquote::before{content:"“";color:var(--yellow)}
+.quote blockquote::after{content:"”";color:var(--yellow)}
+.stars{display:flex;justify-content:center;gap:14px}
+.stars svg{width:34px;height:34px;animation:bob 2.6s var(--ease) infinite}
+.stars svg:nth-child(2){animation-delay:.25s}.stars svg:nth-child(3){animation-delay:.5s}
+@keyframes bob{50%{transform:translateY(-8px) rotate(12deg)}}
+
+/* footer */
+footer{background:var(--yellow);border-top:var(--b);padding-block:70px 34px;margin-top:40px}
+.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1.2fr;gap:36px}
+footer .box{padding:26px 28px}
+footer h3{font-size:34px;font-weight:700;letter-spacing:-.02em}
+footer h5{font-family:var(--disp);font-size:14px;letter-spacing:.12em;margin-bottom:16px}
+footer p{margin-top:12px;font-size:15px;color:var(--muted)}
+footer ul{list-style:none;display:grid;gap:10px}
+footer ul a{display:inline-block;font-weight:600;text-decoration:none;transition:transform .2s var(--ease)}
+footer ul a:hover{transform:translateX(6px)}
+.ci{display:flex;align-items:center;gap:12px;margin-top:12px;min-width:0}
+.ci i{flex:none;display:grid;place-items:center;width:40px;height:40px;border:var(--b);border-radius:10px;background:var(--pink);box-shadow:3px 3px 0 #000;transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.ci:hover i{transform:translate(-2px,-2px);box-shadow:5px 5px 0 #000}
+.ci i svg{width:20px;height:20px}
+.ci a{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;overflow-wrap:anywhere;min-width:0}
+.fbot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:var(--b);font-family:var(--disp);font-weight:600;font-size:14px}
+
+/* reveal */
+.reveal{opacity:0;translate:0 40px;transition:opacity .7s var(--ease),translate .7s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease);transition-delay:var(--d,0s),var(--d,0s),0s,0s}
+.reveal.in{opacity:1;translate:0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;translate:0 0}}
+
+@media (max-width:980px){
+  .hero,.about-grid,.two,.proj-hero,.grid2,.fgrid{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr 1fr}
+  .photo-zone{max-width:440px;margin-inline:auto;width:100%}
+  .hdr-cta{display:none}
+}
+@media (max-width:640px){
+  .wrap{padding-inline:18px}
+  header .wrap{height:auto;flex-direction:column;gap:10px;padding-block:12px}
+  nav{gap:8px}
+  nav a{font-size:13px;padding:6px 12px}
+  .logo{font-size:17px}.logo i{width:32px;height:32px}
+  .grid3{grid-template-columns:1fr}
+  .hero{padding-block:44px 56px;gap:40px}
+  .intro,.goal,.exp,.future,.info{padding-inline:22px;padding-block:26px}
+  .quote{padding-inline:22px;padding-block:50px}
+  .spin-badge{width:84px;height:84px;right:-6px}
+  .st2{right:-4px}
+  .marquee .track{font-size:20px}
+  section.block{padding-block:56px}
+  .card .big{font-size:52px}
+  .box h3{font-size:22px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 1.5l2.6 7.1 7.4.3-5.8 4.6 2 7.2L12 16.6l-6.2 4.1 2-7.2L2 8.9l7.4-.3z" fill="currentColor" stroke="#000" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i1" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"><path d="M3 6h7l2 2h9v11H3z"/></symbol>
+  <symbol id="i2" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></symbol>
+  <symbol id="i3" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5" stroke-linecap="round"/></symbol>
+  <symbol id="i4" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2"><circle cx="8" cy="9" r="3"/><circle cx="16.5" cy="9" r="3"/><path d="M2.5 19c.8-3 3-4.5 5.5-4.5s4.7 1.5 5.5 4.5M11.5 16c.9-1 2.4-1.5 5-1.5 2.5 0 4.5 1.5 5 4.5"/></symbol>
+  <symbol id="i5" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"><path d="M12 2l2.2 5.8L20 10l-5.8 2.2L12 18l-2.2-5.8L4 10l5.8-2.2z"/><path d="M19 16l.9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9z"/></symbol>
+  <symbol id="i6" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke-linecap="round"/></symbol>
+  <symbol id="ring" viewBox="0 0 100 100"><defs><path id="circ" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text font-family="Space Grotesk,Lexend,sans-serif" font-weight="700" font-size="11.5" letter-spacing="2.4"><textPath href="#circ">DIGITAL ✦ PORTFOLIO ✦ 2026 ✦ </textPath></text></symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#gioi-thieu"><i>✦</i>Digital Portfolio</a>
+    <nav>
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#du-an">Dự án</a>
+      <a href="#tong-ket">Tổng kết</a>
+    </nav>
+    <a class="btn pink hdr-cta" href="#lien-he">Liên hệ</a>
+  </div>
+</header>
+
+<main>
+<!-- ============ GIỚI THIỆU ============ -->
+<div class="page" id="p-gioi-thieu">
+  <div class="wrap hero">
+    <div>
+      <span class="sticker" data-f="course"></span>
+      <h1><span class="hi">Xin chào, mình là</span><span class="hl" data-f="name"></span></h1>
+      <p class="lead">Chào mừng bạn đến với nhật ký học tập số của mình. Đây là nơi ghi lại hành trình trải nghiệm, những kiến thức bổ ích và sản phẩm bài tập sáng tạo đã thực hiện trong học phần <b data-f="course"></b>.</p>
+      <div class="btns">
+        <a class="btn" href="#about">Tham quan portfolio<svg><use href="#down"/></svg></a>
+        <a class="btn white" href="#du-an">Xem các bài thực hành<svg><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="photo-zone">
+      <span class="sticker pink st1">Hello!</span>
+      <span class="sticker lime st2">Sinh viên năm nhất</span>
+      <div class="spin-badge"><svg><use href="#ring"/></svg><b>★</b></div>
+      <div class="box photo hov"><img data-src="photo" alt="Ảnh đại diện"></div>
+      <div class="box quick hov">
+        <div class="row"><span>Họ tên</span><b data-f="name"></b></div>
+        <div class="row"><span>MSSV</span><b data-f="mssv"></b></div>
+        <div class="row"><span>Ngành học</span><b data-f="major"></b></div>
+        <div class="row"><span>Lớp</span><b data-f="className"></b></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee"><div class="track mq"></div></div>
+
+  <section class="block wrap" id="about">
+    <div class="sec-head">
+      <div><span class="sticker blue">Trang nhật ký cá nhân</span><h2>Đôi nét về mình</h2></div>
+      <p>Một chút thông tin, sở thích và những mục tiêu mình đặt ra cho chặng đường học tập.</p>
+    </div>
+    <div class="about-grid">
+      <div class="box info hov">
+        <div class="label">Thông tin sinh viên</div>
+        <div class="row"><span>Họ và tên</span><b data-f="name"></b></div>
+        <div class="row"><span>Mã sinh viên</span><b data-f="mssv"></b></div>
+        <div class="row"><span>Ngành học</span><b data-f="major"></b></div>
+        <div class="row"><span>Lớp</span><b data-f="className"></b></div>
+        <div class="row stack"><span>Trường</span><b data-f="school"></b></div>
+        <div class="row stack"><span>Học phần</span><b data-f="course"></b></div>
+      </div>
+      <div class="box intro hov">
+        <h3><span class="num">01</span>Giới thiệu ngắn</h3>
+        <p><b>Họ tên, ngành học</b> <span data-f="intro"></span></p>
+        <p><b>Sở thích</b> <span data-f="hobby"></span></p>
+      </div>
+    </div>
+    <div class="two">
+      <div class="box goal hov">
+        <h3><span class="num">02</span>Mục tiêu học tập và định hướng phát triển</h3>
+        <div class="cols">
+          <div class="mini y"><div class="label">Mục tiêu học tập</div><p data-f="goalStudy"></p></div>
+          <div class="mini l"><div class="label">Định hướng phát triển</div><p data-f="goalGrow"></p></div>
+        </div>
+      </div>
+      <div class="box goal pgoal hov">
+        <h3><span class="num">03</span>Mục tiêu thiết lập portfolio</h3>
+        <p data-f="portfolioGoal"></p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ DỰ ÁN ============ -->
+<div class="page" id="p-du-an">
+  <section class="wrap">
+    <div class="proj-hero">
+      <div>
+        <span class="sticker pink">Bộ sưu tập bài thực hành</span>
+        <h1>Dự án <em>của mình.</em></h1>
+        <p class="lead">Những ý tưởng, thử nghiệm và kỹ năng mình đã học được qua từng chương.</p>
+      </div>
+      <div class="box course-card">
+        <div class="label">Học phần lưu trữ</div>
+        <h4 data-f="course"></h4>
+        <div class="count"><b>06</b>bài tập thực hành</div>
+      </div>
+    </div>
+  </section>
+  <div class="marquee alt"><div class="track mq2"></div></div>
+  <section class="wrap" style="padding-bottom:80px">
+    <div class="grid3" id="projects"></div>
+  </section>
+</div>
+
+<!-- ============ TỔNG KẾT ============ -->
+<div class="page" id="p-tong-ket">
+  <section class="wrap">
+    <div class="refl-hero">
+      <span class="sticker lime">Chương cuối của hành trình</span>
+      <h1>Nhìn <span>lại.</span></h1>
+      <p>Mỗi bước nhỏ đều là một phần của hành trình lớn hơn.</p>
+    </div>
+    <div class="narrow">
+      <div class="box exp hov">
+        <h3><span class="num">01</span>Trải nghiệm cá nhân</h3>
+        <p data-f="experience"></p>
+      </div>
+      <div class="learn-head">
+        <h3><span class="num">02</span>Những điều mình học được</h3>
+        <p data-f="learnedIntro"></p>
+      </div>
+      <div class="grid2" id="learned"></div>
+      <div class="box future hov">
+        <h3><span class="num">03</span>Thách thức &amp; định hướng tương lai</h3>
+        <p data-f="future"></p>
+      </div>
+      <div class="quote">
+        <div class="stars" style="color:var(--yellow)"><svg><use href="#star"/></svg><svg style="color:var(--pink)"><use href="#star"/></svg><svg style="color:var(--lime)"><use href="#star"/></svg></div>
+        <blockquote data-f="quote"></blockquote>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer id="lien-he">
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="box hov">
+        <h3 data-f="name"></h3>
+        <p>Nhật ký số lưu giữ hành trình học tập và các sản phẩm thực hành trong học phần <b data-f="course"></b>.</p>
+      </div>
+      <div class="box hov" style="background:var(--lime)">
+        <h5>MỤC LỤC</h5>
+        <ul><li><a href="#gioi-thieu">→ Giới thiệu</a></li><li><a href="#du-an">→ Dự án</a></li><li><a href="#tong-ket">→ Tổng kết</a></li></ul>
+      </div>
+      <div class="box hov">
+        <h5>LIÊN HỆ</h5>
+        <div class="ci"><i><svg><use href="#i-mail"/></svg></i><a id="mail" data-f="email"></a></div>
+        <div class="ci"><i style="background:var(--blue)"><svg><use href="#phone"/></svg></i><a id="tel" data-f="phone"></a></div>
+      </div>
+    </div>
+    <div class="fbot"><span>✦ Digital Portfolio · <span data-f="name"></span></span><span data-f="school"></span></div>
+  </div>
+</footer>
+
+<script>
+const C = CONFIG, esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.title = `${C.name} – Digital Portfolio`;
+document.querySelectorAll('[data-f]').forEach(el => el.textContent = C[el.dataset.f]);
+document.querySelectorAll('[data-src]').forEach(el => el.src = C[el.dataset.src]);
+document.getElementById('mail').href = 'mailto:' + C.email;
+document.getElementById('tel').href = 'tel:' + String(C.phone).replace(/\s+/g, '');
+const mqItem = `<span>${esc(C.name)}</span>✦<span>Digital Portfolio</span>✦`;
+document.querySelector('.mq').innerHTML = mqItem.repeat(8);
+document.querySelector('.mq2').innerHTML = `<span>06 bài thực hành</span>✦<span>${esc(C.course)}</span>✦`.repeat(6);
+
+const bgs = ['var(--yellow)','var(--white)','var(--pink)','var(--lime)','var(--white)','var(--blue)'];
+const tags = ['','pink','lime','blue','','pink'];
+document.getElementById('projects').innerHTML = C.projects.map((p, i) => {
+  const n = String(i + 1).padStart(2, '0'), dark = i === 5;
+  return `<article class="box card hov" style="background:${bgs[i % 6]}${dark ? ';color:#fff' : ''}">
+    <div class="top"><span class="big">${n}</span><span class="ico"><svg><use href="#i${i % 6 + 1}"/></svg></span></div>
+    <div style="margin-top:14px"><span class="sticker tag ${tags[i % 6]}">Bài ${n}</span></div>
+    <h4>${esc(p.title)}</h4><p${dark ? ' style="color:#fff"' : ''}>${esc(p.desc)}</p>
+    <div class="foot"${dark ? ' style="border-color:#000"' : ''}><a class="btn ${dark ? '' : (i % 2 ? '' : 'white')}" href="${esc(p.link)}" target="_blank" rel="noopener">Xem bài làm<svg><use href="#ext"/></svg></a></div>
+  </article>`;
+}).join('');
+
+const nbg = ['var(--yellow)','var(--pink)','var(--lime)','#9fc0ff'];
+document.getElementById('learned').innerHTML = C.learned.map((l, i) => `<div class="box note hov" style="background:${nbg[i % 4]}">
+  <span class="sticker ${i % 2 ? 'blue' : ''}" style="background:${i % 2 ? '' : '#fff'}">Ghi chú ${String(i + 1).padStart(2, '0')}</span><h4>${esc(l.title)}</h4><p>${esc(l.desc)}</p></div>`).join('');
+
+// router: #gioi-thieu | #du-an | #tong-ket ; anchor khác (#about, #lien-he) chỉ cuộn
+const pages = ['gioi-thieu', 'du-an', 'tong-ket'];
+function route() {
+  const h = location.hash.slice(1);
+  if (h && !pages.includes(h)) return;
+  const cur = h || 'gioi-thieu';
+  pages.forEach(p => document.getElementById('p-' + p).classList.toggle('show', p === cur));
+  document.querySelectorAll('nav a').forEach(a => a.classList.toggle('active', a.hash === '#' + cur));
+  scrollTo({ top: 0, behavior: 'instant' });
+}
+addEventListener('hashchange', route); route();
+
+// reveal on scroll
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.hero>div, .sec-head, .about-grid>*, .two>*, .proj-hero>*, .card, .refl-hero, .exp, .learn-head, .note, .future, .quote, .fgrid>*').forEach(el => {
+  el.classList.add('reveal');
+  const sib = [...el.parentElement.children].filter(c => c.classList.contains('reveal'));
+  el.style.setProperty('--d', (sib.indexOf(el) % 3) * 0.1 + 's');
+  io.observe(el);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "mau-01",
+    "name": "Mẫu 01 · Sổ tay kem nâu",
+    "desc": "Nền sọc kem, viền răng cưa nâu, giấy note dán băng keo. 3 trang: Giới thiệu, Dự án, Tổng kết.",
+    "assets": [
+      "avatar.svg"
+    ]
+  },
+  {
+    "id": "mau-02",
+    "name": "Mẫu 02 · Swiss tối giản",
+    "desc": "Phong cách Thụy Sĩ tối giản: nền trắng, chữ đen, một điểm nhấn đỏ, lưới 12 cột, tiêu đề khổng lồ, các mục đánh số và hiệu ứng chữ trượt lên.",
+    "assets": [
+      "avatar.svg"
+    ]
+  },
+  {
+    "id": "mau-03",
+    "name": "Mẫu 03 · Neon Terminal",
+    "desc": "Phong cách công nghệ tối với ánh neon xanh cyan và hồng, khung cửa sổ code, hiệu ứng gõ chữ tên ở trang chủ.",
+    "assets": [
+      "avatar.svg"
+    ]
+  },
+  {
+    "id": "mau-04",
+    "name": "Mẫu 04 · Pastel dễ thương",
+    "desc": "Phong cách kawaii pastel hồng, tím lavender, xanh bạc hà và vàng bơ với khối bo tròn, mây, sao, tim bay lơ lửng và sticker trên thẻ.",
+    "assets": [
+      "avatar.svg"
+    ]
+  },
+  {
+    "id": "mau-05",
+    "name": "Mẫu 05 · Tạp chí báo in",
+    "desc": "Phong cách tạp chí báo in cổ điển: giấy ngà, mực đen điểm đỏ rượu vang, tiêu đề serif, chữ hoa thả và dàn trang nhiều cột.",
+    "assets": [
+      "avatar.svg"
+    ]
+  },
+  {
+    "id": "mau-06",
+    "name": "Mẫu 06 · Màn hình retro",
+    "desc": "Phong cách máy tính cổ điển thập niên 90 với cửa sổ viền nổi, thanh tác vụ và biểu tượng điểm ảnh trên nền xanh ngọc.",
+    "assets": [
+      "avatar.svg"
+    ]
+  },
+  {
+    "id": "mau-07",
+    "name": "Mẫu 07 · Sổ thảo mộc",
+    "desc": "Phong cách nhật ký thực vật với nền giấy kem, xanh lá rừng và điểm nhấn đất nung, khung ảnh vòm, dây leo vẽ tay đung đưa nhẹ và thẻ bài như nhãn mẫu vật ép khô.",
+    "assets": [
+      "avatar.svg"
+    ]
+  },
+  {
+    "id": "mau-08",
+    "name": "Mẫu 08 · Neo-brutalism rực rỡ",
+    "desc": "Phong cách neo-brutalism với màu vàng chanh, hồng, xanh điện, viền đen dày, bóng đổ cứng và nhãn dán nghiêng tinh nghịch.",
+    "assets": [
+      "avatar.svg"
+    ]
+  },
+  {
+    "id": "mau-09",
+    "name": "Mẫu 09 · Kính mờ cực quang",
+    "desc": "Phong cách glassmorphism trên nền cực quang tím than với các đốm màu tím, xanh ngọc, hồng trôi chậm và thẻ kính mờ nghiêng nhẹ khi rê chuột.",
+    "assets": [
+      "avatar.svg"
+    ]
+  },
+  {
+    "id": "mau-10",
+    "name": "Mẫu 10 · Thiền washi",
+    "desc": "Phong cách thiền Nhật tối giản với nền giấy washi, mực tàu, con dấu son đỏ in chữ cái đầu tên và nét cọ mực uốn lượn.",
+    "assets": [
+      "avatar.svg"
+    ]
+  },
+  {
+    "id": "mau-11",
+    "name": "Mẫu 11 · Bento hiện đại",
+    "desc": "Bố cục bento với các ô bo tròn nhiều kích cỡ trên nền xám nhạt, điểm nhấn xanh ngọc lục bảo và thanh điều hướng dạng viên thuốc nổi.",
+    "assets": [
+      "avatar.svg"
+    ]
+  },
+  {
+    "id": "mau-12",
+    "name": "Mẫu 12 · Giáng sinh ấm áp",
+    "desc": "Portfolio Giáng sinh ấm áp tông đỏ, xanh thông và kem: hoạ tiết len đan, dây đèn nhấp nháy, tuyết rơi nhẹ và các bài thực hành là thẻ quà treo trên dây.",
+    "assets": [
+      "avatar.svg"
+    ]
+  },
+  {
+    "id": "mau-13",
+    "name": "Mẫu 13 · Đêm Noel lấp lánh",
+    "desc": "Bầu trời đêm xanh navy đầy sao với tuyết rơi nhiều lớp, quả châu thủy tinh treo chỉ vàng làm menu, thẻ kính mờ viền vàng ánh nhũ và lời trích dẫn như một tấm thiệp Giáng sinh.",
+    "assets": [
+      "avatar.svg"
+    ]
+  }
+]

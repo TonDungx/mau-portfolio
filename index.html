@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mẫu Portfolio Sinh Viên</title>
+<meta name="description" content="Bộ mẫu Digital Portfolio cho học phần Nhập môn Công nghệ số & Ứng dụng trí tuệ nhân tạo.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%234a2418%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+:root{--brown:#4a2418;--cream:#fffbea;--line:#e7dccb;--muted:#7a6a5e;--bg:#f6f1e7;--ok:#2f7d4f;--zalo:#0068ff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:15px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:#2b1a12}
+button,input,textarea{font:inherit;color:inherit}
+header{background:var(--brown);color:#fff;height:60px;display:flex;align-items:center;gap:16px;padding:0 24px;position:sticky;top:0;z-index:5}
+header b{font-size:17px;letter-spacing:.04em}
+header .sp{flex:1}
+.btn{border:1px solid var(--brown);background:var(--brown);color:#fff;padding:9px 16px;border-radius:8px;cursor:pointer;font-weight:600;font-size:14px;text-decoration:none;display:inline-flex;gap:8px;align-items:center;justify-content:center;transition:transform .2s,opacity .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--brown)}
+header .btn{border-color:rgba(255,255,255,.5);background:transparent;color:#fff}
+header .btn.solid,.btn.gold{background:#f6e7a1;color:var(--brown);border-color:#f6e7a1}
+.btn.zalo{background:var(--zalo);border-color:var(--zalo)}
+[hidden]{display:none!important}
+
+.home{max-width:1200px;margin:0 auto;padding:40px 24px}
+.home h1{font-size:28px;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.tcard:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(74,36,24,.12)}
+.thumb{height:220px;overflow:hidden;position:relative;background:var(--cream);border-bottom:1px solid var(--line)}
+.thumb iframe{width:1440px;height:990px;border:0;transform:scale(.25);transform-origin:0 0;pointer-events:none;position:absolute}
+.tcard .body{padding:16px 18px}
+.tcard h3{font-size:17px}
+.tcard p{color:var(--muted);font-size:14px;margin:4px 0 14px}
+.tcard .acts{display:flex;gap:8px}
+
+.editor{display:grid;grid-template-columns:440px 1fr;height:calc(100vh - 60px)}
+.form{overflow:auto;background:#fff;border-right:1px solid var(--line);padding:20px 22px 80px}
+.form h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:22px 0 10px}
+.f{margin-bottom:12px}
+.f label{display:block;font-size:13px;font-weight:600;margin-bottom:4px}
+.f input[type=text],.f textarea{width:100%;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:#fffdf8;outline:none;transition:border-color .2s}
+.f input:focus,.f textarea:focus{border-color:var(--brown)}
+.f textarea{min-height:84px;resize:vertical}
+.f .file{display:flex;gap:8px;align-items:center;margin-top:6px;font-size:13px;color:var(--muted)}
+.f .file input{font-size:12px;max-width:230px}
+.f .file .x{border:0;background:none;color:#b33;cursor:pointer;font-weight:700}
+.f .has{color:var(--ok);font-weight:600}
+fieldset{border:1px solid var(--line);border-radius:10px;padding:12px 14px 4px;margin-bottom:12px}
+legend{font-weight:700;font-size:13px;padding:0 6px;color:var(--brown)}
+.pv{display:flex;flex-direction:column;background:#ddd5c8}
+.pvbar{display:flex;gap:8px;align-items:center;padding:10px 16px;background:#efe8dc;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.pvbar .sp{flex:1}
+.seg{display:flex;border:1px solid var(--brown);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:transparent;padding:7px 12px;cursor:pointer;font-weight:600;font-size:13px;color:var(--brown)}
+.seg button.on{background:var(--brown);color:#fff}
+.frame{flex:1;display:flex;justify-content:center;overflow:hidden;padding:14px}
+.frame iframe{width:100%;height:100%;border:0;background:#fff;border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.15);transition:width .35s ease}
+.frame.mobile iframe{width:390px}
+.note{font-size:12px;color:var(--muted)}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(80px);background:#2b1a12;color:#fff;padding:10px 18px;border-radius:8px;transition:transform .3s,opacity .3s;z-index:30;opacity:0;pointer-events:none}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+
+/* liên hệ */
+.modal{position:fixed;inset:0;background:rgba(30,15,8,.55);display:grid;place-items:center;z-index:20;padding:16px;opacity:0;pointer-events:none;transition:opacity .25s}
+.modal.open{opacity:1;pointer-events:auto}
+.sheet{background:#fff;border-radius:16px;max-width:760px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1fr 280px;transform:translateY(16px) scale(.98);transition:transform .3s cubic-bezier(.22,.61,.36,1)}
+.modal.open .sheet{transform:none}
+.sheet .l{padding:28px}
+.sheet h2{font-size:22px;margin-bottom:6px}
+.sheet p{color:var(--muted);margin-bottom:16px}
+.sheet ol{padding-left:20px;color:#2b1a12;display:grid;gap:8px;margin-bottom:20px;font-size:14px}
+.sheet .row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.sheet .phone{font-size:24px;font-weight:700;color:var(--brown);text-decoration:none;letter-spacing:.02em}
+.sheet .r{background:var(--bg);padding:20px;display:flex;flex-direction:column;align-items:center;gap:8px;border-radius:0 16px 16px 0}
+.sheet .r img{width:100%;max-width:240px;border-radius:10px;border:1px solid var(--line)}
+.sheet .r small{color:var(--muted);text-align:center}
+.close{position:absolute;right:14px;top:10px;border:0;background:none;font-size:26px;cursor:pointer;color:var(--muted)}
+.sheet{position:relative}
+@media(max-width:900px){.editor{grid-template-columns:1fr;height:auto}.pv{height:80vh}}
+@media(max-width:700px){.sheet{grid-template-columns:1fr}.sheet .r{border-radius:0 0 16px 16px}header b{font-size:14px}}
+</style>
+</head>
+<body>
+<header>
+  <b>MẪU PORTFOLIO SINH VIÊN</b>
+  <span id="crumb" style="opacity:.8"></span>
+  <span class="sp"></span>
+  <button class="btn" id="back" hidden>← Danh sách mẫu</button>
+  <button class="btn solid" data-contact>Liên hệ làm trang</button>
+</header>
+
+<section class="home" id="home">
+  <h1>Các mẫu portfolio</h1>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="editor" id="editor" hidden>
+  <div class="form" id="form"></div>
+  <div class="pv">
+    <div class="pvbar">
+      <div class="seg" id="dev"><button class="on" data-d="">Desktop</button><button data-d="mobile">Mobile</button></div>
+      <a class="btn ghost" id="openTpl" target="_blank">Mở mẫu gốc ↗</a>
+      <span class="sp"></span>
+      <button class="btn ghost" id="reset">Đặt lại mặc định</button>
+      <button class="btn" data-contact>Nhận trang này</button>
+    </div>
+    <div class="frame" id="frame"><iframe id="pv" title="Xem trước"></iframe></div>
+  </div>
+</section>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="sheet">
+    <button class="close" id="mClose" aria-label="Đóng">×</button>
+    <div class="l">
+      <h2 id="mTitle">Nhận trang portfolio của bạn</h2>
+      <p>Mình sẽ hoàn thiện, đưa trang lên mạng và gửi bạn link riêng.</p>
+      <ol>
+        <li id="stepCopy">Bấm <b>Sao chép thông tin</b> để lấy toàn bộ nội dung bạn đã điền.</li>
+        <li>Nhắn Zalo cho mình: dán nội dung vừa sao chép, kèm ảnh đại diện và file/link 6 bài tập.</li>
+        <li>Chuyển khoản theo mã QR bên cạnh, mình gửi link trang cho bạn.</li>
+      </ol>
+      <div class="row">
+        <button class="btn gold" id="copyCfg">Sao chép thông tin</button>
+        <a class="btn zalo" href="https://zalo.me/0848444343" target="_blank" rel="noopener">Nhắn Zalo</a>
+      </div>
+      <div class="row" style="align-items:center">Hoặc gọi: <a class="phone" href="tel:0848444343">0848 444 343</a></div>
+    </div>
+    <div class="r">
+      <img src="assets/qr-thanh-toan.png" alt="Mã QR chuyển khoản" loading="lazy">
+      <small>Quét mã bằng app ngân hàng để chuyển khoản</small>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const LABEL = { name:'Họ và tên', mssv:'Mã sinh viên', major:'Ngành học', className:'Lớp', school:'Trường', course:'Học phần',
+  email:'Email', phone:'Số điện thoại', photo:'Ảnh đại diện', intro:'Giới thiệu (họ tên, ngành học)', hobby:'Sở thích',
+  goalStudy:'Mục tiêu học tập', goalGrow:'Định hướng phát triển', portfolioGoal:'Mục tiêu thiết lập portfolio',
+  projects:'Bài tập', title:'Tiêu đề', desc:'Mô tả', link:'Link bài làm', experience:'Trải nghiệm cá nhân',
+  learnedIntro:'Câu dẫn', learned:'Ghi chú', future:'Thách thức & định hướng tương lai', quote:'Câu trích dẫn cuối' };
+const GROUP = { name:'Thông tin sinh viên', intro:'Trang Giới thiệu', projects:'Trang Dự án', experience:'Trang Tổng kết' };
+const MARK = /\/\*CONFIG_START\*\/[\s\S]*?\/\*CONFIG_END\*\//;
+const $ = s => document.querySelector(s);
+const clone = o => JSON.parse(JSON.stringify(o));
+const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 2600); };
+const getP = (o, p) => p.split('.').reduce((a, k) => a[k], o);
+const setP = (o, p, v) => { const k = p.split('.'); const last = k.pop(); k.reduce((a, x) => a[x], o)[last] = v; };
+
+let TPLS = [], tpl = null, tplHtml = '', cfg = null, photoUrl = null;
+
+async function init() {
+  TPLS = await (await fetch('templates/templates.json', { cache: 'no-store' })).json();
+  $('#grid').innerHTML = TPLS.map(t => `<div class="tcard" data-id="${t.id}">
+    <div class="thumb"><iframe src="templates/${t.id}/index.html" loading="lazy" tabindex="-1"></iframe></div>
+    <div class="body"><h3>${t.name}</h3><p>${t.desc || ''}</p>
+    <div class="acts"><button class="btn">Dùng mẫu này</button><a class="btn ghost" href="templates/${t.id}/index.html" target="_blank" onclick="event.stopPropagation()">Xem mẫu ↗</a></div></div></div>`).join('');
+  document.querySelectorAll('.tcard').forEach(c => c.onclick = () => location.hash = c.dataset.id);
+  addEventListener('hashchange', route); route();
+}
+
+function route() {
+  const id = location.hash.slice(1), t = TPLS.find(x => x.id === id);
+  $('#home').hidden = !!t; $('#editor').hidden = !t; $('#back').hidden = !t;
+  $('#crumb').textContent = t ? '/ ' + t.name : '';
+  if (t && t !== tpl) open(t);
+}
+
+async function open(t) {
+  tpl = t; if (photoUrl) URL.revokeObjectURL(photoUrl); photoUrl = null;
+  tplHtml = await (await fetch(`templates/${t.id}/index.html`, { cache: 'no-store' })).text();
+  const defaults = new Function(tplHtml.match(MARK)[0] + ';return CONFIG')();
+  const saved = JSON.parse(localStorage.getItem('cfg:' + t.id) || 'null');
+  cfg = saved ? Object.assign(clone(defaults), saved) : clone(defaults);
+  $('#openTpl').href = `templates/${t.id}/index.html`;
+  renderForm(); preview();
+}
+
+function field(path, key, val) {
+  const id = 'f_' + path.replace(/\./g, '_');
+  if (key === 'photo') return `<div class="f"><label for="${id}">${LABEL[key]}</label>
+    <div class="file"><input type="file" id="${id}" data-photo accept="image/*"><span class="has" id="photoHas"></span></div>
+    <p class="note">Ảnh chỉ để xem thử trên máy bạn, không được tải lên đâu cả.</p></div>`;
+  const input = val.length > 90 ? `<textarea id="${id}" data-p="${path}"></textarea>` : `<input type="text" id="${id}" data-p="${path}">`;
+  return `<div class="f"><label for="${id}">${LABEL[key] || key}</label>${input}</div>`;
+}
+
+function renderForm() {
+  let h = '';
+  for (const [k, v] of Object.entries(cfg)) {
+    if (GROUP[k]) h += `<h2>${GROUP[k]}</h2>`;
+    if (Array.isArray(v)) v.forEach((item, i) => {
+      h += `<fieldset><legend>${LABEL[k] || k} ${String(i + 1).padStart(2, '0')}</legend>` +
+        Object.entries(item).map(([kk, vv]) => field(`${k}.${i}.${kk}`, kk, String(vv))).join('') + '</fieldset>';
+    });
+    else h += field(k, k, String(v));
+  }
+  h += `<p class="note">Nội dung bạn nhập được lưu trên trình duyệt này. Xong thì bấm "Nhận trang này".</p>`;
+  $('#form').innerHTML = h;
+  $('#form').querySelectorAll('[data-p]').forEach(el => {
+    el.value = getP(cfg, el.dataset.p);
+    el.oninput = () => { setP(cfg, el.dataset.p, el.value); localStorage.setItem('cfg:' + tpl.id, JSON.stringify(cfg)); preview(); };
+  });
+  const ph = $('[data-photo]');
+  if (ph) ph.onchange = () => {
+    if (photoUrl) URL.revokeObjectURL(photoUrl);
+    photoUrl = ph.files[0] ? URL.createObjectURL(ph.files[0]) : null;
+    $('#photoHas').textContent = ph.files[0] ? '✓ ' + ph.files[0].name : '';
+    preview();
+  };
+}
+
+let pvTimer;
+function preview() {
+  clearTimeout(pvTimer);
+  pvTimer = setTimeout(() => {
+    const c = clone(cfg);
+    c.photo = photoUrl || (/^(data:|https?:|blob:)/.test(c.photo) ? c.photo : new URL(`templates/${tpl.id}/${c.photo}`, location.href).href);
+    const json = JSON.stringify(c, null, 2).replace(/</g, '\\u003c');
+    const html = tplHtml.replace(MARK, () => `/*CONFIG_START*/\nconst CONFIG = ${json};\n/*CONFIG_END*/`);
+    const fr = $('#pv'); let hash = '';
+    try { hash = fr.contentWindow.location.hash; } catch (e) {}
+    if (fr._url) URL.revokeObjectURL(fr._url);
+    fr._url = URL.createObjectURL(new Blob([html], { type: 'text/html' }));
+    fr.src = fr._url + hash;
+  }, 250);
+}
+
+// liên hệ
+const modal = $('#modal');
+const openModal = () => { $('#copyCfg').hidden = $('#stepCopy').hidden = !tpl || $('#editor').hidden; modal.classList.add('open'); };
+const closeModal = () => modal.classList.remove('open');
+document.querySelectorAll('[data-contact]').forEach(b => b.onclick = openModal);
+$('#mClose').onclick = closeModal;
+modal.onclick = e => { if (e.target === modal) closeModal(); };
+addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+$('#copyCfg').onclick = async () => {
+  const text = JSON.stringify({ t: tpl.id, c: cfg });
+  try { await navigator.clipboard.writeText(text); }
+  catch (e) { const ta = document.createElement('textarea'); ta.value = text; document.body.append(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
+  toast('Đã sao chép. Dán vào tin nhắn Zalo gửi mình nhé.');
+};
+
+$('#reset').onclick = () => {
+  if (!confirm('Xoá toàn bộ thông tin đã nhập của mẫu này?')) return;
+  localStorage.removeItem('cfg:' + tpl.id); tpl = null; route();
+};
+$('#back').onclick = () => location.hash = '';
+$('#dev').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  $('#dev').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+  $('#frame').className = 'frame ' + b.dataset.d;
+};
+init();
+</script>
+</body>
+</html>

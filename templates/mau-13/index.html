@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Portfolio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2219%22 r=%2211%22 fill=%22%237a1f2b%22 stroke=%22%23e7c977%22 stroke-width=%222%22/%3E%3Crect x=%2213%22 y=%224%22 width=%226%22 height=%225%22 rx=%221%22 fill=%22%23e7c977%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Great+Vibes&display=swap&subset=vietnamese" rel="stylesheet">
+<script>
+/*CONFIG_START*/
+const CONFIG = {
+  name: "Nguyễn Văn A",
+  mssv: "20000001",
+  major: "Ngôn ngữ Anh",
+  className: "VNU1001 QHF2",
+  school: "Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU)",
+  course: "Nhập môn Công nghệ số & Ứng dụng trí tuệ nhân tạo",
+  email: "nguyenvana@vnu.edu.vn",
+  phone: "0900 000 000",
+  photo: "avatar.svg",
+  intro: "Xin chào mọi người! Mình là Nguyễn Văn A (Mã số sinh viên 20000001). Mình đang là sinh viên năm nhất theo học ngành Ngôn ngữ Anh tại Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU).",
+  hobby: "Mình là một người yêu thích tìm hiểu công nghệ số và khám phá các công cụ AI hỗ trợ trong học tập. Ngoài giờ học, mình thường đọc sách, học ngoại ngữ, chụp ảnh và xem phim nước ngoài. Những sở thích này giúp mình phát triển khả năng tư duy sáng tạo, tự học và thích nghi với môi trường số.",
+  goalStudy: "Thành thạo công cụ học tập và AI, nâng cao năng lực số, phát triển tư duy phản biện và chuẩn bị cho khả năng làm việc tương lai.",
+  goalGrow: "Phát triển ngoại ngữ và chuyên môn, trở thành công dân số thông minh và không ngừng học hỏi, cập nhật xu hướng công nghệ.",
+  portfolioGoal: "Trang web này được xây dựng với vai trò là không gian tổng hợp và trưng bày toàn bộ sản phẩm thực hành thực tế qua từng chương học. Điều này giúp chứng minh khả năng ứng dụng các kỹ năng số đã học vào thực tế, nâng cao hiệu suất làm việc và thể hiện tư duy học thuật có trách nhiệm.",
+  // link: dán link Google Drive / PDF / Canva của từng bài
+  projects: [
+    { title: "Thao tác cơ bản với tệp tin và thư mục", desc: "Học cách quản lý tệp tin, tổ chức sơ đồ thư mục khoa học, bảo mật dữ liệu và sao lưu đồng bộ trên nền tảng đám mây.", link: "#" },
+    { title: "Tìm kiếm và đánh giá thông tin học thuật", desc: "Sử dụng các công cụ tìm kiếm dữ liệu học thuật nâng cao, đánh giá độ tin cậy của tài liệu tham khảo và trích dẫn khoa học chuẩn xác.", link: "#" },
+    { title: "Viết Prompt hiệu quả cho các tác vụ học tập", desc: "Thiết kế cấu trúc câu lệnh thông minh (prompts) để cộng tác hiệu quả với các mô hình ngôn ngữ lớn nhằm tối ưu hóa học tập.", link: "#" },
+    { title: "Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm", desc: "Ứng dụng các văn phòng trực tuyến và bảng tương tác đám mây để quản lý tiến độ, phân công công việc và kết nối nhóm hiệu quả.", link: "#" },
+    { title: "Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung", desc: "Khai thác AI sáng tạo văn bản, lập đề cương, thiết kế ảnh minh họa bám sát các ý tưởng truyền thông nghệ thuật độc đáo.", link: "#" },
+    { title: "Sử dụng AI có trách nhiệm trong học tập và nghiên cứu", desc: "Nhận thức sâu sắc về bản quyền, liêm chính học thuật, phòng tránh thiên kiến và ứng dụng các mô hình AI một cách có đạo đức.", link: "#" }
+  ],
+  experience: "Ban đầu, mình nghĩ công nghệ số và AI là những lĩnh vực khá xa lạ. Tuy nhiên, qua từng buổi học và các bài thực hành, mình dần có cơ hội khám phá nhiều công cụ mới, thử nghiệm những ý tưởng sáng tạo và áp dụng chúng vào thực tế. Đây không chỉ là một học phần cung cấp kiến thức mà còn giúp mình thay đổi cách tiếp cận việc học và nhìn nhận vai trò của công nghệ trong cuộc sống.",
+  learnedIntro: "Sau học phần, mình đã tích lũy thêm nhiều kiến thức và kỹ năng hữu ích:",
+  learned: [
+    { title: "Kỹ năng số", desc: "Làm quen và sử dụng các công cụ công nghệ phục vụ học tập, sáng tạo." },
+    { title: "Ứng dụng AI", desc: "Biết cách khai thác AI như một công cụ hỗ trợ tìm kiếm ý tưởng và giải quyết vấn đề." },
+    { title: "Tư duy sáng tạo", desc: "Học cách phát triển ý tưởng, thử nghiệm và biến ý tưởng thành sản phẩm thực tế." },
+    { title: "Kỹ năng tự học", desc: "Chủ động tìm tòi, thích nghi với công nghệ mới và không ngại thử những điều chưa biết." }
+  ],
+  future: "Trong quá trình học, mình đôi khi gặp khó khăn khi làm quen với những công cụ mới, xử lý lỗi kỹ thuật và biến ý tưởng thành sản phẩm hoàn chỉnh. Tuy nhiên, những thử thách đó cũng giúp mình kiên nhẫn và chủ động hơn. Trong tương lai, mình muốn tiếp tục trau dồi kỹ năng số, khám phá thêm các ứng dụng AI và vận dụng những kiến thức đã học vào việc học tập cũng như công việc.",
+  quote: "Every ending is a new beginning."
+};
+/*CONFIG_END*/
+</script>
+<style>
+:root{
+  --night:#0a1330; --night-2:#0f1b40; --deep:#060b1f;
+  --gold:#e7c977; --gold-2:#c99a3e; --gold-3:#fff1c2; --silver:#d9dee9;
+  --wine:#7a1f2b; --wine-2:#4a0f19; --ivory:#f8f2e4;
+  --ink:#eef0f7; --muted:#bfc6dc; --line:rgba(231,201,119,.38);
+  --card:rgba(17,29,66,.78);
+  --serif:"Playfair Display",Georgia,serif; --sans:"Be Vietnam Pro",system-ui,sans-serif; --script:"Great Vibes","Playfair Display",cursive;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --foil:linear-gradient(100deg,#c99a3e 0%,#f6e3a1 28%,#d9ad4c 48%,#fff2c4 64%,#c99a3e 100%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--deep)}
+body{font-family:var(--sans);color:var(--ink);line-height:1.7;min-height:100vh;
+  background:radial-gradient(1200px 700px at 70% -10%,#1b2a5e 0%,transparent 60%),radial-gradient(900px 600px at 0% 30%,#2a1030 0%,transparent 55%),linear-gradient(180deg,var(--night) 0%,var(--deep) 100%) fixed}
+a{color:inherit}
+main{overflow-x:clip;position:relative;z-index:2}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:32px}
+
+/* ---------- sky: stars + snow ---------- */
+.sky,.snowbox{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.sky{z-index:0}
+.sky::before,.sky::after{content:"";position:absolute;inset:0}
+.sky::before{background-image:
+  radial-gradient(circle at 12% 18%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 37% 62%,#fff 0 .8px,transparent 1.4px),
+  radial-gradient(circle at 68% 24%,#fff 0 1.1px,transparent 1.7px),radial-gradient(circle at 84% 78%,#fff 0 .8px,transparent 1.4px),
+  radial-gradient(circle at 55% 90%,#fff 0 .9px,transparent 1.5px),radial-gradient(circle at 25% 85%,#fff 0 .7px,transparent 1.3px);
+  background-size:260px 260px;opacity:.55}
+.sky::after{background-image:
+  radial-gradient(circle at 20% 40%,var(--gold-3) 0 1.3px,transparent 2px),radial-gradient(circle at 75% 12%,#fff 0 1.2px,transparent 2px),
+  radial-gradient(circle at 48% 70%,#fff 0 1px,transparent 1.8px);
+  background-size:410px 410px;animation:twinkle 4.5s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.25}to{opacity:.95}}
+.snowbox{z-index:1}
+.sway{position:absolute;inset:0;animation:sway var(--sw,9s) ease-in-out infinite alternate}
+.flakes{position:absolute;left:-40px;right:-40px;bottom:0;top:calc(var(--s) * -1px);will-change:transform;
+  background-size:calc(var(--s) * 1px) calc(var(--s) * 1px);animation:fall var(--t) linear infinite}
+@keyframes fall{to{transform:translate3d(0,calc(var(--s) * 1px),0)}}
+@keyframes sway{from{transform:translate3d(-14px,0,0)}to{transform:translate3d(14px,0,0)}}
+.l1{--s:170;--t:34s;opacity:.5;background-image:
+  radial-gradient(circle at 10% 20%,#fff 0 1px,transparent 1.8px),radial-gradient(circle at 60% 8%,#fff 0 1.2px,transparent 2px),
+  radial-gradient(circle at 35% 55%,#fff 0 1px,transparent 1.8px),radial-gradient(circle at 85% 70%,#fff 0 1.2px,transparent 2px),
+  radial-gradient(circle at 20% 90%,#fff 0 1px,transparent 1.8px)}
+.l2{--s:270;--t:22s;opacity:.7;background-image:
+  radial-gradient(circle at 15% 30%,#fff 0 1.8px,transparent 2.8px),radial-gradient(circle at 70% 15%,#fff 0 2px,transparent 3px),
+  radial-gradient(circle at 48% 72%,#fff 0 1.6px,transparent 2.6px),radial-gradient(circle at 90% 55%,#fff 0 1.8px,transparent 2.8px)}
+.l3{--s:420;--t:15s;opacity:.55;background-image:
+  radial-gradient(circle at 22% 18%,#fff 0 2.6px,rgba(255,255,255,.35) 3.6px,transparent 5px),
+  radial-gradient(circle at 78% 46%,#fff 0 3px,rgba(255,255,255,.35) 4px,transparent 5.5px),
+  radial-gradient(circle at 40% 82%,#fff 0 2.4px,rgba(255,255,255,.35) 3.4px,transparent 4.8px)}
+.paused .flakes,.paused .sway,.paused .orn,.paused .sky::after,.paused .ribbon div{animation-play-state:paused}
+
+/* ---------- header with hanging ornaments ---------- */
+header.top{position:relative;z-index:5;display:grid;grid-template-columns:1fr auto 1fr;align-items:start;padding-inline:32px;max-width:1280px;margin:0 auto;min-height:190px}
+header.top::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold-3) 50%,var(--gold) 80%,transparent)}
+.logo{grid-column:1;padding-top:30px;text-decoration:none;font-family:var(--serif);font-weight:700;font-size:22px;letter-spacing:.06em;line-height:1.2}
+.logo b{display:block;background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo small{display:block;font-family:var(--script);font-weight:400;font-size:22px;letter-spacing:0;color:var(--muted);margin-top:2px}
+.orns{grid-column:2;display:flex;gap:30px;align-items:flex-start}
+.orn{--len:40px;display:flex;flex-direction:column;align-items:center;text-decoration:none;transform-origin:50% 0;
+  animation:swing var(--dur,3.8s) ease-in-out var(--del,0s) infinite alternate;outline:none}
+@keyframes swing{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+.orn .thread{display:block;width:1.5px;height:var(--len);background:linear-gradient(var(--gold-2),var(--gold))}
+.orn .ball{position:relative;width:96px;height:96px;border-radius:50%;display:grid;place-items:center;text-align:center;margin-top:9px;
+  background:radial-gradient(circle at 32% 26%,rgba(255,255,255,.5) 0 5%,rgba(255,255,255,0) 24%),radial-gradient(circle at 50% 62%,var(--c1) 0%,var(--c2) 100%);
+  border:1.5px solid rgba(231,201,119,.75);box-shadow:0 10px 26px rgba(0,0,0,.45),inset 0 -8px 16px rgba(0,0,0,.3),0 0 0 rgba(231,201,119,0);
+  transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.orn .ball::before{content:"";position:absolute;top:-10px;left:50%;width:22px;height:11px;margin-left:-11px;border-radius:4px 4px 2px 2px;
+  background:linear-gradient(90deg,#9c7428,var(--gold-3),#b78a33);box-shadow:0 1px 0 rgba(0,0,0,.3)}
+.orn .ball span{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;line-height:1.25;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6);padding-inline:8px}
+.orn:hover .ball,.orn:focus-visible .ball{transform:scale(1.08);box-shadow:0 14px 34px rgba(0,0,0,.5),inset 0 -8px 16px rgba(0,0,0,.3),0 0 26px rgba(231,201,119,.45)}
+.orn.active .ball{--c1:#f3d98a;--c2:#b8862f}
+.orn.active .ball span{color:#1a1206;text-shadow:none}
+.orn.active .thread{height:calc(var(--len) + 10px)}
+.btn-contact{grid-column:3;justify-self:end;margin-top:28px;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  border:1px solid var(--gold);color:var(--gold);padding:11px 24px;border-radius:999px;transition:transform .35s var(--ease),background-color .35s var(--ease),color .35s var(--ease)}
+.btn-contact:hover{background:var(--gold);color:#1a1206;transform:translateY(-2px)}
+
+/* pill nav (appears after header scrolls away) */
+.pill{position:fixed;top:14px;left:50%;z-index:60;display:flex;gap:4px;padding:6px;border-radius:999px;
+  background:rgba(10,19,48,.86);border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.4);
+  transform:translate3d(-50%,-140%,0);opacity:0;transition:transform .5s var(--ease),opacity .5s var(--ease);pointer-events:none}
+.scrolled .pill{transform:translate3d(-50%,0,0);opacity:1;pointer-events:auto}
+.pill a{text-decoration:none;font-size:13px;font-weight:600;padding:8px 18px;border-radius:999px;white-space:nowrap;color:var(--muted);transition:color .3s var(--ease),background-color .3s var(--ease)}
+.pill a:hover{color:#fff}
+.pill a.active{background:var(--gold);color:#1a1206}
+
+/* ---------- shared ---------- */
+.page{display:none}
+.page.show{display:block;animation:pageIn .8s var(--ease) both}
+@keyframes pageIn{from{opacity:0;transform:translate3d(0,22px,0)}to{opacity:1;transform:none}}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.eyebrow svg{width:16px;height:16px;flex:none}
+.foil{background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1.big{font-family:var(--serif);font-weight:800;line-height:1.08;padding-bottom:.08em}
+.label{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.divider{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);margin-block:26px}
+.divider::before,.divider::after{content:"";height:1px;width:min(140px,26vw);background:linear-gradient(90deg,transparent,var(--gold))}
+.divider::after{transform:scaleX(-1)}
+.divider svg{width:18px;height:18px}
+.divider svg.sm{width:10px;height:10px;opacity:.7}
+h2.sec{font-family:var(--serif);font-weight:700;font-size:34px;line-height:1.25;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;color:#fff}
+h2.sec .num{font-size:26px;color:var(--gold)}
+h2.sec small{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--muted)}
+
+/* frosted gold card + shimmer */
+.card{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:40px 44px;
+  box-shadow:0 18px 40px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.06)}
+.card::before{content:"";position:absolute;inset:6px;border:1px solid rgba(231,201,119,.12);border-radius:13px;pointer-events:none}
+.card::after{content:"";position:absolute;top:0;bottom:0;left:0;width:60%;pointer-events:none;
+  background:linear-gradient(105deg,transparent 20%,rgba(255,236,170,.16) 45%,rgba(255,250,225,.28) 50%,rgba(255,236,170,.16) 55%,transparent 80%);
+  transform:translate3d(-120%,0,0) skewX(-12deg);transition:transform 1.1s var(--ease)}
+.card:hover::after{transform:translate3d(260%,0,0) skewX(-12deg)}
+.card p{color:var(--muted);font-size:16.5px}
+.card p b{color:#fff}
+.row{display:flex;justify-content:space-between;gap:14px;font-size:14px;padding-block:12px;border-bottom:1px solid rgba(231,201,119,.18)}
+.row:last-child{border:0}
+.row span{color:var(--muted)}
+.row b{text-align:right;color:#fff;font-weight:600}
+.row.stack{display:block}.row.stack b{display:block;text-align:left;margin-top:4px}
+
+.btn{position:relative;display:inline-flex;gap:10px;align-items:center;padding:15px 30px;font-weight:600;text-decoration:none;border-radius:999px;font-size:15px;
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease),background-color .35s var(--ease),color .35s var(--ease)}
+.btn svg{width:16px;height:16px;flex:none}
+.btn-gold{background:linear-gradient(135deg,#f3d98a,#c99a3e);color:#1a1206;box-shadow:0 8px 22px rgba(201,154,62,.3)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(201,154,62,.45)}
+.btn-line{border:1px solid var(--gold);color:var(--gold)}
+.btn-line:hover{background:rgba(231,201,119,.12);transform:translateY(-3px)}
+
+/* ---------- hero ---------- */
+.hero-wrap{position:relative;padding-bottom:120px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:60px;align-items:center;padding-block:40px 30px}
+.hero .script{font-family:var(--script);font-size:44px;color:var(--gold);line-height:1;margin-top:18px}
+.hero h1{font-size:clamp(42px,5vw,72px);margin:8px 0 22px}
+.hero p{font-size:18px;color:var(--muted);max-width:560px}
+.hero p span{color:#fff}
+.btns{display:flex;gap:18px;margin-top:38px;flex-wrap:wrap}
+.frame-box{position:relative;padding:10px 20px 70px 40px}
+.frame{position:relative;border-radius:200px 200px 18px 18px;padding:10px;border:1.5px solid var(--gold);
+  background:linear-gradient(180deg,rgba(231,201,119,.18),rgba(122,31,43,.25));box-shadow:0 30px 60px rgba(0,0,0,.5),0 0 60px rgba(231,201,119,.12);
+  transition:transform .6s var(--ease)}
+.frame img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:190px 190px 10px 10px;background:#1b2550}
+.frame:hover{transform:translateY(-6px)}
+.seal{position:absolute;top:-8px;right:0;width:116px;height:116px;z-index:3;animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.seal text{font-family:var(--sans);font-size:9.6px;font-weight:700;letter-spacing:.24em;fill:var(--gold)}
+.hero-info{position:absolute;left:0;bottom:0;width:66%;z-index:3;padding:22px 26px;border-radius:16px}
+.hero-info .row{font-size:13px;padding-block:7px}
+.pines{position:absolute;left:0;right:0;bottom:0;height:120px;width:100%;pointer-events:none}
+
+/* ribbon marquee */
+.ribbon{position:relative;z-index:2;overflow:hidden;white-space:nowrap;padding-block:16px;
+  background:linear-gradient(180deg,var(--wine),var(--wine-2));border-block:1px solid var(--gold)}
+.ribbon div{display:inline-block;will-change:transform;animation:mq 38s linear infinite;font-family:var(--serif);font-style:italic;font-weight:600;font-size:24px;color:var(--gold-3)}
+.ribbon span{margin-inline:26px}
+.ribbon i{font-style:normal;color:var(--gold)}
+@keyframes mq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+
+section.block{padding-block:90px}
+.about-title{font-size:clamp(44px,6vw,76px);margin:12px 0 10px}
+.about-grid{display:grid;grid-template-columns:5fr 7fr;gap:34px;margin-top:40px}
+.about-grid .card p{margin-top:18px}
+.two{display:grid;grid-template-columns:3fr 2fr;gap:34px;margin-top:34px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:24px}
+.cols>div+div{border-left:1px solid rgba(231,201,119,.22);padding-left:34px}
+.card.wine{background:linear-gradient(160deg,rgba(122,31,43,.85),rgba(58,12,22,.9))}
+.card.wine p{color:#f0dfe2}
+
+/* ---------- projects ---------- */
+.proj-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;padding-bottom:20px}
+.proj-head h1{font-size:clamp(52px,7vw,92px);margin:12px 0 12px}
+.proj-head .sub{font-size:19px;color:var(--muted)}
+.proj-note{max-width:440px;padding:28px 32px}
+.proj-note h3{font-family:var(--serif);font-size:22px;line-height:1.35;margin:6px 0 8px;color:#fff}
+.proj-note small{color:var(--muted);font-size:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:30px}
+.pcard{display:flex;flex-direction:column;padding:36px 34px;transition:transform .5s var(--ease),box-shadow .5s var(--ease),opacity .9s var(--ease),translate .9s var(--ease)}
+.pcard:hover{transform:translateY(-8px);box-shadow:0 28px 50px rgba(0,0,0,.45),0 0 0 1px rgba(231,201,119,.55)}
+.pcard .top{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:1px solid rgba(231,201,119,.2)}
+.bauble{position:relative;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:20px;color:#fff;
+  background:radial-gradient(circle at 32% 26%,rgba(255,255,255,.45) 0 6%,transparent 26%),radial-gradient(circle at 50% 62%,var(--c1),var(--c2));
+  border:1px solid rgba(231,201,119,.7);transition:transform .6s var(--ease)}
+.bauble::before{content:"";position:absolute;top:-7px;left:50%;width:14px;height:8px;margin-left:-7px;border-radius:3px;background:linear-gradient(90deg,#9c7428,var(--gold-3),#b78a33)}
+.pcard:hover .bauble{transform:rotate(-10deg) scale(1.06)}
+.pcard .top small{font-weight:700;letter-spacing:.16em;font-size:12px;color:var(--gold)}
+.pcard h3{font-family:var(--serif);font-size:23px;line-height:1.4;margin:24px 0 12px;color:#fff}
+.pcard p{flex:1;font-size:15.5px}
+.pcard .foot{margin-top:26px;padding-top:24px;border-top:1px solid rgba(231,201,119,.2)}
+.pcard .btn{font-size:14px;padding:12px 24px}
+
+/* ---------- reflection ---------- */
+.center{text-align:center}
+.center .eyebrow{justify-content:center}
+.refl h1{font-size:clamp(52px,7vw,92px);margin:12px 0 8px}
+.refl .sub{font-size:19px;color:var(--muted)}
+.narrow{max-width:1060px;margin:0 auto}
+.refl .card p{margin-top:18px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:30px}
+.note{padding:34px 34px 30px;transition:transform .5s var(--ease),box-shadow .5s var(--ease),opacity .9s var(--ease),translate .9s var(--ease)}
+.note:hover{transform:translateY(-6px)}
+.note h4{font-family:var(--serif);font-size:23px;margin-bottom:8px;color:#fff}
+.note .ico{position:absolute;right:24px;top:24px;width:26px;height:26px;color:var(--gold);opacity:.8}
+
+/* greeting card */
+.gcard-wrap{padding-block:90px 110px;perspective:1200px}
+.gcard{position:relative;max-width:720px;margin:0 auto;background:var(--ivory);color:var(--wine-2);border-radius:6px;padding:14px;
+  box-shadow:0 40px 80px rgba(0,0,0,.55),0 0 0 1px rgba(231,201,119,.6);transform:rotate(-1.2deg);transition:transform .7s var(--ease),opacity .9s var(--ease),translate .9s var(--ease)}
+.gcard:hover{transform:rotate(0deg) translateY(-6px)}
+.gcard::after{content:"";position:absolute;inset:-8px 18px auto auto;width:80px;height:80px;pointer-events:none}
+.gc-inner{border:2px solid var(--gold-2);outline:1px solid var(--gold-2);outline-offset:-8px;padding:50px 46px 46px;text-align:center;
+  background:radial-gradient(circle at 50% 0%,rgba(231,201,119,.22),transparent 60%)}
+.holly{width:84px;height:44px;margin:0 auto}
+.gc-script{font-family:var(--script);font-size:52px;color:var(--wine);line-height:1.1;margin-top:6px}
+.gc-kicker{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#6b4a1a;margin-top:8px}
+.gcard blockquote{font-family:var(--serif);font-style:italic;font-weight:700;font-size:clamp(26px,3.6vw,42px);line-height:1.3;color:var(--wine-2);margin-top:26px}
+.gc-sign{margin-top:24px;font-family:var(--script);font-size:32px;color:var(--wine)}
+.gc-stars{display:flex;justify-content:center;gap:10px;color:var(--gold-2);margin-top:18px}
+.gc-stars svg{width:14px;height:14px}
+
+/* ---------- footer ---------- */
+footer{position:relative;z-index:2;background:linear-gradient(180deg,rgba(74,15,25,.92),#1a0810);border-top:1px solid var(--gold);color:#ecd9dc;padding-block:80px 40px}
+.fgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:56px;padding-bottom:46px;border-bottom:1px solid rgba(231,201,119,.25)}
+footer h3{font-family:var(--serif);font-size:30px;letter-spacing:.03em;margin-bottom:14px}
+footer h5{font-size:12px;letter-spacing:.18em;color:var(--gold);margin-bottom:20px}
+footer p,footer li{font-size:15.5px}
+footer p b,footer .fname{color:#fff}
+footer ul{list-style:none;display:grid;gap:12px}
+footer a{text-decoration:none;transition:color .3s var(--ease)}
+footer a:hover{color:var(--gold-3)}
+footer .u{text-decoration:underline;text-decoration-color:rgba(231,201,119,.6);text-underline-offset:5px;overflow-wrap:anywhere}
+footer .ci{display:flex;gap:12px;align-items:center;margin-top:12px}
+footer .ci svg{width:18px;height:18px;color:var(--gold);flex:none}
+.fbot{display:flex;justify-content:space-between;gap:20px;padding-top:32px;font-size:14px;flex-wrap:wrap}
+.fbot i{font-family:var(--script);font-style:normal;font-size:28px;color:var(--gold)}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;translate:0 34px;transition:opacity .9s var(--ease),translate .9s var(--ease),transform .5s var(--ease),box-shadow .5s var(--ease);transition-delay:var(--d,0s),var(--d,0s),0s,0s}
+.reveal.in{opacity:1;translate:0 0}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .snowbox{display:none}
+  .reveal{opacity:1;translate:0 0}
+  .orn{transform:none}
+}
+
+@media (max-width:900px){
+  .wrap{padding-inline:20px}
+  header.top{grid-template-columns:1fr;justify-items:center;padding-inline:16px;min-height:0;padding-bottom:8px}
+  .logo{grid-column:1;grid-row:2;padding-top:6px;text-align:center;font-size:18px}
+  .logo small{font-size:19px}
+  .orns{grid-column:1;grid-row:1;gap:16px}
+  .btn-contact{display:none}
+  .hero,.about-grid,.two,.cols,.grid3,.grid2,.fgrid{grid-template-columns:1fr}
+  .hero{gap:30px;padding-top:20px}
+  .frame-box{max-width:440px;width:100%;margin-inline:auto;padding-inline:20px 8px}
+  .hero-info{width:78%}
+  .cols>div+div{border:0;padding-left:0}
+  .proj-head{flex-direction:column;align-items:flex-start}
+  .card{padding-block:30px;padding-inline:24px}
+  section.block{padding-block:60px}
+  h2.sec{font-size:27px}
+  .gc-inner{padding-block:40px 36px;padding-inline:20px}
+  .gc-script{font-size:42px}
+}
+@media (max-width:480px){
+  .orn{--len:22px}
+  .orn .ball{width:78px;height:78px}
+  .orn .ball span{font-size:10px;letter-spacing:.05em;padding-inline:4px}
+  .pill a{padding-inline:12px;font-size:12px}
+  .hero .script{font-size:36px}
+  .hero-info{width:92%;padding-block:16px;padding-inline:18px}
+  .seal{width:92px;height:92px}
+  .gcard{transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5l2.2 8.3 8.3 2.2-8.3 2.2L12 22.5l-2.2-8.3L1.5 12l8.3-2.2z"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 2 3-2M9 20l3-2 3 2"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21a2 2 0 0 0 4 0M12 3v2"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="9" width="18" height="12" rx="1"/><path d="M2 9h20M12 9v12M12 9C9 3 5 5 7 8M12 9c3-6 7-4 5-1"/></symbol>
+  <symbol id="i-candle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="8" y="10" width="8" height="12" rx="1"/><path d="M12 10V7M12 7c-2-2 0-4 0-5 0 1 2 3 0 5z"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 6l9 7 9-7"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+</svg>
+
+<div class="sky" aria-hidden="true"></div>
+<div class="snowbox" aria-hidden="true">
+  <div class="sway" style="--sw:13s"><div class="flakes l1"></div></div>
+  <div class="sway" style="--sw:9s"><div class="flakes l2"></div></div>
+  <div class="sway" style="--sw:7s"><div class="flakes l3"></div></div>
+</div>
+
+<header class="top" id="top">
+  <a class="logo" href="#gioi-thieu"><b>DIGITAL PORTFOLIO</b><small>Merry Christmas</small></a>
+  <nav class="orns" aria-label="Điều hướng trang">
+    <a class="navlink orn" href="#gioi-thieu" style="--len:34px;--dur:3.6s;--c1:#9a2a3a;--c2:#3d0c14"><i class="thread"></i><span class="ball"><span>Giới thiệu</span></span></a>
+    <a class="navlink orn" href="#du-an" style="--len:62px;--dur:4.2s;--del:-1.3s;--c1:#2f4f8a;--c2:#0d1a3d"><i class="thread"></i><span class="ball"><span>Dự án</span></span></a>
+    <a class="navlink orn" href="#tong-ket" style="--len:44px;--dur:3.9s;--del:-2.4s;--c1:#1f6b55;--c2:#0a2a22"><i class="thread"></i><span class="ball"><span>Tổng kết</span></span></a>
+  </nav>
+  <a class="btn-contact" href="#lien-he">Liên hệ</a>
+</header>
+
+<nav class="pill" aria-label="Điều hướng nhanh">
+  <a class="navlink" href="#gioi-thieu">Giới thiệu</a>
+  <a class="navlink" href="#du-an">Dự án</a>
+  <a class="navlink" href="#tong-ket">Tổng kết</a>
+</nav>
+
+<main>
+<!-- ============ GIỚI THIỆU ============ -->
+<div class="page" id="p-gioi-thieu">
+  <div class="hero-wrap">
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow"><svg><use href="#i-star"/></svg><span data-f="course"></span></div>
+        <div class="script">Mùa an lành,</div>
+        <h1 class="big foil" data-f="name"></h1>
+        <p>Chào mừng bạn đến với nhật ký học tập số của mình. Đây là nơi ghi lại hành trình trải nghiệm, những kiến thức bổ ích và sản phẩm bài tập sáng tạo đã thực hiện trong học phần <span data-f="course"></span>.</p>
+        <div class="btns">
+          <a class="btn btn-gold" href="#about">Tham quan portfolio ↓</a>
+          <a class="btn btn-line" href="#du-an">Xem các bài thực hành →</a>
+        </div>
+      </div>
+      <div class="frame-box">
+        <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+          <defs><path id="i-seal-path" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+          <circle cx="60" cy="60" r="58" fill="#4a0f19" stroke="#e7c977"/>
+          <circle cx="60" cy="60" r="34" fill="none" stroke="#e7c977" stroke-opacity=".5"/>
+          <text><textPath href="#i-seal-path">MERRY CHRISTMAS ✦ MY STORY ✦</textPath></text>
+          <use href="#i-star" x="46" y="46" width="28" height="28" style="color:#e7c977"/>
+        </svg>
+        <div class="frame"><img data-src="photo" alt="Ảnh đại diện"></div>
+        <div class="card hero-info">
+          <div class="row"><span>Họ tên:</span><b data-f="name"></b></div>
+          <div class="row"><span>Mã sinh viên:</span><b data-f="mssv"></b></div>
+          <div class="row"><span>Ngành học:</span><b data-f="major"></b></div>
+          <div class="row"><span>Lớp:</span><b data-f="className"></b></div>
+        </div>
+      </div>
+    </div>
+    <svg class="pines" id="pines" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"></svg>
+  </div>
+
+  <div class="ribbon" aria-hidden="true"><div id="mq"></div></div>
+
+  <section class="block wrap" id="about">
+    <div class="center">
+      <div class="eyebrow"><svg><use href="#i-snow"/></svg>Trang nhật ký cá nhân<svg><use href="#i-snow"/></svg></div>
+      <h1 class="big about-title foil">A little about me</h1>
+      <div class="divider"><svg class="sm"><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg class="sm"><use href="#i-star"/></svg></div>
+    </div>
+    <div class="about-grid">
+      <div class="card">
+        <div class="label">Thông tin sinh viên</div>
+        <div class="row"><span>Họ và tên</span><b data-f="name"></b></div>
+        <div class="row"><span>Mã sinh viên</span><b data-f="mssv"></b></div>
+        <div class="row"><span>Ngành học</span><b data-f="major"></b></div>
+        <div class="row"><span>Lớp</span><b data-f="className"></b></div>
+        <div class="row stack"><span>Trường</span><b data-f="school"></b></div>
+        <div class="row stack"><span>Học phần</span><b data-f="course"></b></div>
+      </div>
+      <div class="card">
+        <h2 class="sec"><span class="num">01.</span>Giới thiệu ngắn</h2>
+        <p><b>Họ tên, ngành học:</b> <span data-f="intro"></span></p>
+        <p><b>Sở thích:</b> <span data-f="hobby"></span></p>
+      </div>
+    </div>
+    <div class="two">
+      <div class="card">
+        <h2 class="sec"><span class="num">02.</span>Mục tiêu học tập và định hướng phát triển</h2>
+        <div class="cols">
+          <div><div class="label">Mục tiêu học tập</div><p data-f="goalStudy"></p></div>
+          <div><div class="label">Định hướng phát triển</div><p data-f="goalGrow"></p></div>
+        </div>
+      </div>
+      <div class="card wine">
+        <h2 class="sec" style="font-size:28px"><span class="num">03.</span>Mục tiêu thiết lập portfolio</h2>
+        <p style="margin-top:20px" data-f="portfolioGoal"></p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ DỰ ÁN ============ -->
+<div class="page" id="p-du-an">
+  <section class="block wrap">
+    <div class="proj-head">
+      <div>
+        <div class="eyebrow"><svg><use href="#i-gift"/></svg>Bộ sưu tập bài thực hành</div>
+        <h1 class="big foil">My Projects.</h1>
+        <p class="sub">A collection of ideas, experiments and things I've learned.</p>
+      </div>
+      <div class="card proj-note">
+        <div class="label">Học phần lưu trữ</div>
+        <h3 data-f="course"></h3>
+        <small>Tổng cộng: 06 bài tập thực hành</small>
+      </div>
+    </div>
+    <div class="divider"><svg class="sm"><use href="#i-star"/></svg><svg><use href="#i-snow"/></svg><svg class="sm"><use href="#i-star"/></svg></div>
+    <div class="grid3" id="projects"></div>
+  </section>
+</div>
+
+<!-- ============ TỔNG KẾT ============ -->
+<div class="page" id="p-tong-ket">
+  <section class="block wrap refl">
+    <div class="center">
+      <div class="eyebrow"><svg><use href="#i-star"/></svg>Chương cuối cuốn sổ kỷ niệm<svg><use href="#i-star"/></svg></div>
+      <h1 class="big foil">Looking Back.</h1>
+      <p class="sub">Every little step is part of a bigger journey.</p>
+      <div class="divider"><svg class="sm"><use href="#i-star"/></svg><svg><use href="#i-bell"/></svg><svg class="sm"><use href="#i-star"/></svg></div>
+    </div>
+    <div class="narrow">
+      <div class="card" style="margin-top:40px">
+        <h2 class="sec"><span class="num">01.</span>Trải nghiệm cá nhân <small>· MY EXPERIENCE</small></h2>
+        <p data-f="experience"></p>
+      </div>
+      <h2 class="sec" style="margin-top:80px"><span class="num">02.</span>Những điều mình học được <small>· WHAT I'VE LEARNED</small></h2>
+      <p style="color:var(--muted);margin-top:8px" data-f="learnedIntro"></p>
+      <div class="grid2" id="learned"></div>
+      <div class="card wine" style="margin-top:60px">
+        <h2 class="sec"><span class="num">03.</span>Thách thức &amp; định hướng tương lai <small style="color:#f0dfe2">· LOOKING FORWARD</small></h2>
+        <p data-f="future"></p>
+      </div>
+      <div class="gcard-wrap">
+        <div class="gcard">
+          <div class="gc-inner">
+            <svg class="holly" viewBox="0 0 84 44" aria-hidden="true">
+              <path d="M42 30C30 30 18 22 8 26c4-4 2-10 6-12 2 4 8 4 10 2 0 4 6 8 18 14z" fill="#1f5a45"/>
+              <path d="M42 30c12 0 24-8 34-4-4-4-2-10-6-12-2 4-8 4-10 2 0 4-6 8-18 14z" fill="#174a38"/>
+              <circle cx="36" cy="30" r="5" fill="#9a2a3a"/><circle cx="46" cy="31" r="5" fill="#7a1f2b"/><circle cx="41" cy="23" r="5" fill="#b3384a"/>
+            </svg>
+            <div class="gc-script">Merry Christmas</div>
+            <div class="gc-kicker">Mùa an lành · Lời nhắn cuối</div>
+            <blockquote>“<span data-f="quote"></span>”</blockquote>
+            <div class="gc-sign">— <span data-f="name"></span></div>
+            <div class="gc-stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer id="lien-he">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3 class="foil">DIGITAL PORTFOLIO.</h3>
+        <p>Cuốn sổ lưu giữ hành trình học tập, những thử nghiệm cá nhân và kỷ niệm đáng nhớ trong học phần <b data-f="course"></b>.</p>
+      </div>
+      <div>
+        <h5>MỤC LỤC TRANG</h5>
+        <ul><li><a href="#gioi-thieu">Giới thiệu (About Me)</a></li><li><a href="#du-an">Dự án (My Projects)</a></li><li><a href="#tong-ket">Tổng kết (Reflection)</a></li></ul>
+      </div>
+      <div>
+        <h5>THÔNG TIN LIÊN HỆ</h5>
+        <b class="fname" data-f="name"></b>
+        <div class="ci"><svg><use href="#i-mail"/></svg><a class="u" id="f-mail" data-f="email"></a></div>
+        <div class="ci"><svg><use href="#i-phone"/></svg><a class="u" id="f-tel" data-f="phone"></a></div>
+      </div>
+    </div>
+    <div class="fbot"><i>Merry Christmas &amp; warm memories.</i><span><span data-f="name"></span> · <span data-f="school"></span></span></div>
+  </div>
+</footer>
+
+<script>
+const C = CONFIG, $ = id => document.getElementById(id), esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+document.title = `${C.name} – Digital Portfolio`;
+document.querySelectorAll('[data-f]').forEach(el => el.textContent = C[el.dataset.f]);
+document.querySelectorAll('[data-src]').forEach(el => el.src = C[el.dataset.src]);
+$('f-mail').href = 'mailto:' + C.email; $('f-tel').href = 'tel:' + C.phone.replace(/\s/g, '');
+$('mq').innerHTML = Array(10).fill(`<span>Merry Christmas</span><i>✦</i><span>${esc(C.name)} – Digital Portfolio</span><i>✦</i>`).join('');
+
+// pine-branch silhouette (inline SVG, deterministic)
+(() => {
+  let d = '', d2 = '', lights = '', x = -20, k = 7;
+  const rnd = () => (k = (k * 9301 + 49297) % 233280) / 233280;
+  while (x < 1460) {
+    const h = 50 + rnd() * 65, w = h * .55, back = rnd() > .5;
+    let t = '';
+    for (let j = 0; j < 3; j++) { const top = 120 - h + j * h * .26, ww = w * (.55 + j * .25); t += `M${x} ${top}L${(x + ww / 2).toFixed(1)} ${(top + h * .42).toFixed(1)}L${(x - ww / 2).toFixed(1)} ${(top + h * .42).toFixed(1)}Z`; }
+    t += `M${x - 3} 104h6v16h-6z`;
+    back ? d2 += t : d += t;
+    if (rnd() > .55) lights += `<circle cx="${(x + (rnd() - .5) * w * .5).toFixed(1)}" cy="${(120 - h * (.2 + rnd() * .5)).toFixed(1)}" r="1.8" fill="#f3d98a"/>`;
+    x += 28 + rnd() * 34;
+  }
+  $('pines').innerHTML = `<path d="${d2}" fill="#10283a"/><path d="${d}" fill="#0b1d26"/>${lights}<rect y="104" width="1440" height="16" fill="#060b1f"/>`;
+})();
+
+$('projects').innerHTML = C.projects.map((p, i) => {
+  const n = String(i + 1).padStart(2, '0'), c = [['#9a2a3a','#3d0c14'],['#2f4f8a','#0d1a3d'],['#1f6b55','#0a2a22']][i % 3];
+  return `<article class="card pcard">
+    <div class="top"><span class="bauble" style="--c1:${c[0]};--c2:${c[1]}">${n}</span><small>BÀI ${n}</small></div>
+    <h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p>
+    <div class="foot"><a class="btn btn-gold" href="${esc(p.link)}" target="_blank" rel="noopener"><svg><use href="#i-doc"/></svg>Xem bài làm<svg><use href="#i-ext"/></svg></a></div>
+  </article>`;
+}).join('');
+
+const icos = ['i-snow', 'i-bell', 'i-gift', 'i-candle'];
+$('learned').innerHTML = C.learned.map((l, i) => `<div class="card note"><svg class="ico"><use href="#${icos[i % 4]}"/></svg>
+  <div class="label">Ghi chú ${String(i + 1).padStart(2, '0')}</div><h4>${esc(l.title)}</h4><p>${esc(l.desc)}</p></div>`).join('');
+
+// router: #gioi-thieu | #du-an | #tong-ket ; anchors khác (#about, #lien-he) chỉ cuộn
+const pages = ['gioi-thieu', 'du-an', 'tong-ket'];
+function route() {
+  const h = location.hash.slice(1), anchor = h && !pages.includes(h) && document.getElementById(h);
+  if (h && !pages.includes(h) && document.querySelector('.page.show')) return; // anchor trong trang: chỉ cuộn
+  const cur = pages.includes(h) ? h : (anchor && anchor.closest('.page') ? anchor.closest('.page').id.slice(2) : 'gioi-thieu');
+  pages.forEach(p => $('p-' + p).classList.toggle('show', p === cur));
+  document.querySelectorAll('.navlink').forEach(a => a.classList.toggle('active', a.hash === '#' + cur));
+  if (anchor) requestAnimationFrame(() => anchor.scrollIntoView()); else scrollTo({ top: 0, behavior: 'instant' });
+}
+addEventListener('hashchange', route); route();
+
+// pill nav khi header đã cuộn khỏi màn hình; dừng tuyết khi tab ẩn
+const root = document.documentElement;
+new IntersectionObserver(([e]) => root.classList.toggle('scrolled', !e.isIntersecting)).observe($('top'));
+document.addEventListener('visibilitychange', () => root.classList.toggle('paused', document.hidden));
+
+// reveal on scroll
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.hero>div, .center>*, .proj-head>*, .about-grid>*, .two>*, .pcard, .note, .narrow>.card, .narrow>h2.sec, .gcard, .fgrid>*').forEach(el => {
+  el.classList.add('reveal');
+  const sib = [...el.parentElement.children].filter(c => c.classList.contains('reveal'));
+  el.style.setProperty('--d', (sib.indexOf(el) % 3) * 0.12 + 's');
+  io.observe(el);
+});
+</script>
+</body>
+</html>
