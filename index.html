@@ -66,7 +66,7 @@ legend{font-weight:700;font-size:13px;padding:0 6px;color:var(--brown)}
 /* liên hệ */
 .modal{position:fixed;inset:0;background:rgba(30,15,8,.55);display:grid;place-items:center;z-index:20;padding:16px;opacity:0;pointer-events:none;transition:opacity .25s}
 .modal.open{opacity:1;pointer-events:auto}
-.sheet{background:#fff;border-radius:16px;max-width:760px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1fr 280px;transform:translateY(16px) scale(.98);transition:transform .3s cubic-bezier(.22,.61,.36,1)}
+.sheet{background:#fff;border-radius:16px;max-width:520px;width:100%;max-height:92vh;overflow:auto;transform:translateY(16px) scale(.98);transition:transform .3s cubic-bezier(.22,.61,.36,1)}
 .modal.open .sheet{transform:none}
 .sheet .l{padding:28px}
 .sheet h2{font-size:22px;margin-bottom:6px}
@@ -74,13 +74,10 @@ legend{font-weight:700;font-size:13px;padding:0 6px;color:var(--brown)}
 .sheet ol{padding-left:20px;color:#2b1a12;display:grid;gap:8px;margin-bottom:20px;font-size:14px}
 .sheet .row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
 .sheet .phone{font-size:24px;font-weight:700;color:var(--brown);text-decoration:none;letter-spacing:.02em}
-.sheet .r{background:var(--bg);padding:20px;display:flex;flex-direction:column;align-items:center;gap:8px;border-radius:0 16px 16px 0}
-.sheet .r img{width:100%;max-width:240px;border-radius:10px;border:1px solid var(--line)}
-.sheet .r small{color:var(--muted);text-align:center}
 .close{position:absolute;right:14px;top:10px;border:0;background:none;font-size:26px;cursor:pointer;color:var(--muted)}
 .sheet{position:relative}
 @media(max-width:900px){.editor{grid-template-columns:1fr;height:auto}.pv{height:80vh}}
-@media(max-width:700px){.sheet{grid-template-columns:1fr}.sheet .r{border-radius:0 0 16px 16px}header b{font-size:14px}}
+@media(max-width:700px){header b{font-size:14px}}
 </style>
 </head>
 <body>
@@ -120,17 +117,13 @@ legend{font-weight:700;font-size:13px;padding:0 6px;color:var(--brown)}
       <ol>
         <li id="stepCopy">Bấm <b>Sao chép thông tin</b> để lấy toàn bộ nội dung bạn đã điền.</li>
         <li>Nhắn Zalo cho mình: dán nội dung vừa sao chép, kèm ảnh đại diện và file/link 6 bài tập.</li>
-        <li>Chuyển khoản theo mã QR bên cạnh, mình gửi link trang cho bạn.</li>
+        <li>Mình hoàn thiện và gửi link trang riêng cho bạn.</li>
       </ol>
       <div class="row">
         <button class="btn gold" id="copyCfg">Sao chép thông tin</button>
         <a class="btn zalo" href="https://zalo.me/0848444343" target="_blank" rel="noopener">Nhắn Zalo</a>
       </div>
       <div class="row" style="align-items:center">Hoặc gọi: <a class="phone" href="tel:0848444343">0848 444 343</a></div>
-    </div>
-    <div class="r">
-      <img src="assets/qr-thanh-toan.png" alt="Mã QR chuyển khoản" loading="lazy">
-      <small>Quét mã bằng app ngân hàng để chuyển khoản</small>
     </div>
   </div>
 </div>
