@@ -81,7 +81,7 @@ main{position:relative;z-index:2;overflow-x:clip}
 @keyframes tw{0%,100%{opacity:1}50%{opacity:.25}}
 .top{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(1240px,calc(100% - 48px));
   display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 10px 8px 22px;border-radius:999px;
-  background:rgba(12,28,54,.62);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  background:rgba(12,28,54,.9);border:1px solid var(--line);
   box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .ed{font-family:var(--mono);font-weight:700;font-size:13px;letter-spacing:.04em;display:flex;align-items:center;gap:10px;white-space:nowrap}
 .ed::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 10px var(--teal);animation:pulse 2s infinite}
@@ -105,7 +105,10 @@ main{position:relative;z-index:2;overflow-x:clip}
 
 /* cursor */
 .cur,.ring,.clabel{position:fixed;left:0;top:0;z-index:100;pointer-events:none;opacity:0;transition:opacity .3s}
-.cur{width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#dffaff;box-shadow:0 0 10px 3px rgba(120,230,255,.75)}
+.cur{width:22px;height:22px;margin:-11px 0 0 -11px}
+.cur{will-change:transform}
+.cur svg{display:block;width:100%;height:100%;overflow:visible}
+.spark{position:fixed;left:0;top:0;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#dffaff;box-shadow:0 0 10px 3px rgba(120,230,255,.75);z-index:96;pointer-events:none;will-change:transform,opacity}
 .ring{width:36px;height:36px;margin:-18px 0 0 -18px}
 .ring b{position:absolute;inset:0;border-radius:50%;transition:transform .35s var(--ease),background .35s,border-color .35s;border:1.5px solid rgba(160,230,255,.55)}
 .ring.big b{transform:scale(1.7);background:rgba(247,197,72,.08);border-color:rgba(247,197,72,.7)}
@@ -159,7 +162,7 @@ h2.h .it{font-weight:700}
 .chip{display:inline-flex;gap:10px;align-items:center;font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.1em;color:var(--gold-2);padding:9px 18px;border-radius:999px;border:1px solid rgba(247,197,72,.35);background:rgba(247,197,72,.07);text-transform:uppercase;max-width:100%;flex-wrap:wrap}
 .hero h1{font-size:clamp(46px,6.6vw,96px);font-weight:800;line-height:1.02;letter-spacing:-.035em;margin-top:26px;text-shadow:0 6px 30px rgba(0,0,0,.18)}
 .hero .maj{display:block;font-family:var(--serif);font-style:italic;font-weight:700;font-size:clamp(40px,5.6vw,82px);line-height:1.1;letter-spacing:-.01em;margin-top:6px;padding-bottom:.08em;
-  background:linear-gradient(95deg,#8ed4ff 0%,#57e8b5 45%,#b6f27a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shine 8s ease-in-out infinite alternate}
+  background:linear-gradient(95deg,#8ed4ff 0%,#57e8b5 45%,#b6f27a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:100% 100%}
 @keyframes shine{to{background-position:100% 0}}
 .hero .sch{color:#c6d6ea;font-size:19px;margin-top:22px;max-width:620px}
 .hero .btns{display:flex;gap:16px;flex-wrap:wrap;margin-top:38px}
@@ -180,8 +183,8 @@ h2.h .it{font-weight:700}
 .leaf.r{right:0;transform-origin:100% 50%;border-radius:0 calc(var(--dw)/2) 18px 0 / 0 calc(var(--dw)/2) 18px 0}
 .leaf.l::before,.leaf.r::before{content:"";position:absolute;top:56%;width:6px;height:34px;border-radius:4px;background:var(--gold);box-shadow:0 0 10px rgba(247,197,72,.6)}
 .leaf.l::before{right:12px}.leaf.r::before{left:12px}
-.door.open .leaf.l{transform:rotateY(-100deg);filter:brightness(.6)}
-.door.open .leaf.r{transform:rotateY(100deg);filter:brightness(.6)}
+.door.open .leaf.l{transform:rotateY(-100deg);filter:brightness(.6);opacity:0;transition:transform 1.3s var(--ease),opacity .55s .45s,filter 1.3s}
+.door.open .leaf.r{transform:rotateY(100deg);filter:brightness(.6);opacity:0;transition:transform 1.3s var(--ease),opacity .55s .45s,filter 1.3s}
 .wreath{position:absolute;left:50%;top:40%;width:78px;height:78px;margin:-39px 0 0 -39px;transition:transform .8s var(--ease),opacity .5s;animation:wr 6s ease-in-out infinite}
 @keyframes wr{50%{transform:rotate(8deg)}}
 .door.open .wreath{opacity:0;transform:scale(.4) rotate(-90deg);animation:none}
@@ -189,13 +192,17 @@ h2.h .it{font-weight:700}
 .dbtn:hover{background:rgba(20,36,70,.95);box-shadow:0 0 22px rgba(247,197,72,.35)}
 .tree{position:absolute;left:-58px;bottom:-26px;width:96px;z-index:3;filter:drop-shadow(0 0 10px rgba(79,227,193,.35))}
 .tree .orn{animation:tw 1.8s ease-in-out infinite}
-.qbox{width:calc(var(--dw,360px) + 20px);max-width:100%;text-align:center;padding:22px 24px;border-radius:20px;background:rgba(10,26,54,.6);border:1px solid var(--line);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.qbox{width:calc(var(--dw,360px) + 20px);max-width:100%;text-align:center;padding:22px 24px;border-radius:20px;background:rgba(10,26,54,.82);border:1px solid var(--line)}
 .qbox small{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.18em;color:var(--teal)}
 .qbox p{font-family:var(--serif);font-style:italic;font-weight:700;font-size:24px;line-height:1.3;color:var(--gold-2);margin-top:8px}
 .mtn{position:absolute;left:0;right:0;bottom:0;height:200px;width:100%;pointer-events:none;z-index:-1}
 .hero-wrap{position:relative;z-index:1}
 /* sleigh */
-.sleigh{position:absolute;left:0;top:96px;width:330px;z-index:2;pointer-events:none;will-change:transform;transform:translate3d(-400px,0,0)}
+.sleigh{position:absolute;left:0;top:96px;width:330px;z-index:4;cursor:pointer;will-change:transform;transform:translate3d(-400px,0,0);-webkit-tap-highlight-color:transparent}
+.fine .sleigh{cursor:none}
+.sleigh.park .leg{animation-play-state:paused}
+.sleigh:focus{outline:none}
+.sleigh:focus-visible{outline:2px dashed var(--gold,#f7c548);outline-offset:4px;border-radius:12px}
 .sleigh .leg{transform-box:fill-box;transform-origin:50% 0;animation:gal .45s ease-in-out infinite alternate}
 .sleigh .leg.b{animation-delay:-.22s}
 @keyframes gal{from{transform:rotate(18deg)}to{transform:rotate(-18deg)}}
@@ -255,7 +262,8 @@ h2.h .it{font-weight:700}
 .track{margin-top:44px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;scroll-behavior:smooth;overscroll-behavior-x:contain;
   padding-inline:max(40px,calc((100vw - 1240px)/2 + 40px));scroll-padding-inline:max(40px,calc((100vw - 1240px)/2 + 40px));
   scrollbar-width:thin;scrollbar-color:rgba(247,197,72,.4) transparent;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y}
-.track.drag{scroll-snap-type:none;scroll-behavior:auto;cursor:grabbing}
+.track.drag,.track.auto{scroll-snap-type:none;scroll-behavior:auto}
+.track.drag{cursor:grabbing}
 .track.drag *{user-select:none}
 .train{display:flex;width:max-content;gap:44px;padding-block:24px 44px;position:relative;align-items:flex-end}
 .train::after{content:"";position:absolute;left:-40px;right:-40px;bottom:8px;height:10px;
@@ -275,7 +283,7 @@ h2.h .it{font-weight:700}
 .wins i{position:relative;height:66px;border-radius:16px 16px 10px 10px;border:2px solid #b08f4a;
   background:linear-gradient(90deg,transparent 47%,#7a5a25 47% 53%,transparent 53%),linear-gradient(transparent 46%,#7a5a25 46% 52%,transparent 52%),radial-gradient(ellipse at 50% 70%,#ffe4a0,#e2b061 55%,#a8783a);
   box-shadow:inset 0 0 18px rgba(80,40,0,.45),0 0 20px rgba(255,200,110,.25)}
-.wins i::after{content:"";position:absolute;inset:0;border-radius:inherit;background:rgba(255,226,150,.5);mix-blend-mode:screen;animation:flick var(--fd,3s) ease-in-out infinite;animation-delay:var(--fdl,0s)}
+.wins i::after{content:"";position:absolute;inset:0;border-radius:inherit;background:rgba(255,232,170,.45);animation:flick var(--fd,3s) ease-in-out infinite;animation-delay:var(--fdl,0s)}
 @keyframes flick{0%,100%{opacity:.15}40%{opacity:.55}43%{opacity:.25}47%{opacity:.6}70%{opacity:.3}}
 .c-info{padding:20px 22px 26px}
 .c-info h3{font-size:22px;font-weight:700;line-height:1.3;min-height:2.6em}
@@ -522,7 +530,7 @@ textarea:focus,input:focus{outline:0;border-color:rgba(247,197,72,.6);box-shadow
   <a href="#lien-he"><span>05 · <em data-i="n5">Bưu Thiếp</em></span></a>
 </nav>
 
-<div class="cur" id="cur"></div>
+<div class="cur" id="cur"><svg viewBox="-12 -12 24 24" aria-hidden="true"><g id="i-flk" stroke-linecap="round" fill="none"><g id="i-arm"><path d="M0 0V-10.5M0-6.5l-3-3M0-6.5l3-3"/></g><use href="#i-arm" transform="rotate(60)"/><use href="#i-arm" transform="rotate(120)"/><use href="#i-arm" transform="rotate(180)"/><use href="#i-arm" transform="rotate(240)"/><use href="#i-arm" transform="rotate(300)"/></g><use href="#i-flk" stroke="rgba(130,225,255,.35)" stroke-width="4.5"/><use href="#i-flk" stroke="#f2fbff" stroke-width="1.7"/><circle r="1.8" fill="#f2fbff"/></svg></div>
 <div class="ring" id="ring"><b></b></div>
 <div class="clabel" id="clabel"></div>
 
@@ -533,9 +541,9 @@ textarea:focus,input:focus{outline:0;border-color:rgba(247,197,72,.6);box-shadow
     <path d="M0 200 L90 120 L170 170 L300 70 L420 160 L540 100 L640 170 L760 90 L880 160 L1000 60 L1120 150 L1240 100 L1340 160 L1440 110 L1440 200Z" fill="rgba(10,28,58,.45)"/>
     <path d="M0 200 L120 160 L230 190 L360 140 L480 190 L620 150 L760 195 L900 150 L1040 190 L1180 145 L1320 190 L1440 160 L1440 200Z" fill="rgba(8,20,44,.6)"/>
   </svg>
-  <svg class="sleigh" id="sleigh" viewBox="0 0 330 90" aria-hidden="true">
-    <g stroke="#f4e3b8" stroke-width="1" fill="none" stroke-dasharray="3 3" opacity=".8"><path d="M60 46 Q110 40 152 44"/><path d="M150 44 Q200 42 236 58"/></g>
-    <g id="deer1">
+  <svg class="sleigh park" id="sleigh" viewBox="0 0 330 90" role="button" tabindex="0" aria-label="Cho xe tuần lộc bay" data-cursor="BAY NÀO!">
+    <g stroke="#f4e3b8" stroke-width="1" fill="none" stroke-dasharray="3 3" opacity=".8"><path d="M122 62 Q160 52 194 46"/><path d="M200 50 Q245 42 284 40"/></g>
+    <g id="deer1" transform="translate(236 0)">
       <ellipse cx="38" cy="46" rx="22" ry="9" fill="#c99a68"/>
       <path class="leg" d="M24 52 l-3 16M30 53 l-1 16" stroke="#9c7046" stroke-width="3" stroke-linecap="round"/>
       <path class="leg b" d="M46 52 l3 16M52 51 l4 15" stroke="#9c7046" stroke-width="3" stroke-linecap="round"/>
@@ -545,7 +553,7 @@ textarea:focus,input:focus{outline:0;border-color:rgba(247,197,72,.6);box-shadow
       <path d="M63 22 l-4 -12 M61 15 l-6 -3 M66 22 l2 -12 M67 14 l5 -4" stroke="#e8d3a6" stroke-width="2" stroke-linecap="round"/>
       <path d="M52 40 q4 6 0 10" stroke="#e0384a" stroke-width="3" fill="none"/>
     </g>
-    <g id="deer2" transform="translate(92 6)">
+    <g id="deer2" transform="translate(144 6)">
       <ellipse cx="38" cy="46" rx="22" ry="9" fill="#c99a68"/>
       <path class="leg b" d="M24 52 l-3 16M30 53 l-1 16" stroke="#9c7046" stroke-width="3" stroke-linecap="round"/>
       <path class="leg" d="M46 52 l3 16M52 51 l4 15" stroke="#9c7046" stroke-width="3" stroke-linecap="round"/>
@@ -554,7 +562,7 @@ textarea:focus,input:focus{outline:0;border-color:rgba(247,197,72,.6);box-shadow
       <circle cx="75" cy="28" r="2.5" fill="#3a2614"/>
       <path d="M63 22 l-4 -12 M61 15 l-6 -3 M66 22 l2 -12 M67 14 l5 -4" stroke="#e8d3a6" stroke-width="2" stroke-linecap="round"/>
     </g>
-    <g transform="translate(200 18)">
+    <g transform="translate(0 18)">
       <circle cx="94" cy="22" r="15" fill="#7fb8ef"/>
       <path d="M20 40 h96 q8 0 6 10 l-6 14 h-82 q-14 0 -14 -12z" fill="#d42a3f"/>
       <path d="M22 44 h92" stroke="#f7c548" stroke-width="2.5"/>
@@ -978,6 +986,38 @@ track.addEventListener('wheel', e => {
   });
 }, { passive: false });
 
+/* auto-run: ~28px/s, bounces at both ends; paused while hovered, dragged, touched, focused or off-screen */
+if (!RM) (() => {
+  let vis = false, hold = false, touchT = 0, pos = 0, dir = 1, last = 0, raf = 0, setByMe = -1;
+  const SPEED = 0.028;
+  const busy = () => hold || drag || wTarget != null || track.matches(':focus-within') || performance.now() < touchT;
+  function tick(now) {
+    raf = 0;
+    if (!vis || document.hidden) return;
+    const dt = last ? Math.min(50, now - last) : 0; last = now;
+    if (busy()) pos = track.scrollLeft;
+    else {
+      const max = track.scrollWidth - track.clientWidth;
+      if (max > 2) {
+        if (Math.abs(track.scrollLeft - setByMe) > 1.5) pos = track.scrollLeft; // user moved it: continue from there
+        pos += dir * SPEED * dt;
+        if (pos >= max) { pos = max; dir = -1; } else if (pos <= 0) { pos = 0; dir = 1; }
+        track.scrollLeft = setByMe = Math.round(pos);
+      }
+    }
+    raf = requestAnimationFrame(tick);
+  }
+  track.classList.add('auto'); // snap off, otherwise pausing would snap the train back to a car edge
+  const go = () => { if (!raf) { last = 0; raf = requestAnimationFrame(tick); } };
+  new IntersectionObserver(([e]) => { vis = e.isIntersecting; if (vis) go(); }).observe(track);
+  document.addEventListener('visibilitychange', go);
+  track.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') hold = true; });
+  track.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') hold = false; });
+  track.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') touchT = performance.now() + 4000; }, { passive: true });
+  track.addEventListener('touchmove', () => touchT = performance.now() + 4000, { passive: true });
+  [$('#prev'), $('#next')].forEach(b => b.addEventListener('click', () => touchT = performance.now() + 2500));
+})();
+
 /* ---------- postcard ---------- */
 const stampSyms = ['i-flake', 'i-train', 'i-star', 'i-tree'];
 $('#stamps').insertAdjacentHTML('beforeend', stampSyms.map((s, i) => `<button type="button" class="${i ? '' : 'on'}" data-s="${s}" aria-label="Tem ${i + 1}"><svg style="color:#bfe3ff"><use href="#${s}"/></svg></button>`).join(''));
@@ -1048,7 +1088,20 @@ function tick() {
   }
 }
 function startSched() { clearInterval(sched); nextT = ac.currentTime + 0.06; sched = setInterval(tick, 90); tick(); }
+// glowing dot drifts out of the music button, spirals left and fades (WAAPI: transform/opacity only)
+function musicSpark(btn) {
+  if (RM) return;
+  const r = btn.getBoundingClientRect(), x0 = r.left + 14, y0 = r.top + r.height / 2, d = document.createElement('i');
+  d.className = 'spark'; document.body.append(d);
+  const kf = [];
+  for (let k = 0; k <= 40; k++) {
+    const t = k / 40, a = t * Math.PI * 3.2, rad = 4 + 30 * t;
+    kf.push({ transform: `translate3d(${(x0 - 190 * t - Math.sin(a) * rad).toFixed(1)}px,${(y0 + 26 * t - (1 - Math.cos(a)) * rad * 0.8).toFixed(1)}px,0) scale(${(1 - 0.55 * t).toFixed(3)})`, opacity: t < 0.08 ? t / 0.08 : Math.max(0, 1 - Math.pow((t - 0.08) / 0.92, 2.2)) });
+  }
+  d.animate(kf, { duration: 2600, easing: 'cubic-bezier(.3,.5,.4,1)' }).onfinish = () => d.remove();
+}
 $('#music').addEventListener('click', async () => {
+  musicSpark($('#music'));
   try {
     if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); master = ac.createGain(); master.gain.value = 0.07; master.connect(ac.destination); }
     playing = !playing;
@@ -1107,13 +1160,17 @@ $$('.rv').forEach(el => revIO.observe(el));
   for (let i = 0; i < 24; i++) {
     const x = 30 + i * 60, ph = (x % 360) / 360 * Math.PI * 2, y = 10 + Math.abs(Math.sin(ph)) * 18 * (x % 720 < 360 ? 1 : .55);
     const c = cols[i % 4];
-    h += `<circle class="b" cx="${x}" cy="${(y + 4).toFixed(1)}" r="4" fill="${c}" style="animation-delay:-${(i * 0.37 % 2.4).toFixed(2)}s;filter:drop-shadow(0 0 4px ${c})"/>`;
+    h += `<circle cx="${x}" cy="${(y + 4).toFixed(1)}" r="8" fill="${c}" opacity=".22"/><circle class="b" cx="${x}" cy="${(y + 4).toFixed(1)}" r="4" fill="${c}" style="animation-delay:-${(i * 0.37 % 2.4).toFixed(2)}s"/>`;
   }
   g.innerHTML = h;
 })();
 
 /* ---------- snow / stars / shooting stars / sleigh trail (canvas) ---------- */
-const sleigh = $('#sleigh'), hero = $('#gioi-thieu');
+const sleigh = $('#sleigh'), hero = $('#gioi-thieu'), FLY = 6000;
+let flyT = -1;
+function flySleigh() { if (flyT < 0) { flyT = 0; sleigh.classList.remove('park'); } }
+sleigh.addEventListener('click', flySleigh);
+sleigh.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flySleigh(); } });
 let heroVis = true;
 new IntersectionObserver(([e]) => heroVis = e.isIntersecting).observe(hero);
 (() => {
@@ -1121,9 +1178,9 @@ new IntersectionObserver(([e]) => heroVis = e.isIntersecting).observe(hero);
   const cv = $('#snow'), cx = cv.getContext('2d');
   let W, H, flakes = [], sky = [], shoots = [], trail = [], last = performance.now(), raf = 0, nextShoot = 2500, sT = 0;
   function size() {
-    const dpr = Math.min(2, devicePixelRatio || 1);
+    const dpr = Math.min(1.5, devicePixelRatio || 1);
     W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const n = Math.round(Math.min(170, W * H / 8500));
+    const n = Math.round(Math.min(130, W * H / 9500));
     flakes = Array.from({ length: n }, () => ({ x: Math.random() * W, y: Math.random() * H, z: 0.3 + Math.random() * 0.7, ph: Math.random() * 6.28 }));
     sky = Array.from({ length: Math.round(n / 2.4) }, () => ({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.1 + .3, s: Math.random() * 2 + .5, ph: Math.random() * 6.28 }));
   }
@@ -1158,15 +1215,20 @@ new IntersectionObserver(([e]) => heroVis = e.isIntersecting).observe(hero);
       cx.globalAlpha = s.life; cx.strokeStyle = g; cx.lineWidth = 1.6;
       cx.beginPath(); cx.moveTo(s.x, s.y); cx.lineTo(s.x - s.vx * 160, s.y - s.vy * 160); cx.stroke();
     }
-    // sleigh loop (only while hero visible)
+    // sleigh: parked at the door's top-right; a click sends it right, off-screen, and back
     if (heroVis) {
-      sT += dt;
-      const dur = 15000, gap = 5000, p = (sT % (dur + gap)) / dur, sw = sleigh.offsetWidth || 330;
-      if (p <= 1) {
-        const x = W + sw - (W + sw * 2) * p, y = Math.sin(p * Math.PI * 2) * 22 - p * 30;
-        sleigh.style.transform = `translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0) rotate(${(Math.cos(p * Math.PI * 2) * -3).toFixed(2)}deg)`;
-        if (Math.random() < 0.7) trail.push({ x: x + sw * 0.96, y: hero.offsetTop + 96 + y + sw * 0.2 - sy, vx: 0.02 + Math.random() * 0.04, vy: 0.01 + Math.random() * 0.03, life: 1, r: Math.random() * 1.8 + .6 });
+      const sw = sleigh.offsetWidth || 330, sh = sw * 90 / 330, hr = hero.getBoundingClientRect(), dr = door.getBoundingClientRect();
+      const px = Math.min(W - sw - 6, dr.right - sw * 0.62), py = dr.top - sh * 0.78;
+      let x = px, y = py + Math.sin(now * 0.0021) * 3, rot = 0;
+      if (flyT >= 0) {
+        flyT += dt;
+        const p = flyT / FLY;
+        if (p >= 1) { flyT = -1; sleigh.classList.add('park'); }
+        else if (p < 0.5) { const q = p / 0.5, e = q ** 1.6; x = px + (W + 30 - px) * e; y = py - Math.sin(q * Math.PI) * 26 + q * 40; rot = -3 * Math.sin(q * Math.PI); }
+        else { const q = (p - 0.5) / 0.5, e = 1 - (1 - q) ** 3; x = -sw - 30 + (px + sw + 30) * e; y = py + 40 * (1 - e) + Math.sin(q * Math.PI) * 30; rot = -3 * Math.sin(q * Math.PI); }
+        if (p < 1 && Math.random() < 0.7) trail.push({ x: x + sw * 0.04, y: y + sh * 0.95, vx: -(0.02 + Math.random() * 0.04), vy: 0.01 + Math.random() * 0.03, life: 1, r: Math.random() * 1.8 + .6 });
       }
+      sleigh.style.transform = `translate3d(${(x - hr.left).toFixed(1)}px,${(y - hr.top - 96).toFixed(1)}px,0) rotate(${rot.toFixed(2)}deg)`;
     }
     if (trail.length > 70) trail.splice(0, trail.length - 70);
     for (let i = trail.length - 1; i >= 0; i--) {
@@ -1210,7 +1272,7 @@ if (FINE) {
   let lastT = performance.now();
   function loop(now) {
     const dt = Math.min(50, now - lastT); lastT = now;
-    rx += (mx - rx) * 0.2; ry += (my - ry) * 0.2;
+    rx = mx; ry = my;
     cur.style.transform = `translate3d(${mx}px,${my}px,0)`;
     ring.style.transform = `translate3d(${rx.toFixed(1)}px,${ry.toFixed(1)}px,0)`;
     clabel.style.transform = `translate3d(${rx.toFixed(1)}px,${ry.toFixed(1)}px,0)`;
@@ -1240,6 +1302,7 @@ if (FINE) {
     document.documentElement.classList.remove('hidecur');
     const now = performance.now();
     mx = e.clientX; my = e.clientY; lastMove = now;
+    cur.style.transform = ring.style.transform = clabel.style.transform = `translate3d(${mx}px,${my}px,0)`;
     pts.push({ x: mx, y: my, t: now }); if (pts.length > 26) pts.shift();
     mouseWind = Math.max(-0.6, Math.min(0.6, (mx - lx) * 0.02)); lx = mx;
     if (Math.random() < 0.45) spawn(mx, my, 1, 0.05);
