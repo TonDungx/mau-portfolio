@@ -102,5 +102,13 @@
     "assets": [
       "avatar.svg"
     ]
+  },
+  {
+    "id": "mau-14",
+    "name": "Mẫu 14 · Chuyến tàu Giáng sinh",
+    "desc": "Đêm Noel xanh thẫm với tuyết rơi, dây đèn nhấp nháy, xe tuần lộc bay ngang, cánh cửa vòm mở ra ảnh, đoàn tàu bài tập cuộn ngang, nhạc hộp và nhiều hiệu ứng chuột.",
+    "assets": [
+      "avatar.svg"
+    ]
   }
 ]
