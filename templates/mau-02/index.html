@@ -486,5 +486,18 @@ addEventListener('scroll', () => {
   });
 }, { passive: true });
 </script>
+<script>
+/* Word/PowerPoint/Excel files uploaded with the site open in Microsoft's online viewer (needs the public https site); PDF & images open natively */
+addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a[href]');
+  if (!a || location.protocol !== 'https:') return;
+  const h = a.getAttribute('href') || '';
+  if (!/\.(docx?|pptx?|xlsx?)(\?|#|$)/i.test(h)) return;
+  const u = new URL(h, location.href);
+  if (u.origin !== location.origin) return;
+  e.preventDefault();
+  window.open('https://view.officeapps.live.com/op/view.aspx?src=' + encodeURIComponent(u.href), '_blank', 'noopener');
+}, true);
+</script>
 </body>
 </html>
