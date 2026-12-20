@@ -181,10 +181,10 @@ function field(path, key, val) {
   const id = 'f_' + path.replace(/\./g, '_');
   if (key === 'photo') return `<div class="f"><label for="${id}">${LABEL[key]}</label>
     <div class="file"><input type="file" id="${id}" data-photo accept="image/*"><span class="has" id="photoHas"></span></div>
-    <p class="note">Ảnh chỉ để xem thử trên máy bạn, không được tải lên đâu cả.</p></div>`;
+    <p class="note">Có thể copy ảnh rồi nhấn Ctrl+V. Ảnh chỉ để xem thử trên máy bạn, không được tải lên đâu cả.</p></div>`;
   if (key === 'link') return `<div class="f"><label for="${id}">${LABEL[key]}</label><input type="text" id="${id}" data-p="${path}" placeholder="Dán link, hoặc chọn file bên dưới">
     <div class="file"><input type="file" data-lfile="${path}" aria-label="Chọn file bài làm"><span class="has" data-lhas="${path}"></span></div></div>`;
-  const input = val.length > 90 ? `<textarea id="${id}" data-p="${path}"></textarea>` : `<input type="text" id="${id}" data-p="${path}">`;
+  const input = val.length > 90 || val.includes('\n') ? `<textarea id="${id}" data-p="${path}"></textarea>` : `<input type="text" id="${id}" data-p="${path}">`;
   return `<div class="f"><label for="${id}">${LABEL[key] || key}</label>${input}</div>`;
 }
 
@@ -264,6 +264,16 @@ $('#reset').onclick = () => {
   localStorage.removeItem('cfg:' + tpl.id); tpl = null; route();
 };
 $('#back').onclick = () => location.hash = '';
+// Ctrl+V an image = preview photo
+addEventListener('paste', e => {
+  if (!tpl || $('#editor').hidden) return;
+  const f = [...(e.clipboardData?.files || [])].find(x => x.type.startsWith('image/'));
+  if (!f) return;
+  e.preventDefault();
+  if (photoUrl) URL.revokeObjectURL(photoUrl);
+  photoUrl = URL.createObjectURL(f); photoName = 'ảnh vừa dán';
+  $('#photoHas').textContent = '✓ ' + photoName; preview();
+});
 $('#dev').onclick = e => {
   const b = e.target.closest('button'); if (!b) return;
   $('#dev').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
