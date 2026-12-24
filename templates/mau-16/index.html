@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Portfolio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%22-26 -26 52 52%22%3E%3Cg fill=%22%23ee86a5%22%3E%3Cpath id=%22p%22 d=%22M0 0C-10-6-12-18-5-25L0-20 5-25C12-18 10-6 0 0Z%22/%3E%3Cuse href=%22%23p%22 transform=%22rotate(72)%22/%3E%3Cuse href=%22%23p%22 transform=%22rotate(144)%22/%3E%3Cuse href=%22%23p%22 transform=%22rotate(216)%22/%3E%3Cuse href=%22%23p%22 transform=%22rotate(288)%22/%3E%3C/g%3E%3Ccircle r=%224%22 fill=%22%23fff3c9%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@700&family=M+PLUS+Rounded+1c:wght@500;700&display=swap" rel="stylesheet">
+<!-- Đổi quoteJa thì thêm chữ mới vào text= bên dưới -->
+<link href="https://fonts.googleapis.com/css2?family=Potta+One&text=%E3%81%8B%E3%81%AE%E3%82%82%E3%82%89%E3%82%8A%E4%B8%80%E5%8D%83%E5%AD%A6%E6%8C%AF%E6%AD%A9%E7%94%9F%E8%A8%BC%E8%AA%B2%E8%BF%94%E9%81%93%E9%87%8C%E9%A1%8C&display=swap" rel="stylesheet">
+<script>
+document.documentElement.dataset.theme = localStorage.getItem('theme') === 'dark' ? 'dark' : 'light'; // đặt sớm để không nháy màu
+/*CONFIG_START*/
+const CONFIG = {
+  name: "Nguyễn Văn A",
+  nameJa: "グエン・ヴァン・アー",
+  mssv: "20000001",
+  major: "Ngôn ngữ Nhật",
+  faculty: "Ngôn ngữ và Văn hóa Nhật Bản",
+  className: "VNU1001 QHF2",
+  school: "Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU)",
+  course: "Nhập môn Công nghệ số & Ứng dụng trí tuệ nhân tạo",
+  email: "nguyenvana@vnu.edu.vn",
+  phone: "0900 000 000",
+  photo: "avatar.svg",
+  intro: "Xin chào mọi người! Mình là Nguyễn Văn A (Mã số sinh viên 20000001). Mình đang là sinh viên năm nhất theo học ngành Ngôn ngữ Nhật tại Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU).",
+  hobby: "Mình là một người yêu thích tìm hiểu công nghệ số và khám phá các công cụ AI hỗ trợ trong học tập. Ngoài giờ học, mình thường đọc sách, học ngoại ngữ, chụp ảnh và xem phim nước ngoài. Những sở thích này giúp mình phát triển khả năng tư duy sáng tạo, tự học và thích nghi với môi trường số.",
+  goalStudy: "Thành thạo công cụ học tập và AI, nâng cao năng lực số, phát triển tư duy phản biện và chuẩn bị cho khả năng làm việc tương lai.",
+  goalGrow: "Phát triển ngoại ngữ và chuyên môn, trở thành công dân số thông minh và không ngừng học hỏi, cập nhật xu hướng công nghệ.",
+  portfolioGoal: "Trang web này được xây dựng với vai trò là không gian tổng hợp và trưng bày toàn bộ sản phẩm thực hành thực tế qua từng chương học. Điều này giúp chứng minh khả năng ứng dụng các kỹ năng số đã học vào thực tế, nâng cao hiệu suất làm việc và thể hiện tư duy học thuật có trách nhiệm.",
+  // points: mỗi dòng một ý, dạng "Tên: mô tả"
+  projects: [
+    {
+      title: "Thao tác cơ bản với tệp tin và thư mục",
+      goal: "Dùng thành thạo các thao tác cơ bản với tệp và thư mục, biết sắp xếp tài liệu theo từng cấp.",
+      process: "Mình làm lần lượt các bước trong File Explorer: tạo thư mục, tạo tệp, đổi tên, sao chép, di chuyển, xóa rồi khôi phục từ Thùng rác.",
+      result: "Báo cáo các bước thực hành, có ảnh chụp màn hình.",
+      points: "Tên tệp: Viết liền không dấu, nhìn là biết nội dung\nThư mục: Chia theo môn học, rồi theo từng bài\nSao lưu: Giữ thêm một bản trên đám mây",
+      image: "mau",
+      link: "#"
+    },
+    {
+      title: "Tìm kiếm và đánh giá thông tin học thuật",
+      goal: "Biết tìm tài liệu học thuật bằng toán tử nâng cao và đánh giá nguồn theo tiêu chí rõ ràng.",
+      process: "Mình ghép từ khóa bằng toán tử AND, OR trên các trang tìm kiếm học thuật, rồi chọn lại những tài liệu phù hợp nhất.",
+      result: "Báo cáo kèm bảng xếp hạng các nguồn đã tìm.",
+      points: "Tác giả: Chuyên môn và uy tín của người viết\nCơ quan xuất bản: Tạp chí, nhà xuất bản hoặc cơ quan ban hành\nPhương pháp: Cách khảo sát và phân tích có chặt chẽ không\nTrích dẫn: Mức độ được các nghiên cứu khác dùng lại\nCập nhật: Ưu tiên tài liệu mới",
+      image: "mau",
+      link: "#"
+    },
+    {
+      title: "Viết Prompt hiệu quả cho các tác vụ học tập",
+      goal: "Biết cải tiến một prompt đơn giản thành prompt có vai trò, yêu cầu và ràng buộc rõ ràng.",
+      process: "Với mỗi tác vụ, mình thử prompt ngắn trước, sau đó bổ sung vai trò, các bước và ràng buộc rồi so sánh câu trả lời.",
+      result: "Báo cáo so sánh prompt ban đầu và prompt cải tiến.",
+      points: "Prompt ban đầu: Tóm tắt giúp mình bài này\nPrompt cải tiến: Đóng vai trợ giảng, tóm tắt bài trong 5 ý, mỗi ý một câu, kèm một ví dụ",
+      image: "mau",
+      link: "#"
+    },
+    {
+      title: "Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm",
+      goal: "Biết chia việc, theo dõi tiến độ và quản lý tài liệu chung bằng công cụ trực tuyến.",
+      process: "Nhóm chia việc trên bảng chung, cùng viết trên một tài liệu và họp nhanh để cập nhật tiến độ.",
+      result: "Báo cáo phần việc cá nhân và nhật ký tiến độ của nhóm.",
+      points: "Trello: Chia nhiệm vụ, theo dõi tiến độ\nGoogle Docs: Cùng viết và góp ý\nGoogle Drive: Lưu và chia sẻ tệp gốc\nGoogle Meet: Họp nhóm trực tuyến",
+      image: "mau",
+      link: "#"
+    },
+    {
+      title: "Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung",
+      goal: "Phối hợp nhiều công cụ AI để làm một sản phẩm nội dung số theo ý tưởng của mình.",
+      process: "Mình đi qua từng bước, mỗi bước dùng một công cụ và tự kiểm tra trước khi sang bước tiếp theo.",
+      result: "Sản phẩm nội dung số hoàn chỉnh kèm báo cáo quá trình.",
+      points: "Ý tưởng: Dùng AI để gợi ý dàn ý\nHình ảnh: Tạo hình minh họa theo mô tả\nDàn trang: Ghép chữ và hình trên Canva\nKiểm tra: Rà lại chính tả và thông tin",
+      image: "mau",
+      link: "#"
+    },
+    {
+      title: "Sử dụng AI có trách nhiệm trong học tập và nghiên cứu",
+      goal: "Hiểu quy định dùng AI trong trường đại học và tự đặt ra nguyên tắc dùng AI cho mình.",
+      process: "Mình đọc quy định về AI, thử dùng AI cho một nhiệm vụ học tập, rồi đối chiếu kết quả với tài liệu gốc.",
+      result: "Báo cáo và bộ nguyên tắc cá nhân về sử dụng AI.",
+      points: "Minh bạch: Khai báo đã dùng AI nào trong bài\nLàm chủ: Không để AI viết thay cả bài\nKiểm chứng: Truy số liệu, trích dẫn về bản gốc\nBảo mật: Không đưa thông tin cá nhân lên AI",
+      image: "mau",
+      link: "#"
+    }
+  ],
+  experience: "Ban đầu, mình nghĩ công nghệ số và AI là những lĩnh vực khá xa lạ. Tuy nhiên, qua từng buổi học và các bài thực hành, mình dần có cơ hội khám phá nhiều công cụ mới, thử nghiệm những ý tưởng sáng tạo và áp dụng chúng vào thực tế. Đây không chỉ là một học phần cung cấp kiến thức mà còn giúp mình thay đổi cách tiếp cận việc học và nhìn nhận vai trò của công nghệ trong cuộc sống.",
+  learned: [
+    { title: "Kỹ năng số", desc: "Làm quen và sử dụng các công cụ công nghệ phục vụ học tập, sáng tạo." },
+    { title: "Ứng dụng AI", desc: "Biết cách khai thác AI như một công cụ hỗ trợ tìm kiếm ý tưởng và giải quyết vấn đề." },
+    { title: "Tư duy sáng tạo", desc: "Học cách phát triển ý tưởng, thử nghiệm và biến ý tưởng thành sản phẩm thực tế." },
+    { title: "Kỹ năng tự học", desc: "Chủ động tìm tòi, thích nghi với công nghệ mới và không ngại thử những điều chưa biết." }
+  ],
+  proud: "Mình tâm đắc nhất là sản phẩm ở bài 5, vì đó là lần đầu mình đi trọn các bước từ ý tưởng, hình ảnh đến dàn trang. Mình cũng tự rà lại từng phần chữ trước khi nộp.",
+  future: "Trong quá trình học, mình đôi khi gặp khó khăn khi làm quen với những công cụ mới, xử lý lỗi kỹ thuật và biến ý tưởng thành sản phẩm hoàn chỉnh. Tuy nhiên, những thử thách đó cũng giúp mình kiên nhẫn và chủ động hơn. Trong tương lai, mình muốn tiếp tục trau dồi kỹ năng số, khám phá thêm các ứng dụng AI và vận dụng những kiến thức đã học vào việc học tập cũng như công việc.",
+  quoteJa: "千里の道も一歩から",
+  quote: "Đường nghìn dặm cũng bắt đầu từ một bước chân.",
+  quoteFrom: "Tục ngữ Nhật Bản"
+};
+/*CONFIG_END*/
+</script>
+<style>
+:root{
+  --ink:#46343b; --soft:#775a65; --beni:#b23a63; --btn:#b23a63; --btn-h:#93294e;
+  --blush:#fde4ea; --sakura:#f8c3d1; --paper:#fffafa; --card:#fff;
+  --matcha:#a9c077; --matcha-l:#e9f0d6; --matcha-m:#d5e2b4; --matcha-d:#4f6629; --foot:#4f6629;
+  --hill1:#cfdfa9; --hill2:#a9c077; --hill3:#8eaa5a; --day:1; --night:0;
+  --display:"Grandstander","Potta One","M PLUS Rounded 1c",sans-serif; --text:"M PLUS Rounded 1c","Segoe UI",sans-serif;
+  color-scheme:light;
+}
+/* Đêm ngắm hoa (yozakura) */
+[data-theme=dark]{
+  --ink:#f7e6ec; --soft:#cdb0bd; --beni:#ffa6c1; --btn:#bd4069; --btn-h:#d2557e;
+  --blush:#2f2348; --sakura:#77395a; --paper:#221a30; --card:#3a2c4e;
+  --matcha:#8fae5c; --matcha-l:#2e3a2f; --matcha-m:#3e4d37; --matcha-d:#bcd48a; --foot:#1b2619;
+  --hill1:#40573f; --hill2:#2f432f; --hill3:#46603f; --day:0; --night:1;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:28px}
+body{font:500 18px/1.75 var(--text);color:var(--ink);background:var(--paper);overflow-wrap:break-word}
+img,svg{display:block}
+.branch,.end svg{overflow:visible}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--matcha-d);outline-offset:4px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.28;text-wrap:balance}
+h1{font-size:clamp(42px,6.2vw,84px);line-height:1.16}
+h2{font-size:clamp(27px,3vw,38px)}
+h3{font-size:22px}
+p{white-space:pre-line;text-wrap:pretty}
+.wrap{width:min(1140px,100% - 48px);margin-inline:auto}
+
+body{background:linear-gradient(var(--blush) 200px,var(--paper) 0)}
+header{position:relative;z-index:3}
+header .wrap{display:flex;align-items:center;flex-wrap:wrap;gap:10px 30px;padding:20px 0}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto;font:700 21px/1.3 var(--display);text-decoration:none}
+.logo svg{width:32px;height:32px;color:#f294af}
+header nav{display:flex;gap:6px 28px}
+header nav a{font-weight:500;text-decoration:none;padding:6px 0;border-bottom:4px solid transparent;border-radius:2px}
+header nav a:hover{border-color:var(--sakura)}
+header nav a[aria-current]{border-color:var(--matcha)}
+#theme{position:relative;width:74px;height:40px;border:0;border-radius:99px;background:#fff;box-shadow:inset 0 0 0 2px var(--sakura);cursor:pointer}
+#theme::before{content:"";position:absolute;left:6px;top:6px;width:28px;height:28px;border-radius:50%;background:#f294af;transition:transform .7s cubic-bezier(.3,1.3,.5,1)}
+#theme::after{content:"";position:absolute;right:11px;top:12px;width:16px;height:16px;border-radius:50%;box-shadow:inset -5px 3px 0 #b9a3c9}
+[data-theme=dark] #theme{background:#1b1430}
+[data-theme=dark] #theme::before{background:#ffeec2;transform:translateX(34px)}
+[data-theme=dark] #theme::after{right:auto;left:14px;top:18px;width:4px;height:4px;background:#ffeec2;box-shadow:9px -8px 0 -1px #ffeec2,12px 5px 0 -.5px #ffeec2}
+/* Màu mới lan tròn ra từ mặt trời / mặt trăng */
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+#petals{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:2;contain:strict}
+#petals i{position:absolute;top:-30px}
+#petals b{display:block;height:100%;background:center/contain no-repeat}
+
+.page{display:none}
+.page.show{display:block}
+
+/* Giới thiệu */
+.hero{position:relative;isolation:isolate;background:var(--blush);overflow:clip;margin-top:-120px;padding-top:120px}
+.sky{position:absolute;inset:0;opacity:var(--night);transition:opacity 1s .3s}
+.sky i{position:absolute;left:58%;top:9%;width:150px;height:3px;border-radius:9px;background:linear-gradient(90deg,#fff6d8,transparent);rotate:-24deg;opacity:0}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;min-height:590px;padding:20px 0 170px}
+.hero .ja{font-size:22px;font-weight:500;color:var(--beni);margin-top:14px}
+.hero .url{display:none;font-weight:700;color:var(--beni)}
+.hero .say{font-size:20px;margin:22px 0 32px;max-width:27em}
+.btn{display:inline-block;background:var(--btn);color:#fff;font-weight:700;text-decoration:none;padding:14px 28px;border-radius:99px}
+.btn:hover{background:var(--btn-h)}
+.stage{position:relative;width:min(430px,100%);aspect-ratio:1;margin:auto}
+.orb{position:absolute;inset:0;border-radius:50%}
+@media screen and (prefers-reduced-motion:no-preference){.orb{transition:transform 1.1s cubic-bezier(.45,.05,.25,1)}}
+.sun{background:#f294af}
+.moon{background:radial-gradient(circle at 30% 34%,#f3dfae 0 8%,transparent 8.4%),radial-gradient(circle at 66% 22%,#f3dfae 0 5%,transparent 5.4%),radial-gradient(circle at 80% 52%,#f3dfae 0 9%,transparent 9.4%),radial-gradient(circle at 17% 60%,#f3dfae 0 4.5%,transparent 4.9%),#ffeec2;box-shadow:0 0 90px 10px rgba(255,238,194,.28);transform:translateY(150%)}
+[data-theme=dark] .sun{transform:translateY(150%)}
+[data-theme=dark] .moon{transform:none}
+.stage.photo .orb{inset:-7%}
+.stage img{position:relative;z-index:2;width:100%;height:100%;object-fit:cover;border-radius:50%;border:10px solid #fff}
+.cat{position:absolute;z-index:3;overflow:visible;width:72%;left:14%;bottom:-32%}
+.stage.photo .cat{width:40%;left:auto;right:-8%;bottom:-24%}
+.branch{position:absolute;z-index:4;width:112%;right:-34%;top:-7%;pointer-events:none}
+.stage.photo .branch{right:-56%;top:-12%}
+.hills{position:absolute;z-index:1;left:0;bottom:-1px;width:100%;height:190px}
+
+.about{padding:92px 0 96px}
+.pair{display:grid;grid-template-columns:.62fr 1.38fr;gap:18px 72px}
+.pair+.pair{margin-top:72px}
+.pair p+p{margin-top:18px}
+.lead{font-size:23px;line-height:1.6}
+.card{display:grid;grid-template-columns:auto 1fr;background:var(--matcha-l);border-radius:26px;overflow:hidden}
+.card>span{writing-mode:vertical-rl;font:400 24px/1 var(--display);letter-spacing:.2em;text-align:center;color:var(--matcha-d);background:var(--matcha-m);padding:26px 20px}
+dl.info{display:grid;grid-template-columns:1fr 1fr;gap:20px 36px;padding:34px 38px}
+dt{color:var(--soft);font-size:16px;line-height:1.5}
+dd{line-height:1.5}
+.info dd{font-weight:700}
+.goals{display:grid;grid-template-columns:1fr 1fr;gap:64px;padding:88px 0;}
+.goals h2{margin-bottom:14px}
+.band{background:var(--blush)}
+.why{padding:92px 0}
+
+/* Dự án */
+.top{background:var(--blush)}
+.top .wrap{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;padding:52px 0 72px}
+.top p{font-size:20px;margin-top:18px;max-width:32em}
+.tate{writing-mode:vertical-rl;flex:none;font:400 30px/1.2 var(--display);letter-spacing:.16em;color:var(--beni)}
+.shelf{display:grid;grid-template-columns:76px minmax(0,1fr);gap:64px;padding:76px 0 40px}
+/* xiên dango làm mục lục: mỗi viên một bài */
+.dango{position:sticky;top:28px;align-self:start;display:grid;gap:22px;justify-items:center}
+.stick{position:relative;display:grid;gap:3px;padding:10px 0 46px}
+.stick::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:7px;margin-left:-3.5px;border-radius:9px;background:#d9b48a}
+.stick a{position:relative;display:grid;place-items:center;width:60px;height:54px;border-radius:50%;font-weight:700;font-size:20px;text-decoration:none;color:#46343b;background:#f6abc0;transition:transform .2s}
+.stick a:nth-child(2){background:#fff;box-shadow:inset 0 0 0 2px #f0d9de}
+.stick a:nth-child(3){background:#b5cb85}
+.stick a:hover{transform:scale(1.07)}
+.stick a[aria-current]{transform:scale(1.2);z-index:1;outline:4px solid #b23a63;outline-offset:-4px}
+.job{padding-bottom:104px}
+.job h2 small{display:block;font:500 18px/1.6 var(--text);color:var(--beni)}
+.job .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px 52px;margin-top:24px;align-items:start}
+.job .one{grid-template-columns:1fr}
+.job dt{font-weight:700;color:var(--matcha-d);margin-top:16px}
+.job dt:first-child{margin-top:0}
+figure a{display:block;border-radius:16px;overflow:hidden;background:#fff;border:8px solid var(--blush)}
+figure a:hover{border-color:var(--sakura)}
+figure img{width:100%;height:auto}
+[data-theme=dark] figure img{filter:brightness(.9)}
+.end figcaption{font-size:16px;line-height:1.5;color:var(--soft);margin-top:10px}
+.extra{margin-top:36px;background:var(--matcha-l);border-radius:22px;padding:30px 34px}
+.points{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:20px 32px;line-height:1.5}
+.points b{display:block}
+.points.four{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.job .btn{margin-top:28px}
+
+/* Tổng kết: bốn tấm ema treo trên dây */
+.story{padding:88px 0}
+.learn{padding:80px 0 92px;background:var(--matcha-l);overflow:clip}
+.learn h2{text-align:center}
+.ema{list-style:none;position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:44px}
+.ema::before{content:"";position:absolute;left:-50vw;right:-50vw;top:0;height:6px;background:var(--beni)}
+.ema li{position:relative;padding-top:44px;transform-origin:50% 0}
+.ema li::before{content:"";position:absolute;left:50%;top:3px;width:22px;height:66px;margin-left:-11px;border:4px solid var(--beni);border-radius:0 0 12px 12px;border-top:0}
+.ema div{height:100%;padding:74px 24px 32px;background:var(--card);clip-path:polygon(50% 0,100% 46px,100% 100%,0 100%,0 46px);text-align:center;line-height:1.6}
+.ema li:nth-child(odd) div{background:var(--sakura)}
+.ema h3{margin-bottom:8px}
+.end{background:var(--blush)}
+.end .wrap{display:grid;grid-template-columns:1fr 270px;gap:56px;align-items:end;padding:76px 0 0}
+.end figure{padding-bottom:76px}
+.end blockquote{font:400 clamp(34px,5vw,62px)/1.3 var(--display);color:var(--beni)}
+.end .vi{font-size:22px;font-weight:500;margin-top:14px}
+
+footer{position:relative;background:var(--foot);color:#fff}
+footer .waves{position:absolute;inset:0;width:100%;height:100%;opacity:.16}
+footer .wrap{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 60px;padding:44px 0}
+footer b{display:block;font:700 22px/1.5 var(--display)}
+footer a{display:block}
+footer a:empty{display:none}
+
+@media(prefers-reduced-motion:no-preference){
+  .ema li:hover{animation:sway 1.1s ease-in-out}
+  @keyframes sway{25%{rotate:2.4deg}60%{rotate:-1.6deg}85%{rotate:.7deg}}
+  html{scroll-behavior:smooth}
+  .stage .cat{animation:peek .9s cubic-bezier(.2,.9,.3,1.15) .15s both}
+  @keyframes peek{from{transform:translateY(62%)}}
+}
+
+@media(max-width:940px){
+  .hero .wrap{grid-template-columns:1fr;padding:12px 0 118px;gap:64px}
+  .stage{width:min(330px,76%)}
+  .hills{height:140px}
+  .pair{grid-template-columns:1fr}
+  .shelf{grid-template-columns:minmax(0,1fr);gap:36px;padding-top:0}
+  .dango{top:0;z-index:4;display:flex;justify-content:center;gap:14px;background:var(--paper);margin-inline:-24px;padding:14px 12px}
+  .stick{display:flex;gap:2px;padding:0 22px 0 6px}
+  .stick::before{left:0;right:0;top:50%;bottom:auto;width:auto;height:5px;margin:-2.5px 0 0}
+  .stick a{width:clamp(38px,11.6vw,48px);height:44px;font-size:18px}
+  .stick a[aria-current]{transform:scale(1.12)}
+  html{scroll-padding-top:92px}
+  .job .cols{grid-template-columns:1fr}
+  .job{padding-bottom:80px}
+  .ema{grid-template-columns:1fr 1fr}
+  .ema li:nth-child(n+3)::before{display:none}
+  .ema li:nth-child(n+3){padding-top:0}
+  .ema li:nth-child(4n+3) div{background:var(--card)}
+  .ema li:nth-child(4n) div{background:var(--sakura)}
+}
+@media(max-width:640px){
+  body{font-size:17px}
+  header .wrap{padding:14px 0 10px;gap:8px 10px}
+  .logo{font-size:18px;gap:7px}.logo svg{width:27px;height:27px}
+  header nav{order:1;width:100%;justify-content:space-between}
+  h1{font-size:min(44px,11.6vw)}
+  .hero .ja{font-size:19px}.hero .say{font-size:18px}
+  .about,.story,.why{padding:64px 0}
+  .lead{font-size:20px}
+  dl.info{grid-template-columns:1fr;gap:14px;padding:26px 24px}
+  .card>span{font-size:20px;padding:22px 13px}
+  .goals{grid-template-columns:1fr;gap:44px;padding:64px 0}
+  .top .wrap{padding:32px 0 48px;gap:20px}
+  .top p{font-size:18px}
+  .tate{font-size:24px}
+  .extra{padding:24px}
+  .ema{gap:14px}
+  .ema div{padding:64px 14px 24px;font-size:16px}
+  .ema h3{font-size:19px}
+  .end .wrap{grid-template-columns:1fr;gap:0}
+  .end figure{padding-bottom:36px}
+  .end svg{width:200px;margin:auto}
+}
+/* In ra PDF: đủ cả ba trang */
+@media print{
+  @page{size:A4;margin:0}
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  main,footer{zoom:.8} /* chữ khoảng 11pt; số mm bên dưới là trước khi thu nhỏ */
+  .page{display:block;break-before:page}
+  .page:first-child{break-before:auto}
+  #petals,header,.dango,.hero .btn,.top p{display:none}
+  .hero .url{display:block}
+  .wrap{width:auto;max-width:none;margin:0 19mm}
+  /* bìa chiếm trọn trang đầu */
+  .hero{height:371mm;margin:0;padding:0}
+  .hero .wrap{height:100%;box-sizing:border-box;min-height:0;align-content:space-between;padding:34mm 0 236px}
+  .stage{width:142mm}
+  .hills{height:64mm}
+  .about{break-before:page;padding:20mm 0 14mm}
+  .pair{display:block}
+  .pair+.pair{margin-top:13mm}
+  .pair h2{margin-bottom:10px}
+  .goals{padding:14mm 0;gap:12mm;grid-template-columns:1fr 1fr}
+  .why{padding:14mm 0 0}
+  h2{break-after:avoid}
+  .top .wrap{padding:10mm 0}
+  /* mỗi bài một trang */
+  .shelf{display:block;padding:0}
+  .job{break-before:page;break-inside:avoid;padding:14mm 0 0}
+  .job:first-child{break-before:auto;padding-top:9mm}
+  .job .cols{grid-template-columns:1fr;gap:18px;margin-top:14px}
+  .job dt{margin-top:10px}
+  figure img{max-height:140mm;object-fit:contain}
+  .extra{margin-top:24px;padding:24px 30px}
+  .points{gap:12px 26px}
+  .job .btn{margin-top:18px}
+  .story{padding:11mm 0}
+  .learn{padding:11mm 0 13mm}
+  .learn+.story{break-before:page;padding-top:16mm}
+  .ema{margin-top:26px}
+  .end .wrap{min-height:152.6mm;padding-top:0}
+  .end blockquote{font-size:50px;white-space:nowrap}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="flower" viewBox="-26 -26 52 52" overflow="visible">
+    <path id="pt" d="M0 0C-10-6-12-18-5-25L0-20 5-25C12-18 10-6 0 0Z" fill="currentColor"/>
+    <use href="#pt" transform="rotate(72)"/><use href="#pt" transform="rotate(144)"/><use href="#pt" transform="rotate(216)"/><use href="#pt" transform="rotate(288)"/>
+    <path d="M0 0V-10M0 0 9.5-3M0 0 5.9 8M0 0-5.9 8M0 0-9.5-3" stroke="#c94f77" stroke-width="1.3" stroke-linecap="round"/>
+    <circle r="3" fill="#fff0b8"/>
+  </symbol>
+  <radialGradient id="glow"><stop offset="0" stop-color="#ffd58a" stop-opacity=".75"/><stop offset="1" stop-color="#ffb36b" stop-opacity="0"/></radialGradient>
+  <symbol id="lamp" viewBox="-60 -20 120 140" overflow="visible">
+    <circle cy="50" r="58" fill="url(#glow)" style="opacity:var(--night)"/>
+    <path d="M0-14V20M0 80V98" stroke="#7d5a55" stroke-width="3"/>
+    <ellipse cy="50" rx="25" ry="29" fill="#f9c9d4"/><ellipse cy="50" rx="25" ry="29" fill="#ffab70" style="opacity:var(--night)"/>
+    <path d="M-20 34H20M-25 45H25M-25 56H25M-20 67H20" stroke="#b8506b" stroke-width="1.6" opacity=".7"/>
+    <path d="M-13 21H13M-13 79H13" stroke="#7d5a55" stroke-width="6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="cat" viewBox="0 0 240 250" overflow="visible">
+    <g stroke="#5b434b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M184 222C222 224 232 194 216 176 208 168 198 176 204 186 210 200 194 206 178 200Z" fill="#fff"/>
+      <path d="M58 246C40 190 62 140 120 140S200 190 182 246V340H58Z" fill="#fff"/>
+      <path d="M44 92C40 60 42 34 50 20 66 24 82 36 92 46 110 41 130 41 148 46 158 36 174 24 190 20 198 34 200 60 196 92 202 132 168 158 120 158S38 132 44 92Z" fill="#fff"/>
+      <path d="M56 36C64 40 72 46 78 53L57 68C55 56 55 46 56 36ZM184 36C176 40 168 46 162 53L183 68C185 56 185 46 184 36Z" fill="#f8b7c8" stroke="none"/>
+      <path style="opacity:var(--day)" d="M76 100Q87 88 98 100M142 100Q153 88 164 100" fill="none"/>
+      <path style="opacity:var(--night)" d="M76 94Q87 106 98 94M142 94Q153 106 164 94" fill="none"/>
+      <path d="M110 116Q115 122 120 116 125 122 130 116" fill="none"/>
+      <path d="M116 109H124L120 114Z" fill="#ee86a5" stroke-width="3"/>
+      <path d="M30 104 52 108M30 122 52 119M210 104 188 108M210 122 188 119" fill="none" stroke-width="3"/>
+      <ellipse cx="72" cy="117" rx="11" ry="7" fill="#fbc4d2" stroke="none"/><ellipse cx="168" cy="117" rx="11" ry="7" fill="#fbc4d2" stroke="none"/>
+      <path d="M78 186H162C162 214 146 228 120 228S78 214 78 186Z" fill="#d9798f"/>
+      <ellipse cx="120" cy="186" rx="42" ry="10" fill="#a9c65f"/>
+      <path d="M76 196C68 190 60 196 63 206 66 215 78 216 86 210M164 196C172 190 180 196 177 206 174 215 162 216 154 210" fill="#fff"/>
+    </g>
+    <use href="#flower" x="148" y="14" width="50" height="50" color="#ee7c9d"/>
+    <path style="opacity:var(--night)" d="M206 58H218L206 72H218M222 30H238L222 48H238M240-4H260L240 18H260" fill="none" stroke="#d46a8d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+<div id="petals" aria-hidden="true"></div>
+
+<header><div class="wrap">
+  <a class="logo" href="#gioi-thieu"><svg aria-hidden="true"><use href="#flower"/></svg><span data-f="name"></span></a>
+  <nav aria-label="Trang">
+    <a href="#gioi-thieu">Giới thiệu</a>
+    <a href="#du-an">Dự án</a>
+    <a href="#tong-ket">Tổng kết</a>
+  </nav>
+  <button id="theme" type="button" role="switch" aria-checked="false" aria-label="Chế độ tối"></button>
+</div></header>
+
+<main>
+<div class="page" id="p-gioi-thieu">
+  <section class="hero">
+    <div class="sky" aria-hidden="true"><svg width="100%" height="100%" fill="#fff3d6"><circle cx="4%" cy="12%" r="2"/><circle cx="11%" cy="52%" r="1.6"/><circle cx="17%" cy="8%" r="1.4"/><circle cx="24%" cy="70%" r="2"/><circle cx="31%" cy="20%" r="1.7"/><circle cx="38%" cy="44%" r="1.3"/><circle cx="43%" cy="10%" r="2.2"/><circle cx="47%" cy="64%" r="1.5"/><circle cx="53%" cy="30%" r="2"/><circle cx="57%" cy="8%" r="1.4"/><circle cx="60%" cy="56%" r="1.6"/><circle cx="66%" cy="5%" r="1.8"/><circle cx="76%" cy="7%" r="1.3"/><circle cx="87%" cy="48%" r="2"/><circle cx="92%" cy="66%" r="1.5"/><circle cx="95%" cy="38%" r="1.8"/><circle cx="98%" cy="12%" r="1.4"/><circle cx="8%" cy="76%" r="1.3"/><circle cx="35%" cy="82%" r="1.5"/><circle cx="90%" cy="82%" r="1.7"/></svg><i id="shoot"></i></div>
+    <svg class="hills" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 92C220 20 420 30 640 84S1130 120 1440 30V190H0Z" fill="var(--hill1)"/>
+    </svg>
+    <div class="wrap">
+      <div>
+        <h1 data-f="name"></h1>
+        <p class="ja" lang="ja" data-f="nameJa"></p>
+        <p class="say">Sinh viên ngành <span data-f="major"></span>. Đây là nơi mình lưu <span id="count"></span> bài thực hành của học phần <span data-f="course"></span>.</p>
+        <a class="url"></a>
+      <a class="btn" href="#du-an">Xem các bài thực hành</a>
+      </div>
+      <div class="stage" id="stage">
+        <div class="orb sun" id="orb"></div><div class="orb moon"></div>
+        <svg class="cat" viewBox="0 0 240 250" role="img" aria-label="Mèo trắng cài hoa anh đào, ôm bát matcha"><use href="#cat"/></svg>
+        <svg class="branch" viewBox="0 0 480 230" aria-hidden="true">
+          <path d="M480 40C400 34 340 58 270 62S150 84 70 134M330 54C300 84 262 108 236 150M190 74C168 60 150 40 120 34M410 40C392 70 384 92 380 124" fill="none" stroke="#7d5a55" stroke-width="7" stroke-linecap="round"/>
+          <path d="M478 40C620 50 760 20 1500 34M560 45C580 66 588 84 588 104M720 34C740 58 770 70 800 74" fill="none" stroke="#7d5a55" stroke-width="8" stroke-linecap="round"/>
+          <use href="#lamp" x="86" y="100" width="82" height="96"/><use href="#lamp" x="404" y="40" width="92" height="107"/>
+          <g color="#fff"><use href="#flower" x="42" y="104" width="54" height="54"/><use href="#flower" x="296" y="30" width="58" height="58"/><use href="#flower" x="212" y="128" width="50" height="50"/><use href="#flower" x="418" y="14" width="54" height="54"/><use href="#flower" x="564" y="82" width="50" height="50"/><use href="#flower" x="700" y="6" width="56" height="56"/><use href="#flower" x="900" y="4" width="52" height="52"/></g>
+          <g color="#fbd0dc"><use href="#flower" x="98" y="12" width="48" height="48"/><use href="#flower" x="164" y="52" width="60" height="60"/><use href="#flower" x="254" y="84" width="44" height="44"/><use href="#flower" x="356" y="100" width="52" height="52"/><use href="#flower" x="364" y="14" width="46" height="46"/><use href="#flower" x="520" y="20" width="54" height="54"/><use href="#flower" x="780" y="50" width="50" height="50"/></g>
+          <g color="#ee86a5"><use href="#flower" x="122" y="82" width="40" height="40"/><use href="#flower" x="240" y="38" width="42" height="42"/><use href="#flower" x="390" y="62" width="38" height="38"/><use href="#flower" x="72" y="86" width="30" height="30"/></g>
+        </svg>
+      </div>
+    </div>
+    <svg class="hills" style="z-index:5" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 128C260 96 420 172 700 150S1180 84 1440 120V190H0Z" fill="var(--hill2)"/>
+      <path d="M0 146C260 114 420 186 700 166S1180 102 1440 138M0 166C240 138 400 200 700 183S1180 124 1440 158M900 190C1080 160 1260 140 1440 178M0 185C100 172 200 174 290 190" fill="none" stroke="var(--hill3)" stroke-width="5"/>
+    </svg>
+  </section>
+
+  <section class="wrap about">
+    <div class="pair">
+      <h2>Về mình</h2>
+      <div><p class="lead" data-f="intro"></p><p data-f="hobby"></p></div>
+    </div>
+    <div class="pair">
+      <h2>Thông tin sinh viên</h2>
+      <div class="card">
+        <span lang="ja" aria-hidden="true">学生証</span>
+        <dl class="info">
+          <div><dt>Họ và tên</dt><dd data-f="name"></dd></div>
+          <div><dt>Mã sinh viên</dt><dd data-f="mssv"></dd></div>
+          <div><dt>Ngành</dt><dd data-f="major"></dd></div>
+          <div><dt>Khoa</dt><dd data-f="faculty"></dd></div>
+          <div><dt>Lớp</dt><dd data-f="className"></dd></div>
+          <div><dt>Trường</dt><dd data-f="school"></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+  <div class="band"><div class="wrap goals">
+    <section><h2>Mục tiêu học tập</h2><p data-f="goalStudy"></p></section>
+    <section><h2>Định hướng phát triển</h2><p data-f="goalGrow"></p></section>
+  </div></div>
+  <section class="wrap pair why"><h2>Mục tiêu của portfolio</h2><p data-f="portfolioGoal"></p></section>
+</div>
+
+<div class="page" id="p-du-an">
+  <div class="top"><div class="wrap">
+    <div><h1>Các bài thực hành</h1><p>Mỗi viên dango là một bài. Bấm vào để đi tới bài bạn muốn xem, bấm vào ảnh để xem cỡ lớn.</p></div>
+    <span class="tate" lang="ja" aria-hidden="true">課題</span>
+  </div></div>
+  <div class="wrap shelf">
+    <nav class="dango" id="dango" aria-label="Các bài thực hành"></nav>
+    <div id="projects"></div>
+  </div>
+</div>
+
+<div class="page" id="p-tong-ket">
+  <div class="top"><div class="wrap">
+    <h1>Nhìn lại học phần</h1>
+    <span class="tate" lang="ja" aria-hidden="true">振り返り</span>
+  </div></div>
+  <section class="wrap pair story"><h2>Trải nghiệm của mình</h2><p data-f="experience"></p></section>
+  <section class="learn"><div class="wrap">
+    <h2>Những điều mình học được</h2>
+    <ul class="ema" id="learned"></ul>
+  </div></section>
+  <section class="wrap story">
+    <div class="pair"><h2>Điều mình tâm đắc nhất</h2><p data-f="proud"></p></div>
+    <div class="pair"><h2>Thách thức và chặng tiếp theo</h2><p data-f="future"></p></div>
+  </section>
+  <section class="end"><div class="wrap">
+    <figure>
+      <blockquote lang="ja" data-f="quoteJa"></blockquote>
+      <p class="vi" data-f="quote"></p>
+      <figcaption data-f="quoteFrom"></figcaption>
+    </figure>
+    <svg viewBox="0 0 240 232" aria-hidden="true"><use href="#cat" width="240" height="250"/></svg>
+  </div></section>
+</div>
+</main>
+
+<footer>
+  <svg class="waves" aria-hidden="true"><defs><pattern id="sg" width="56" height="28" patternUnits="userSpaceOnUse"><g fill="var(--foot)" stroke="#fff" stroke-width="2.4" id="sgp"></g></pattern></defs><rect width="100%" height="100%" fill="url(#sg)"/></svg>
+  <div class="wrap">
+    <div><b data-f="name"></b>MSV <span data-f="mssv"></span>, lớp <span data-f="className"></span></div>
+    <div><span data-f="school"></span><a id="mail" data-f="email"></a><a id="tel" data-f="phone"></a></div>
+  </div>
+</footer>
+
+<script>
+const C = CONFIG, $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+document.title = `${C.name} – Digital Portfolio`;
+$$('[data-f]').forEach(el => el.textContent = String(C[el.dataset.f] || '').replace(/\n+/g, '\n\n'));
+$('#count').textContent = C.projects.length;
+$('.url').textContent = location.host; $('.url').href = location.origin; // chỉ hiện ở bản in
+if (C.email) $('#mail').href = 'mailto:' + C.email;
+if (C.phone) $('#tel').href = 'tel:' + C.phone.replace(/\s/g, '');
+// Có ảnh thì ảnh nằm trong vòng tròn, mèo thu nhỏ đứng cạnh
+if (C.photo) { $('#stage').classList.add('photo'); $('#stage').insertAdjacentHTML('afterbegin', `<img src="${esc(C.photo)}" alt="Ảnh của ${esc(C.name)}">`); }
+
+// image: "mau" = hình minh họa tạm, chỉ hiện trong thư viện mẫu; thay bằng tên file ảnh, hoặc để trống "" thì ẩn
+if (location.protocol !== 'blob:' && !/\/templates\/mau-/.test(location.pathname)) C.projects.forEach(p => { if (p.image === 'mau') p.image = ''; });
+const pic = (p, i) => p.image !== 'mau' ? p.image : 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480"><rect width="800" height="480" fill="#fde4ea"/><rect x="70" y="60" width="660" height="360" rx="14" fill="#fff" stroke="#f8c3d1" stroke-width="3"/><path d="M70 108H730" stroke="#f8c3d1" stroke-width="3"/><g fill="#b23a63"><circle cx="98" cy="84" r="7"/><circle cx="122" cy="84" r="7"/><circle cx="146" cy="84" r="7"/></g><g fill="#f8c3d1"><rect x="110" y="146" width="190" height="196" rx="10"/><rect x="336" y="150" width="340" height="18" rx="9"/><rect x="336" y="190" width="290" height="18" rx="9"/><rect x="336" y="230" width="320" height="18" rx="9"/><rect x="336" y="270" width="210" height="18" rx="9"/></g><path d="M126 326l52-72 36 44 26-30 44 58z" fill="#b23a63"/><circle cx="252" cy="192" r="16" fill="#b23a63"/><text x="400" y="388" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="24" fill="#b23a63">Ảnh minh chứng bài ${i + 1}</text></svg>`);
+const extra = p => {
+  const pts = String(p.points || '').split('\n').filter(x => x.trim()).map(x => x.match(/^([^:]+):\s*(.*)$/) || [x, x, '']);
+  return pts.length ? `<ul class="extra points${pts.length === 4 ? ' four' : ''}">${pts.map(x => `<li><b>${esc(x[1])}</b>${esc(x[2])}</li>`).join('')}</ul>` : '';
+};
+$('#projects').innerHTML = C.projects.map((p, i) => `<article class="job" id="bai-${i + 1}">
+  <h2 id="t${i}"><small>Bài ${i + 1}</small>${esc(p.title)}</h2>
+  <div class="cols${p.image ? '' : ' one'}">
+    <div><dl><dt>Mục tiêu</dt><dd>${esc(p.goal)}</dd><dt>Cách làm</dt><dd>${esc(p.process)}</dd><dt>Sản phẩm</dt><dd>${esc(p.result)}</dd></dl></div>
+    ${p.image ? `<figure><a href="${esc(pic(p, i))}" target="_blank" rel="noopener"><img src="${esc(pic(p, i))}" alt="Ảnh minh chứng bài ${i + 1}" loading="lazy" decoding="async"></a></figure>` : ''}
+  </div>
+  ${extra(p)}
+  <a class="btn" id="o${i}" aria-labelledby="o${i} t${i}" href="${esc(p.link)}" target="_blank" rel="noopener">Mở bài làm</a>
+</article>`).join('');
+const balls = C.projects.map((p, i) => `<a href="#bai-${i + 1}" aria-label="Bài ${i + 1}: ${esc(p.title)}">${i + 1}</a>`);
+for (let i = 0; i < balls.length; i += 3) $('#dango').insertAdjacentHTML('beforeend', `<div class="stick">${balls.slice(i, i + 3).join('')}</div>`);
+$('#learned').innerHTML = C.learned.map(l => `<li><div><h3>${esc(l.title)}</h3>${esc(l.desc)}</div></li>`).join('');
+
+// Sóng seigaiha ở chân trang
+let sg = '';
+for (let k = 0; k < 7; k++) for (let x = -56; x <= 112; x += 56) for (const r of [27, 18, 9]) sg += `<circle cx="${x + (k % 2) * 28}" cy="${k * 14}" r="${r}"/>`;
+$('#sgp').innerHTML = sg;
+
+const pages = ['gioi-thieu', 'du-an', 'tong-ket'];
+const mark = n => $$('.stick a').forEach((a, i) => i === n ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+// chỉ tính lại khi một bài đi qua vạch 40% màn hình
+const io = new IntersectionObserver(() => mark(Math.max(0, [...$$('.job')].filter(j => j.getBoundingClientRect().top <= innerHeight * .4).length - 1)), { rootMargin: '-40% 0px -60% 0px' });
+$$('.job').forEach(j => io.observe(j)); mark(0);
+function route() {
+  const h = location.hash.slice(1), job = /^bai-\d+$/.test(h) && document.getElementById(h);
+  const was = $('#p-du-an').classList.contains('show');
+  const cur = job ? 'du-an' : pages.includes(h) ? h : pages[0];
+  pages.forEach(p => $('#p-' + p).classList.toggle('show', p === cur));
+  $$('header nav a').forEach(a => a.hash === '#' + cur ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  if (!job) scrollTo({ top: 0, behavior: 'instant' });
+  else if (!was) job.scrollIntoView({ behavior: 'instant' }); // đang ở trang Dự án thì trình duyệt tự cuộn mượt
+}
+addEventListener('hashchange', route); route();
+// Trang đầu hiện xong mới tải ngầm ảnh bài làm: mở trang Dự án là có ngay, in ra cũng đủ ảnh
+addEventListener('load', () => setTimeout(() => $$('#projects img').forEach(i => { i.fetchPriority = 'low'; i.loading = 'eager'; }), 1500));
+
+// Hoa anh đào rơi: lớp ngoài rơi đều, lớp trong đung đưa và lật cánh.
+// Chỉ đổi transform với giá trị cố định để GPU tự chạy; dùng var() trong keyframes sẽ bị vẽ lại mỗi khung.
+const box = $('#petals'), rnd = (a, b) => a + Math.random() * (b - a), falls = [];
+const IMG = ['#f29bb5', '#f7b4c6', '#ec86a6'].map(c => `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-11 -12 22 23"><path d="M0 10C-9 5-10-5-4-11L0-7 4-11C10-5 9 5 0 10Z" fill="${c}"/></svg>`)}")`);
+const WIDE = matchMedia('(min-width:941px)').matches, CALM = matchMedia('(prefers-reduced-motion:reduce)').matches;
+for (let i = 0; i < (CALM ? 0 : WIDE ? 24 : 12); i++) {
+  const p = document.createElement('i'), q = p.appendChild(document.createElement('b'));
+  const near = Math.random(), size = 11 + near * 11, turn = rnd(0, 360), t = 19000 - near * 8000; // cánh gần: to, rơi nhanh, đậm hơn
+  const x = WIDE && i % 5 < 3 ? (i % 2 ? rnd(0, 11) : rnd(88, 99)) : rnd(0, 98);                  // máy tính: phần lớn rơi ở hai lề để không che chữ
+  p.style.cssText = `left:${x}%;width:${size}px;height:${size}px`;
+  q.style.backgroundImage = IMG[i % 3]; q.style.opacity = .6 + near * .3; // đặt ở lớp trong: đặt ngoài thì GPU tốn thêm một bề mặt cho mỗi cánh
+  box.append(p);
+  falls.push(
+    p.animate({ transform: ['translate(0,0)', `translate(${rnd(-90, 20)}px,calc(100vh + 60px))`] }, { duration: t, delay: -rnd(0, t), iterations: Infinity }),
+    q.animate({ transform: [`translateX(-24px) rotate(${turn}deg) scaleY(1)`, `translateX(24px) rotate(${turn + 150}deg) scaleY(.42)`] }, { duration: rnd(2200, 3800), delay: -rnd(0, 3000), iterations: Infinity, direction: 'alternate', easing: 'ease-in-out' })
+  );
+}
+
+// Sáng / tối: mặt trời lặn, trăng lên, màu mới lan tròn từ đó ra cả trang kèm một cơn gió hoa
+const root = document.documentElement, sw = $('#theme'), isDark = () => root.dataset.theme === 'dark';
+sw.setAttribute('aria-checked', isDark());
+let before; // bản in luôn dùng màu sáng
+addEventListener('beforeprint', () => { before = root.dataset.theme; root.dataset.theme = 'light'; });
+addEventListener('afterprint', () => root.dataset.theme = before);
+sw.onclick = () => {
+  const dark = !isDark(), apply = () => { root.dataset.theme = dark ? 'dark' : 'light'; sw.setAttribute('aria-checked', dark); };
+  localStorage.setItem('theme', dark ? 'dark' : 'light');
+  if (CALM || !document.startViewTransition) return apply();
+  const st = $('#stage').getBoundingClientRect(), hero = st.width && st.bottom > 60;
+  const o = hero ? st : sw.getBoundingClientRect(), x = o.left + o.width / 2, y = o.top + o.height / 2;
+  const far = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+  document.startViewTransition(apply).ready.then(() => {
+    root.animate({ clipPath: [`circle(0 at ${x}px ${y}px)`, `circle(${far}px at ${x}px ${y}px)`] }, { duration: hero ? 1000 : 700, easing: 'cubic-bezier(.45,0,.25,1)', pseudoElement: '::view-transition-new(root)' });
+    falls.forEach(a => a.updatePlaybackRate(4)); setTimeout(() => falls.forEach(a => a.updatePlaybackRate(1)), 1100);
+    if (dark && hero) $('#shoot').animate({ opacity: [0, 1, 0], transform: ['translateX(260px)', 'translateX(-240px)'] }, { duration: 900, delay: 1150, easing: 'ease-in' });
+  }).catch(() => {}); // bấm liên tục thì lần chuyển trước bị bỏ qua
+};
+</script>
+</body>
+</html>

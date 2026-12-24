@@ -110,5 +110,29 @@
     "assets": [
       "avatar.svg"
     ]
+  },
+  {
+    "id": "mau-15",
+    "name": "Mẫu 15 · Cẩm tú cầu",
+    "desc": "Phong cách hoa cẩm tú cầu xanh lam, tím lavender và hồng phấn: bó hoa nở quanh ảnh, sáu bài là sáu bông trên một cành, có nút chuyển Việt/Anh.",
+    "assets": [
+      "avatar.svg"
+    ]
+  },
+  {
+    "id": "mau-16",
+    "name": "Mẫu 16 · Hoa anh đào",
+    "desc": "Phong cách Nhật Bản với hoa anh đào rơi, mèo trắng ôm bát matcha, xiên dango làm mục lục bài, nút sáng/tối đổi mặt trời thành trăng và bản in PDF khổ A4.",
+    "assets": [
+      "avatar.svg"
+    ]
+  },
+  {
+    "id": "mau-17",
+    "name": "Mẫu 17 · Sổ tay kem nâu, trang riêng từng bài",
+    "desc": "Bản nâng cấp của mẫu 01: bấm vào giấy note là mở trang riêng của bài với mục tiêu, ảnh minh chứng, quá trình có dấu tick, tự đánh giá và bản in PDF khổ A4.",
+    "assets": [
+      "avatar.svg"
+    ]
   }
 ]

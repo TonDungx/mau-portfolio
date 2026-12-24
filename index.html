@@ -136,7 +136,10 @@ const LABEL = { name:'Họ và tên', mssv:'Mã sinh viên', major:'Ngành học
   email:'Email', phone:'Số điện thoại', photo:'Ảnh đại diện', intro:'Giới thiệu (họ tên, ngành học)', hobby:'Sở thích',
   goalStudy:'Mục tiêu học tập', goalGrow:'Định hướng phát triển', portfolioGoal:'Mục tiêu thiết lập portfolio',
   projects:'Bài tập', title:'Tiêu đề', desc:'Mô tả', link:'Link bài làm', experience:'Trải nghiệm cá nhân',
-  learnedIntro:'Câu dẫn', learned:'Ghi chú', future:'Thách thức & định hướng tương lai', quote:'Câu trích dẫn cuối' };
+  learnedIntro:'Câu dẫn', learned:'Ghi chú', future:'Thách thức & định hướng tương lai', quote:'Câu trích dẫn cuối',
+  faculty:'Khoa (có thể bỏ trống)', nameJa:'Tên viết bằng tiếng Nhật (có thể bỏ trống)', goal:'Mục tiêu của bài', process:'Cách làm', product:'Sản phẩm', result:'Sản phẩm',
+  steps:'Quá trình thực hiện (dòng thường: tên bước, dòng có dấu "-": việc đã làm)', points:'Ý chính (mỗi dòng một ý, dạng "Tên: mô tả")', review:'Tự đánh giá', image:'Ảnh minh chứng',
+  proud:'Điều tâm đắc nhất', quoteJa:'Câu trích dẫn tiếng Nhật', quoteFrom:'Nguồn câu trích dẫn' };
 const GROUP = { name:'Thông tin sinh viên', intro:'Trang Giới thiệu', projects:'Trang Dự án', experience:'Trang Tổng kết' };
 const MARK = /\/\*CONFIG_START\*\/[\s\S]*?\/\*CONFIG_END\*\//;
 const $ = s => document.querySelector(s);
@@ -182,8 +185,9 @@ function field(path, key, val) {
   if (key === 'photo') return `<div class="f"><label for="${id}">${LABEL[key]}</label>
     <div class="file"><input type="file" id="${id}" data-photo accept="image/*"><span class="has" id="photoHas"></span></div>
     <p class="note">Có thể copy ảnh rồi nhấn Ctrl+V. Ảnh chỉ để xem thử trên máy bạn, không được tải lên đâu cả.</p></div>`;
-  if (key === 'link') return `<div class="f"><label for="${id}">${LABEL[key]}</label><input type="text" id="${id}" data-p="${path}" placeholder="Dán link, hoặc chọn file bên dưới">
-    <div class="file"><input type="file" data-lfile="${path}" aria-label="Chọn file bài làm"><span class="has" data-lhas="${path}"></span></div></div>`;
+  const img = key === 'image';
+  if (key === 'link' || img) return `<div class="f"><label for="${id}">${LABEL[key]}</label><input type="text" id="${id}" data-p="${path}" placeholder="${img ? 'Chọn ảnh bên dưới, bỏ trống nếu không có' : 'Dán link, hoặc chọn file bên dưới'}">
+    <div class="file"><input type="file" data-lfile="${path}" ${img ? 'accept="image/*" ' : ''}aria-label="${img ? 'Chọn ảnh minh chứng' : 'Chọn file bài làm'}"><span class="has" data-lhas="${path}"></span></div></div>`;
   const input = val.length > 90 || val.includes('\n') ? `<textarea id="${id}" data-p="${path}"></textarea>` : `<input type="text" id="${id}" data-p="${path}">`;
   return `<div class="f"><label for="${id}">${LABEL[key] || key}</label>${input}</div>`;
 }
@@ -230,7 +234,10 @@ function preview() {
   clearTimeout(pvTimer);
   pvTimer = setTimeout(() => {
     const c = clone(cfg);
-    for (const [k, v] of Object.entries(c)) if (Array.isArray(v)) v.forEach((it, i) => { if (/^file:/.test(it.link || '')) it.link = lfiles[`${k}.${i}.link`] || '#'; });
+    for (const [k, v] of Object.entries(c)) if (Array.isArray(v)) v.forEach((it, i) => {
+      if (/^file:/.test(it.link || '')) it.link = lfiles[`${k}.${i}.link`] || '#';
+      if (/^file:/.test(it.image || '')) it.image = lfiles[`${k}.${i}.image`] || '';
+    });
     c.photo = photoUrl || (/^(data:|https?:|blob:)/.test(c.photo) ? c.photo : new URL(`templates/${tpl.id}/${c.photo}`, location.href).href);
     const json = JSON.stringify(c, null, 2).replace(/</g, '\\u003c');
     const html = tplHtml.replace(MARK, () => `/*CONFIG_START*/\nconst CONFIG = ${json};\n/*CONFIG_END*/`);
@@ -252,7 +259,11 @@ modal.onclick = e => { if (e.target === modal) closeModal(); };
 addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 $('#copyCfg').onclick = async () => {
   const need = ['• Ảnh đại diện' + (photoName ? ': ' + photoName : '')];
-  for (const [k, v] of Object.entries(cfg)) if (Array.isArray(v)) v.forEach((it, i) => { if (/^file:/.test(it.link || '')) need.push(`• Bài ${String(i + 1).padStart(2, '0')}${it.title ? ' (' + it.title + ')' : ''}: ${it.link.slice(5)}`); });
+  for (const [k, v] of Object.entries(cfg)) if (Array.isArray(v)) v.forEach((it, i) => {
+    const n = String(i + 1).padStart(2, '0');
+    if (/^file:/.test(it.link || '')) need.push(`• Bài ${n}${it.title ? ' (' + it.title + ')' : ''}: ${it.link.slice(5)}`);
+    if (/^file:/.test(it.image || '')) need.push(`• Ảnh minh chứng bài ${n}: ${it.image.slice(5)}`);
+  });
   const text = `Mẫu: ${tpl.name}\nGửi kèm qua Zalo:\n${need.join('\n')}\n\nMã thông tin (giữ nguyên, đừng sửa):\n${JSON.stringify({ t: tpl.id, c: cfg })}`;
   try { await navigator.clipboard.writeText(text); }
   catch (e) { const ta = document.createElement('textarea'); ta.value = text; document.body.append(ta); ta.select(); document.execCommand('copy'); ta.remove(); }

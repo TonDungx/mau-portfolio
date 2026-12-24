@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Portfolio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%22-12 -12 24 24%22%3E%3Cg fill=%22%237f97da%22%3E%3Ccircle cx=%22-5%22 cy=%22-5%22 r=%226%22/%3E%3Ccircle cx=%225%22 cy=%22-5%22 r=%226%22/%3E%3Ccircle cx=%22-5%22 cy=%225%22 r=%226%22/%3E%3Ccircle cx=%225%22 cy=%225%22 r=%226%22/%3E%3C/g%3E%3Ccircle r=%222.4%22 fill=%22%23fff%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Yeseva+One&display=swap&subset=vietnamese" rel="stylesheet">
+<script>
+/*CONFIG_START*/
+const CONFIG = {
+  name: "Nguyễn Văn A",
+  mssv: "20000001",
+  major: "Ngôn ngữ Anh",
+  className: "VNU1001 QHF2",
+  school: "Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU)",
+  course: "Nhập môn Công nghệ số & Ứng dụng trí tuệ nhân tạo",
+  email: "nguyenvana@vnu.edu.vn",
+  phone: "0900 000 000",
+  photo: "avatar.svg",
+  intro: "Xin chào mọi người! Mình là Nguyễn Văn A (Mã số sinh viên 20000001). Mình đang là sinh viên năm nhất theo học ngành Ngôn ngữ Anh tại Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU).",
+  hobby: "Mình là một người yêu thích tìm hiểu công nghệ số và khám phá các công cụ AI hỗ trợ trong học tập. Ngoài giờ học, mình thường đọc sách, học ngoại ngữ, chụp ảnh và xem phim nước ngoài. Những sở thích này giúp mình phát triển khả năng tư duy sáng tạo, tự học và thích nghi với môi trường số.",
+  goalStudy: "Thành thạo công cụ học tập và AI, nâng cao năng lực số, phát triển tư duy phản biện và chuẩn bị cho khả năng làm việc tương lai.",
+  goalGrow: "Phát triển ngoại ngữ và chuyên môn, trở thành công dân số thông minh và không ngừng học hỏi, cập nhật xu hướng công nghệ.",
+  portfolioGoal: "Trang web này được xây dựng với vai trò là không gian tổng hợp và trưng bày toàn bộ sản phẩm thực hành thực tế qua từng chương học. Điều này giúp chứng minh khả năng ứng dụng các kỹ năng số đã học vào thực tế, nâng cao hiệu suất làm việc và thể hiện tư duy học thuật có trách nhiệm.",
+  // link: dán link Google Drive / PDF / Canva của từng bài
+  projects: [
+    { title: "Thao tác cơ bản với tệp tin và thư mục", desc: "Học cách quản lý tệp tin, tổ chức sơ đồ thư mục khoa học, bảo mật dữ liệu và sao lưu đồng bộ trên nền tảng đám mây.", link: "#" },
+    { title: "Tìm kiếm và đánh giá thông tin học thuật", desc: "Sử dụng các công cụ tìm kiếm dữ liệu học thuật nâng cao, đánh giá độ tin cậy của tài liệu tham khảo và trích dẫn khoa học chuẩn xác.", link: "#" },
+    { title: "Viết Prompt hiệu quả cho các tác vụ học tập", desc: "Thiết kế cấu trúc câu lệnh thông minh (prompts) để cộng tác hiệu quả với các mô hình ngôn ngữ lớn nhằm tối ưu hóa học tập.", link: "#" },
+    { title: "Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm", desc: "Ứng dụng các văn phòng trực tuyến và bảng tương tác đám mây để quản lý tiến độ, phân công công việc và kết nối nhóm hiệu quả.", link: "#" },
+    { title: "Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung", desc: "Khai thác AI sáng tạo văn bản, lập đề cương, thiết kế ảnh minh họa bám sát các ý tưởng truyền thông nghệ thuật độc đáo.", link: "#" },
+    { title: "Sử dụng AI có trách nhiệm trong học tập và nghiên cứu", desc: "Nhận thức sâu sắc về bản quyền, liêm chính học thuật, phòng tránh thiên kiến và ứng dụng các mô hình AI một cách có đạo đức.", link: "#" }
+  ],
+  experience: "Ban đầu, mình nghĩ công nghệ số và AI là những lĩnh vực khá xa lạ. Tuy nhiên, qua từng buổi học và các bài thực hành, mình dần có cơ hội khám phá nhiều công cụ mới, thử nghiệm những ý tưởng sáng tạo và áp dụng chúng vào thực tế. Đây không chỉ là một học phần cung cấp kiến thức mà còn giúp mình thay đổi cách tiếp cận việc học và nhìn nhận vai trò của công nghệ trong cuộc sống.",
+  learnedIntro: "Sau học phần, mình đã tích lũy thêm nhiều kiến thức và kỹ năng hữu ích:",
+  learned: [
+    { title: "Kỹ năng số", desc: "Làm quen và sử dụng các công cụ công nghệ phục vụ học tập, sáng tạo." },
+    { title: "Ứng dụng AI", desc: "Biết cách khai thác AI như một công cụ hỗ trợ tìm kiếm ý tưởng và giải quyết vấn đề." },
+    { title: "Tư duy sáng tạo", desc: "Học cách phát triển ý tưởng, thử nghiệm và biến ý tưởng thành sản phẩm thực tế." },
+    { title: "Kỹ năng tự học", desc: "Chủ động tìm tòi, thích nghi với công nghệ mới và không ngại thử những điều chưa biết." }
+  ],
+  future: "Trong quá trình học, mình đôi khi gặp khó khăn khi làm quen với những công cụ mới, xử lý lỗi kỹ thuật và biến ý tưởng thành sản phẩm hoàn chỉnh. Tuy nhiên, những thử thách đó cũng giúp mình kiên nhẫn và chủ động hơn. Trong tương lai, mình muốn tiếp tục trau dồi kỹ năng số, khám phá thêm các ứng dụng AI và vận dụng những kiến thức đã học vào việc học tập cũng như công việc.",
+  quote: "Mỗi kết thúc là một khởi đầu mới."
+};
+/*CONFIG_END*/
+// Bản tiếng Anh: "câu tiếng Việt": "câu tiếng Anh". Câu nào trong CONFIG đã sửa mà chưa dịch ở đây thì giữ tiếng Việt
+const EN = {
+  "Ngôn ngữ Anh": "English Language",
+  "Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU)": "University of Languages and International Studies - Vietnam National University, Hanoi (ULIS - VNU)",
+  "Nhập môn Công nghệ số & Ứng dụng trí tuệ nhân tạo": "Introduction to Digital Technology & Applications of Artificial Intelligence",
+  "Xin chào mọi người! Mình là Nguyễn Văn A (Mã số sinh viên 20000001). Mình đang là sinh viên năm nhất theo học ngành Ngôn ngữ Anh tại Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU).": "Hello everyone! I'm Nguyễn Văn A (student ID 20000001). I'm a first-year English Language student at the University of Languages and International Studies - Vietnam National University, Hanoi (ULIS - VNU).",
+  "Mình là một người yêu thích tìm hiểu công nghệ số và khám phá các công cụ AI hỗ trợ trong học tập. Ngoài giờ học, mình thường đọc sách, học ngoại ngữ, chụp ảnh và xem phim nước ngoài. Những sở thích này giúp mình phát triển khả năng tư duy sáng tạo, tự học và thích nghi với môi trường số.": "I enjoy learning about digital technology and trying out AI tools that support my studies. Outside class, I often read, learn languages, take photos and watch foreign films. These hobbies help me think creatively, study on my own and adapt to the digital environment.",
+  "Thành thạo công cụ học tập và AI, nâng cao năng lực số, phát triển tư duy phản biện và chuẩn bị cho khả năng làm việc tương lai.": "Master study tools and AI, build digital skills, develop critical thinking and prepare for future work.",
+  "Phát triển ngoại ngữ và chuyên môn, trở thành công dân số thông minh và không ngừng học hỏi, cập nhật xu hướng công nghệ.": "Improve my languages and professional knowledge, become a smart digital citizen, and keep learning and following technology trends.",
+  "Trang web này được xây dựng với vai trò là không gian tổng hợp và trưng bày toàn bộ sản phẩm thực hành thực tế qua từng chương học. Điều này giúp chứng minh khả năng ứng dụng các kỹ năng số đã học vào thực tế, nâng cao hiệu suất làm việc và thể hiện tư duy học thuật có trách nhiệm.": "This website brings together and presents all of my practical work, chapter by chapter. It shows how I apply the digital skills I have learned, work more efficiently and think responsibly as a student.",
+  "Thao tác cơ bản với tệp tin và thư mục": "Basic operations with files and folders",
+  "Học cách quản lý tệp tin, tổ chức sơ đồ thư mục khoa học, bảo mật dữ liệu và sao lưu đồng bộ trên nền tảng đám mây.": "Learn to manage files, organise folders clearly, protect data and keep it backed up and synced in the cloud.",
+  "Tìm kiếm và đánh giá thông tin học thuật": "Finding and evaluating academic information",
+  "Sử dụng các công cụ tìm kiếm dữ liệu học thuật nâng cao, đánh giá độ tin cậy của tài liệu tham khảo và trích dẫn khoa học chuẩn xác.": "Use advanced academic search tools, assess how reliable sources are and cite them correctly.",
+  "Viết Prompt hiệu quả cho các tác vụ học tập": "Writing effective prompts for study tasks",
+  "Thiết kế cấu trúc câu lệnh thông minh (prompts) để cộng tác hiệu quả với các mô hình ngôn ngữ lớn nhằm tối ưu hóa học tập.": "Design well-structured prompts to work effectively with large language models and study better.",
+  "Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm": "Using online collaboration tools for a group project",
+  "Ứng dụng các văn phòng trực tuyến và bảng tương tác đám mây để quản lý tiến độ, phân công công việc và kết nối nhóm hiệu quả.": "Use online office suites and shared boards to track progress, divide up work and keep the group connected.",
+  "Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung": "Using generative AI to support content creation",
+  "Khai thác AI sáng tạo văn bản, lập đề cương, thiết kế ảnh minh họa bám sát các ý tưởng truyền thông nghệ thuật độc đáo.": "Use AI to draft text, build outlines and design illustrations that follow original creative ideas.",
+  "Sử dụng AI có trách nhiệm trong học tập và nghiên cứu": "Using AI responsibly in study and research",
+  "Nhận thức sâu sắc về bản quyền, liêm chính học thuật, phòng tránh thiên kiến và ứng dụng các mô hình AI một cách có đạo đức.": "Understand copyright and academic integrity, avoid bias and use AI models ethically.",
+  "Ban đầu, mình nghĩ công nghệ số và AI là những lĩnh vực khá xa lạ. Tuy nhiên, qua từng buổi học và các bài thực hành, mình dần có cơ hội khám phá nhiều công cụ mới, thử nghiệm những ý tưởng sáng tạo và áp dụng chúng vào thực tế. Đây không chỉ là một học phần cung cấp kiến thức mà còn giúp mình thay đổi cách tiếp cận việc học và nhìn nhận vai trò của công nghệ trong cuộc sống.": "At first, I thought digital technology and AI were quite unfamiliar fields. Through each class and practical assignment, I gradually discovered many new tools, tried out creative ideas and put them into practice. The course gave me knowledge, and it also changed how I approach learning and how I see the role of technology in life.",
+  "Sau học phần, mình đã tích lũy thêm nhiều kiến thức và kỹ năng hữu ích:": "After the course, I have gained a lot of useful knowledge and skills:",
+  "Kỹ năng số": "Digital skills",
+  "Làm quen và sử dụng các công cụ công nghệ phục vụ học tập, sáng tạo.": "Getting to know and using technology tools for study and creative work.",
+  "Ứng dụng AI": "Applying AI",
+  "Biết cách khai thác AI như một công cụ hỗ trợ tìm kiếm ý tưởng và giải quyết vấn đề.": "Knowing how to use AI as a support tool for finding ideas and solving problems.",
+  "Tư duy sáng tạo": "Creative thinking",
+  "Học cách phát triển ý tưởng, thử nghiệm và biến ý tưởng thành sản phẩm thực tế.": "Learning to develop ideas, experiment and turn them into real products.",
+  "Kỹ năng tự học": "Self-study skills",
+  "Chủ động tìm tòi, thích nghi với công nghệ mới và không ngại thử những điều chưa biết.": "Actively exploring, adapting to new technology and not being afraid to try unfamiliar things.",
+  "Trong quá trình học, mình đôi khi gặp khó khăn khi làm quen với những công cụ mới, xử lý lỗi kỹ thuật và biến ý tưởng thành sản phẩm hoàn chỉnh. Tuy nhiên, những thử thách đó cũng giúp mình kiên nhẫn và chủ động hơn. Trong tương lai, mình muốn tiếp tục trau dồi kỹ năng số, khám phá thêm các ứng dụng AI và vận dụng những kiến thức đã học vào việc học tập cũng như công việc.": "During the course, I sometimes had difficulty getting used to new tools, fixing technical errors and turning ideas into finished products. Those challenges also made me more patient and proactive. In the future, I want to keep improving my digital skills, explore more AI applications and apply what I have learned to my studies and work.",
+  "Mỗi kết thúc là một khởi đầu mới.": "Every ending is a new beginning."
+};
+</script>
+<style>
+:root{
+  --ink:#3d3a5c; --soft:#66638a; --leaf:#3f7460; --leaf-d:#2f5b4a; --stem:#b5d1c0;
+  --blue:#e6edfb; --lilac:#f0eafa; --pink:#fdebf1; --btn:#f8cfdc; --btn-d:#f4bccd;
+  --tint:var(--blue);
+  --display:"Yeseva One",Georgia,serif; --text:"Alegreya Sans","Segoe UI",sans-serif;
+}
+body[data-page=du-an]{--tint:var(--lilac)}
+body[data-page=tong-ket]{--tint:var(--pink)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:400 20px/1.6 var(--text);color:var(--ink);background:#fff;font-variant-numeric:lining-nums}
+img,svg{display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:4px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.18;text-wrap:balance}
+h1{font-size:clamp(44px,6.6vw,92px);line-height:1.1}
+h2{font-size:clamp(30px,3.4vw,44px)}
+h3{font-size:clamp(23px,2.1vw,28px)}
+p{white-space:pre-line;text-wrap:pretty}
+.wrap{width:min(1160px,100% - 48px);margin-inline:auto}
+
+header{background:var(--tint)}
+header .wrap{display:flex;align-items:center;gap:12px 30px;flex-wrap:wrap;padding:22px 0}
+.logo{font-family:var(--display);font-size:22px;text-decoration:none;margin-right:auto}
+#lang{font:500 18px/1 var(--text);color:var(--ink);background:#fff;border:0;border-radius:999px;padding:11px 18px;cursor:pointer}
+#lang:hover{background:var(--btn)}
+nav{display:flex;gap:6px 30px}
+nav a{text-decoration:none;font-weight:500;padding:6px 0;border-bottom:3px solid transparent}
+nav a:hover{border-color:var(--stem)}
+nav a[aria-current]{border-color:var(--leaf)}
+
+.page{display:none}
+.page.show{display:block}
+.top{background:var(--tint);margin-top:-1px;overflow:clip}
+
+/* Giới thiệu */
+.hero{display:grid;grid-template-columns:1.12fr .88fr;gap:40px;align-items:center;padding:36px 0 110px}
+.hero p{font-size:23px;line-height:1.5;margin:26px 0 34px;max-width:26em}
+.btn{display:inline-block;background:var(--btn);color:var(--ink);text-decoration:none;font-weight:700;padding:14px 26px;border-radius:999px;transition:background .2s}
+.btn:hover{background:var(--btn-d)}
+.bouquet{position:relative;width:min(400px,78%);margin:20px auto 0}
+.bouquet img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;background:#fff}
+.bouquet svg{position:absolute;overflow:visible}
+
+.about{padding:96px 0 104px}
+.pair{display:grid;grid-template-columns:.7fr 1.3fr;gap:20px 80px}
+.pair+.pair{margin-top:72px}
+.pair p+p{margin-top:18px}
+.lead{font-size:26px;line-height:1.45}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:24px 40px;padding-top:6px}
+dt{color:var(--soft);font-size:18px;line-height:1.4}
+dd{font-weight:500;line-height:1.4}
+.goals{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:88px}
+.goals div{padding:56px 60px 60px}
+.goals div:first-child{background:#e9e1f9;border-radius:110px 110px 20px 110px}
+.goals div:last-child{background:#fde3eb;border-radius:110px 110px 110px 20px}
+.goals h2{font-size:clamp(26px,2.6vw,34px);margin-bottom:14px}
+.why{background:var(--tint);overflow:hidden}
+.why .wrap{display:grid;grid-template-columns:300px 1fr;gap:72px;align-items:center;padding:84px 0}
+.why svg{width:300px;overflow:visible}
+.why h2{margin-bottom:20px}
+.why p{font-size:22px;max-width:36em}
+
+/* Dự án: sáu bông trên một cành */
+.head{padding:56px 0 76px}
+.head p{font-size:23px;line-height:1.5;margin-top:20px;max-width:34em}
+.branch{list-style:none;padding:80px 0 70px}
+.branch li{position:relative;display:grid;grid-template-columns:190px 1fr;gap:56px;padding-bottom:72px}
+.branch li::before{content:"";position:absolute;left:92px;top:90px;bottom:-90px;width:6px;border-radius:3px;background:var(--stem)}
+.branch li:last-child{padding-bottom:0}
+.branch li:last-child::before{display:none}
+.branch svg{position:relative;width:190px;overflow:visible}
+.branch .body{padding-top:22px;max-width:41em}
+.branch .no{color:var(--soft);font-weight:500}
+.branch h2{font-size:clamp(26px,2.8vw,36px);margin:2px 0 12px}
+.open{display:inline-block;margin-top:16px;color:var(--leaf);font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px;padding:4px 0}
+.open:hover{color:var(--leaf-d);text-decoration-thickness:4px}
+
+/* Tổng kết: bốn điều học được là bốn cánh hoa */
+.story{padding:90px 0}
+.learn{padding:0 0 100px;text-align:center}
+.learn>p{margin:14px auto 48px;max-width:36em}
+.floret{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(820px,100%);margin:auto}
+.petal{min-height:310px;display:flex;flex-direction:column;justify-content:center;padding:48px 64px}
+.petal h3{margin-bottom:8px}
+.petal:nth-child(1){background:#dde6fb;border-radius:52% 48% 14% 48%}
+.petal:nth-child(2){background:#e9e1f9;border-radius:48% 52% 48% 14%}
+.petal:nth-child(3){background:#f7e2f2;border-radius:48% 14% 48% 52%}
+.petal:nth-child(4){background:#fde3eb;border-radius:14% 48% 52% 48%}
+.floret::after{content:"";position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-35px;border-radius:50%;background:#fff6cf;border:8px solid #fff}
+.end{background:var(--tint);overflow:hidden}
+.end .wrap{display:grid;grid-template-columns:1fr 330px;gap:64px;align-items:center;padding:80px 0}
+.end blockquote{font:400 clamp(34px,4.8vw,64px)/1.2 var(--display);text-wrap:balance}
+.end svg{width:330px;overflow:visible}
+
+footer{background:#e3efe8}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px 64px;padding:44px 0}
+footer b{font:400 24px/1.3 var(--display);display:block}
+footer .c a{display:block;padding:3px 0;text-underline-offset:4px}
+
+/* hoa hero nở một lần khi mở trang */
+@media(prefers-reduced-motion:no-preference){
+  .bouquet .f{animation:open .7s cubic-bezier(.2,.9,.3,1.2) both;animation-delay:calc(var(--i)*9ms)}
+  @keyframes open{from{scale:0}}
+}
+
+@media(max-width:860px){
+  body{font-size:19px}
+  .hero,.pair,.goals,.why .wrap,.end .wrap{grid-template-columns:1fr}
+  .hero{padding:20px 0 90px;gap:28px}
+  .hero p{font-size:21px;margin:18px 0 26px}
+  .about{padding:64px 0 76px}.pair+.pair{margin-top:56px}.lead{font-size:23px}
+  .goals{margin-top:60px}.goals div{padding:44px 40px 48px}
+  .goals div:first-child{border-radius:72px 72px 72px 18px}.goals div:last-child{border-radius:18px 72px 72px 72px}
+  .why .wrap,.end .wrap{gap:36px;padding:60px 0}
+  .why .wrap{grid-template-columns:210px 1fr}.end .wrap{grid-template-columns:1fr 210px}
+  .why svg,.end svg{width:210px}
+  .head{padding:36px 0 52px}
+  .branch{padding:52px 0 60px}
+  .branch li{grid-template-columns:76px minmax(0,1fr);gap:18px;padding-bottom:52px}
+  .branch li::before{left:36px;top:40px;bottom:-40px;width:4px}
+  .branch svg{width:76px}
+  .branch .body{padding-top:4px}
+  .story{padding:64px 0}
+  .learn{padding-bottom:72px}
+}
+@media(max-width:640px){
+  header .wrap{padding:16px 0 12px}
+  nav{order:1;width:100%;justify-content:space-between}
+  .why .wrap,.end .wrap{grid-template-columns:1fr}
+  .floret{grid-template-columns:1fr;gap:8px}
+  h1{font-size:min(44px,11.4vw)}
+  .branch h2{font-size:min(26px,6.8vw)}
+  .end blockquote{font-size:7.6vw}
+  .floret::after{display:none}
+  .petal{min-height:0;padding:40px 44px}
+  dl{grid-template-columns:1fr;gap:16px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="floret" viewBox="-24 -24 48 48" overflow="visible">
+    <g id="half">
+      <path d="M0 0C-7-3-13-9-11-15-9-20-3-21 0-19 4-22 10-19 11-14 12-8 6-3 0 0Z" fill="currentColor" stroke="rgba(70,62,120,.24)" stroke-width=".7"/>
+      <path d="M0-2V-15M0-6-5-13M0-6 5-13" fill="none" stroke="rgba(255,255,255,.75)" stroke-width=".8" stroke-linecap="round"/>
+    </g>
+    <use href="#half" transform="rotate(91) scale(.95)"/><use href="#half" transform="rotate(178)"/><use href="#half" transform="rotate(271) scale(.93)"/>
+    <circle r="2.6" fill="#fff6cf" stroke="rgba(44,42,74,.25)" stroke-width=".6"/>
+  </symbol>
+  <symbol id="leaf" viewBox="0 0 120 60" overflow="visible">
+    <path d="M0 30C10 20 14 12 24 10L27 5 36 6 42 1 51 4 60 0 68 5 78 5 84 11 93 13 98 19 107 22 120 31 108 38 100 43 94 48 84 49 77 54 67 53 58 57 49 53 39 54 32 49 22 47C13 44 8 37 0 30Z" fill="currentColor"/>
+    <path d="M0 30Q60 26 118 31M22 28 38 12M42 28 58 9M62 28 78 13M82 29 96 19M24 30 40 47M44 29 60 49M64 29 80 45M84 30 97 40" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.4" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<header><div class="wrap">
+  <a class="logo" href="#gioi-thieu" data-f="name"></a>
+  <nav aria-label="Trang">
+    <a href="#gioi-thieu" data-en="About">Giới thiệu</a>
+    <a href="#du-an" data-en="Projects">Dự án</a>
+    <a href="#tong-ket" data-en="Reflection">Tổng kết</a>
+  </nav>
+  <button id="lang" type="button"></button>
+</div></header>
+
+<main>
+<div class="page" id="p-gioi-thieu">
+  <div class="top"><div class="wrap hero">
+    <div>
+      <h1 data-f="name"></h1>
+      <p data-en="{major} student. This is where I keep the work I did for the course {course}.">Sinh viên ngành {major}. Đây là nơi mình lưu các bài đã làm trong học phần {course}.</p>
+      <a class="btn" href="#du-an" data-en="See the assignments">Xem các bài thực hành</a>
+    </div>
+    <div class="bouquet">
+      <svg data-leaf="35" style="width:52%;left:-34%;bottom:-3%"></svg>
+      <svg data-leaf="-28" style="width:46%;right:-30%;bottom:6%"></svg>
+      <img data-src="photo" alt="" id="photo">
+      <svg data-bloom="0" data-n="70" style="width:62%;left:-30%;bottom:-15%"></svg>
+      <svg data-bloom="2" data-n="48" style="width:42%;left:24%;bottom:-17%"></svg>
+      <svg data-bloom="4" data-n="36" style="width:33%;right:-17%;bottom:-9%"></svg>
+    </div>
+  </div></div>
+
+  <section class="wrap about">
+    <div class="pair">
+      <h2 data-en="About me">Về mình</h2>
+      <div><p class="lead" data-f="intro"></p><p data-f="hobby"></p></div>
+    </div>
+    <div class="pair">
+      <h2 data-en="Student details">Thông tin sinh viên</h2>
+      <dl>
+        <div><dt data-en="Full name">Họ và tên</dt><dd data-f="name"></dd></div>
+        <div><dt data-en="Student ID">Mã sinh viên</dt><dd data-f="mssv"></dd></div>
+        <div><dt data-en="Major">Ngành học</dt><dd data-f="major"></dd></div>
+        <div><dt data-en="Class">Lớp</dt><dd data-f="className"></dd></div>
+        <div><dt data-en="University">Trường</dt><dd data-f="school"></dd></div>
+        <div><dt data-en="Course">Học phần</dt><dd data-f="course"></dd></div>
+      </dl>
+    </div>
+    <div class="goals">
+      <div><h2 data-en="Study goals">Mục tiêu học tập</h2><p data-f="goalStudy"></p></div>
+      <div><h2 data-en="Where I'm heading">Định hướng phát triển</h2><p data-f="goalGrow"></p></div>
+    </div>
+  </section>
+
+  <section class="why"><div class="wrap">
+    <svg data-bloom="1" data-n="70"></svg>
+    <div><h2 data-en="Why this portfolio">Mục tiêu của portfolio</h2><p data-f="portfolioGoal"></p></div>
+  </div></section>
+</div>
+
+<div class="page" id="p-du-an">
+  <div class="top"><div class="wrap head">
+    <h1 data-en="Practical assignments">Các bài thực hành</h1>
+    <p data-en="{count} assignments from the course {course}, in the order I did them.">{count} bài trong học phần {course}, xếp theo thứ tự đã học.</p>
+  </div></div>
+  <ol class="wrap branch" id="projects"></ol>
+</div>
+
+<div class="page" id="p-tong-ket">
+  <div class="top"><div class="wrap head"><h1 data-en="Looking back on the course">Nhìn lại học phần</h1></div></div>
+  <section class="wrap pair story"><h2 data-en="My experience">Trải nghiệm của mình</h2><p data-f="experience"></p></section>
+  <section class="wrap learn">
+    <h2 data-en="What I learned">Những điều mình học được</h2>
+    <p data-f="learnedIntro"></p>
+    <div class="floret" id="learned"></div>
+  </section>
+  <section class="wrap pair story" style="padding-top:0;margin-top:0"><h2 data-en="Challenges and what comes next">Thách thức và định hướng tương lai</h2><p data-f="future"></p></section>
+  <section class="end"><div class="wrap">
+    <blockquote data-f="quote"></blockquote>
+    <svg data-bloom="5" data-n="70"></svg>
+  </div></section>
+</div>
+</main>
+
+<footer><div class="wrap">
+  <div><b data-f="name"></b><span data-f="school"></span></div>
+  <div class="c"><a id="mail" data-f="email"></a><a id="tel" data-f="phone"></a></div>
+</div></footer>
+
+<script>
+const C = CONFIG, $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+document.title = `${C.name} – Digital Portfolio`;
+$('#photo').src = C.photo;
+$('#mail').href = 'mailto:' + C.email; $('#tel').href = 'tel:' + C.phone.replace(/\s/g, '');
+
+const kind = l => /\.(png|jpe?g|webp|gif)$/i.test(l) ? ['ảnh', 'image'] : /\.docx?$/i.test(l) ? ['Word', 'Word'] : /\.pdf$/i.test(l) ? ['PDF', 'PDF'] : /\.pptx?$/i.test(l) ? ['PowerPoint', 'PowerPoint'] : null;
+$('#projects').innerHTML = C.projects.map((p, i) => { const k = kind(p.link); return `<li>
+  <svg data-bloom="${i % 6}" data-n="34"></svg>
+  <div class="body"><span class="no" data-en="Assignment ${i + 1}">Bài ${i + 1}</span><h2 id="b${i}" data-f="projects.${i}.title"></h2><p data-f="projects.${i}.desc"></p>
+  <a class="open" id="o${i}" aria-labelledby="o${i} b${i}" href="${esc(p.link)}" target="_blank" rel="noopener" data-en="Open my work${k ? ` (${k[1]})` : ''}">Mở bài làm${k ? ` (${k[0]})` : ''}</a></div></li>`; }).join('');
+$('#learned').innerHTML = C.learned.map((l, i) => `<div class="petal"><h3 data-f="learned.${i}.title"></h3><p data-f="learned.${i}.desc"></p></div>`).join('');
+
+// song ngữ: chữ cố định lấy từ data-en, nội dung tra trong EN
+const get = (o, p) => p.split('.').reduce((a, k) => a?.[k], o);
+$$('[data-en]').forEach(el => el.dataset.vi = el.textContent);
+function setLang(l) {
+  const val = p => { const v = String(p === 'count' ? C.projects.length : get(C, p) ?? ''); return (l === 'en' && EN[v]) || v; };
+  document.documentElement.lang = l;
+  $$('[data-f]').forEach(el => el.textContent = val(el.dataset.f).replace(/\n+/g, '\n\n'));
+  $$('[data-en]').forEach(el => el.textContent = el.dataset[l].replace(/{(\w+)}/g, (_, k) => val(k)));
+  $('#photo').alt = (l === 'en' ? 'Photo of ' : 'Ảnh của ') + C.name;
+  $('#lang').textContent = l === 'en' ? 'Tiếng Việt' : 'English'; $('#lang').lang = l === 'en' ? 'vi' : 'en';
+  localStorage.setItem('lang', l);
+}
+$('#lang').onclick = () => setLang(document.documentElement.lang === 'en' ? 'vi' : 'en');
+setLang(localStorage.getItem('lang') === 'en' ? 'en' : 'vi');
+
+// Cẩm tú cầu: mỗi bông là n hoa nhỏ xếp xoắn ốc, màu chuyển từ xanh (0) sang hồng (5); mỗi dòng xếp từ tối tới sáng
+const HUES = [
+  ['#9db0e6', '#adbeed', '#bccbf3', '#ccd8f8', '#dee6fc'],
+  ['#a9ade6', '#b8bcee', '#c6caf4', '#d5d8f9', '#e4e6fc'],
+  ['#b7a7e3', '#c5b7ec', '#d1c5f2', '#ded5f7', '#ebe5fb'],
+  ['#cba9de', '#d6b9e7', '#e0c8ee', '#ead8f4', '#f3e7f9'],
+  ['#e2a9cf', '#eab9d9', '#f0c8e2', '#f5d7eb', '#fae6f3'],
+  ['#eaa7bb', '#f0b7c8', '#f5c6d4', '#f9d6e0', '#fce6ec'],
+];
+$$('[data-bloom]').forEach((svg, k) => {
+  let s = 7 + k * 31; const rnd = () => (s = s * 16807 % 2147483647) / 2147483647;
+  const n = +svg.dataset.n, pal = HUES[svg.dataset.bloom], size = 92 / Math.sqrt(n), out = [];
+  for (let i = n - 1; i >= 0; i--) {
+    const r = 82 * Math.sqrt((i + .5) / n), a = i * 2.39996, x = r * Math.cos(a) + rnd() * 5 - 2.5, y = r * Math.sin(a) * .92 + rnd() * 5 - 2.5;
+    const light = 2.3 - (x * .35 + y) / 42 + rnd() * 1.6 - .8;           // sáng từ phía trên bên trái
+    const c = pal[Math.max(0, Math.min(4, Math.round(light)))], w = size * 3.1 * (1 - r / 420);
+    out.push(`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(rnd() * 90) | 0})"><use class="f" style="--i:${n - i}" href="#floret" x="${(-w / 2).toFixed(1)}" y="${(-w / 2).toFixed(1)}" width="${w.toFixed(1)}" height="${w.toFixed(1)}" color="${c}"/></g>`);
+  }
+  svg.setAttribute('viewBox', '-100 -100 200 200'); svg.setAttribute('aria-hidden', 'true');
+  svg.innerHTML = `<ellipse rx="66" ry="60" fill="${pal[0]}"/>` + (svg.closest('.bouquet') ? '' : '<use href="#leaf" x="28" y="42" width="96" height="48" color="#a3c9b3" transform="rotate(18 28 66)"/><use href="#leaf" x="-124" y="42" width="96" height="48" color="#92bda5" transform="rotate(-18 -28 66)"/>') + out.join('');
+});
+$$('[data-leaf]').forEach(svg => {
+  svg.setAttribute('viewBox', '0 0 120 60'); svg.setAttribute('aria-hidden', 'true');
+  svg.innerHTML = `<use href="#leaf" color="#98c2aa" transform="rotate(${svg.dataset.leaf} 60 30)"/>`;
+});
+
+const pages = ['gioi-thieu', 'du-an', 'tong-ket'];
+function route() {
+  const h = location.hash.slice(1), cur = pages.includes(h) ? h : pages[0];
+  document.body.dataset.page = cur;
+  pages.forEach(p => $('#p-' + p).classList.toggle('show', p === cur));
+  $$('nav a').forEach(a => a.hash === '#' + cur ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  scrollTo(0, 0);
+}
+addEventListener('hashchange', route); route();
+
+/* File Word/PowerPoint/Excel đi kèm trang mở bằng trình xem online của Microsoft (cần trang https công khai); PDF và ảnh mở thẳng */
+addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a[href]');
+  if (!a || location.protocol !== 'https:') return;
+  const h = a.getAttribute('href') || '';
+  if (!/\.(docx?|pptx?|xlsx?)(\?|#|$)/i.test(h)) return;
+  const u = new URL(h, location.href);
+  if (u.origin !== location.origin) return;
+  e.preventDefault();
+  window.open('https://view.officeapps.live.com/op/view.aspx?src=' + encodeURIComponent(u.href), '_blank', 'noopener');
+}, true);
+</script>
+</body>
+</html>
